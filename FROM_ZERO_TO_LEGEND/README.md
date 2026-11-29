@@ -21,7 +21,15 @@ FROM_ZERO_TO_LEGEND/
     subtitles/                      words.json (word timestamps), CRISTIANO_RONALDO_EN.srt
     scenes/episode.js               all shots
     final_video/                    CRISTIANO_RONALDO_LIFE_STORY_FINAL.mp4, cover.png, caption.txt
+  MICHAEL_JACKSON/                  same structure; style "cinematic silhouette" (see script/shotlist.md)
+    character_design/mj.js          eras (kid5 … late), afro/long hair, fedora, white glove, socks, costume textures
 ```
+`engine/stage.js`: stage, light beams (beamSpot), crowd (instanced, lighters), arena seating, flashes, snow/rain, haze.
+
+## Style lesson (from episode 1)
+Procedural faces look like toy figures in close-up. Since episode 2: faces never in close-up – recognisability
+through silhouette, hair, costume, props and movement, lit like a concert film (backlight, haze, beams).
+Truly photorealistic faces need an AI video/image model (e.g. Google Veo/Imagen via a Gemini API key) – see the final report.
 
 ## Producing an episode
 ```bash
