@@ -26,8 +26,9 @@ await new Promise((r) => server.listen(0, r));
 const port = server.address().port;
 
 const browser = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--disable-gpu-sandbox'] });
-async function openPage() {
-  const page = await browser.newPage({ viewport: { width: 400, height: 600 } });
+async function openPage(own = false) {
+  const b = own ? await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--disable-gpu-sandbox'] }) : browser;
+  const page = await b.newPage({ viewport: { width: 400, height: 600 } });
   page.on('console', (m) => { if (m.type() === 'error' || m.type() === 'warning') console.log('[page]', m.text()); });
   page.on('pageerror', (e) => console.log('[pageerror]', e.message));
   await page.goto(`http://localhost:${port}/engine/player.html?ep=${ep}`);
@@ -77,7 +78,7 @@ console.log(`${chunks.length - todo.length}/${chunks.length} Blöcke schon ferti
 const t0 = Date.now(); let done = 0; const total = todo.reduce((a, c) => a + c.frames.length, 0);
 await Promise.all(Array.from({ length: workers }, async () => {
   if (!todo.length) return;
-  const page = await openPage();
+  const page = await openPage(true);
   while (todo.length) {
     const c = todo.shift(); const tmp = `${segDir}/tmp_${c.id}.mp4`;
     const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(FPS / step), '-c:v', 'mjpeg', '-i', '-',
