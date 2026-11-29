@@ -323,7 +323,7 @@ export function createPerson(spec, envMap = null) {
   const skinTex = skinTexture(f, hair, shape);
   const skinHead = new THREE.MeshPhysicalMaterial({ map: skinTex, roughness: 0.5, sheen: 0.35, sheenColor: new THREE.Color('#ff9474'), sheenRoughness: 0.55, clearcoat: 0.06, clearcoatRoughness: 0.5, envMap, envMapIntensity: 0.6 });
   const hairMat = new THREE.MeshPhysicalMaterial({ vertexColors: true, roughness: 0.42, sheen: 0.6, sheenColor: new THREE.Color('#8a7060'), sheenRoughness: 0.35, envMap, envMapIntensity: 0.5 });
-  const fabric = (c, map = null, rough = 0.78) => new THREE.MeshPhysicalMaterial({ color: map ? 0xffffff : c, map, roughness: rough, sheen: 0.5, sheenColor: new THREE.Color(0xffffff), sheenRoughness: 0.8, envMap, envMapIntensity: 0.4 });
+  const fabric = (c, map = null, rough = 0.78) => new THREE.MeshPhysicalMaterial({ color: map ? 0xffffff : new THREE.Color(c).multiplyScalar(0.92), map, roughness: Math.max(rough, 0.72), sheen: 0.12, sheenColor: new THREE.Color(0xffffff), sheenRoughness: 0.8, envMap, envMapIntensity: 0.3 });
 
   const root = new THREE.Group(); root.name = spec.name || 'person';
   const legLen = (H - headH * 0.9) * (spec.legRatio ?? lerp(0.6, 0.53, ch));

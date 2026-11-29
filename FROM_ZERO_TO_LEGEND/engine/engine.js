@@ -81,7 +81,7 @@ export function createEngine() {
   function render(scene, t, post = {}) {
     renderPass.scene = scene; bokeh.scene = scene;
     renderer.toneMappingExposure = post.exposure ?? 1.0;
-    bloom.strength = post.bloom ?? 0.5; bloom.threshold = post.bloomThreshold ?? 0.82; bloom.radius = post.bloomRadius ?? 0.6;
+    bloom.strength = (post.bloom ?? 0.5) * 0.5; bloom.threshold = Math.max(0.92, post.bloomThreshold ?? 0.95); bloom.radius = post.bloomRadius ?? 0.55;
     if (post.dof) {
       bokeh.enabled = true; const u = bokeh.uniforms;
       u.focus.value = post.dof.focus; u.aperture.value = post.dof.aperture ?? 0.002; u.maxblur.value = post.dof.maxblur ?? 0.008;
@@ -182,9 +182,10 @@ export function drawBigText(ctx, t, { a, b, text, sub = '', y = 560, size = 260,
 export function drawLogo(ctx, t, { a, b = 1e9, y = 760, sub = 'EVERY LIFE HAS A STORY', cta = '' }) {
   if (t < a || t > b) return;
   const k = eo(k01(t, a, a + 0.6)); const cx = (SAFE.left + W - SAFE.right) / 2;
+  ctx.save(); ctx.globalAlpha = 0.55 * k; const vg = ctx.createRadialGradient(cx, y, 50, cx, y, 900); vg.addColorStop(0, 'rgba(0,0,0,0.85)'); vg.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = vg; ctx.fillRect(0, 0, W, H); ctx.restore();
   ctx.save(); ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.globalAlpha = k;
   ctx.shadowColor = 'rgba(0,0,0,0.85)'; ctx.shadowBlur = 40;
-  ctx.font = '62px Bebas'; ctx.letterSpacing = '18px'; ctx.fillStyle = '#fff'; ctx.fillText('FROM ZERO', cx + 9, y - 120);
+  ctx.font = '62px Bebas'; ctx.letterSpacing = '18px'; ctx.fillStyle = '#fff'; ctx.fillText('FROM ZERO', cx + 9, y - 175);
   ctx.letterSpacing = '0px';
   const s = 1.15 - 0.15 * eo(k01(t, a, a + 1.2));
   ctx.save(); ctx.translate(cx, y); ctx.scale(s, s);
@@ -195,8 +196,8 @@ export function drawLogo(ctx, t, { a, b = 1e9, y = 760, sub = 'EVERY LIFE HAS A 
   const sweep = k01(t, a + 0.4, a + 1.6);
   if (sweep > 0 && sweep < 1) { ctx.globalCompositeOperation = 'source-atop'; const sx = -600 + 1200 * sweep; const g2 = ctx.createLinearGradient(sx - 80, 0, sx + 80, 0); g2.addColorStop(0, 'rgba(255,255,255,0)'); g2.addColorStop(0.5, 'rgba(255,255,255,0.85)'); g2.addColorStop(1, 'rgba(255,255,255,0)'); ctx.fillStyle = g2; ctx.fillText('LEGEND', 0, 0); ctx.globalCompositeOperation = 'source-over'; }
   ctx.restore();
-  ctx.font = '62px Bebas'; ctx.letterSpacing = '18px'; ctx.fillStyle = '#fff'; ctx.shadowBlur = 30; ctx.fillText('TO', cx + 9, y + 125);
-  ctx.globalAlpha = k * k01(t, a + 0.8, a + 1.3); ctx.letterSpacing = '7px'; ctx.font = '700 34px Montserrat'; ctx.fillStyle = 'rgba(255,236,200,0.9)'; ctx.fillText(sub, cx + 4, y + 210);
+  ctx.font = '62px Bebas'; ctx.letterSpacing = '18px'; ctx.fillStyle = '#fff'; ctx.shadowBlur = 30; ctx.fillText('TO', cx + 9, y + 168);
+  ctx.globalAlpha = k * k01(t, a + 0.8, a + 1.3); ctx.letterSpacing = '7px'; ctx.font = '700 34px Montserrat'; ctx.fillStyle = 'rgba(255,236,200,0.9)'; ctx.fillText(sub, cx + 4, y + 240);
   if (cta) { ctx.globalAlpha = k01(t, a + 1.4, a + 1.9); ctx.letterSpacing = '0px'; ctx.font = '800 50px Montserrat'; ctx.fillStyle = '#fff'; ctx.fillText(cta, cx, y + 420); ctx.font = '700 40px Montserrat'; ctx.fillStyle = GOLD; ctx.fillText('Comment below 👇', cx, y + 485); }
   ctx.restore();
 }
