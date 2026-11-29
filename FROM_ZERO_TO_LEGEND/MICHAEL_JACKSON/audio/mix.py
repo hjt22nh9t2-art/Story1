@@ -74,13 +74,27 @@ def ostinato(t0, t1, prog, vol=0.2):
 
 
 # ------------------------------------------------------------- ERA INSTRUMENTS (own patterns, no quotes of real songs)
+_BN = {}
 def bassnote(f, d, vol=0.5, bright=500):
+    key = (round(f, 2), round(d, 3), bright)
+    if key not in _BN: _BN[key] = _bassnote(f, d, 1.0, bright)
+    return _BN[key] * vol
+
+
+def _bassnote(f, d, vol=0.5, bright=500):
     n = secs(d); t = np.arange(n) / SR
     x = np.sin(2 * np.pi * f * t) + 0.35 * M.saw(f, n, 0, 3)
     return (sfx.lp(x.astype(np.float32), bright) * np.exp(-t * 2.5) * np.minimum(1, t / 0.004) * np.minimum(1, (d - t) / 0.02) * vol).astype(np.float32)
 
 
+_SB = {}
 def synbass(f, d, vol=0.4):
+    key = (round(f, 2), round(d, 3))
+    if key not in _SB: _SB[key] = _synbass(f, d)
+    return _SB[key] * vol
+
+
+def _synbass(f, d, vol=1.0):
     n = secs(d); t = np.arange(n) / SR
     x = (M.saw(f, n, -0.004, 1) + M.saw(f, n, 0.004, 2)) / 2
     cut = 300 + 1500 * np.exp(-t * 14)
@@ -105,9 +119,12 @@ def snap(seed=0):
     return (sfx.bp(np.random.default_rng(seed).standard_normal(n).astype(np.float32), 1800, 4200) * np.exp(-t * 90)).astype(np.float32)
 
 
+_GS = {}
 def gated_snare(seed=0):
-    x = sfx.reverb(M.snare(1.0, seed=seed), 1.2, 0.6, seed=seed).mean(1) if sfx.reverb(M.snare(1.0, seed=seed), 1.2, 0.6, seed=seed).ndim == 2 else sfx.reverb(M.snare(1.0, seed=seed), 1.2, 0.6, seed=seed)
-    n = min(len(x), secs(0.32)); y = x[:n].copy(); y[-secs(0.02):] *= np.linspace(1, 0, secs(0.02)); return y.astype(np.float32)
+    seed = seed % 4
+    if seed in _GS: return _GS[seed]
+    x = sfx.reverb(M.snare(1.0, seed=seed), 1.2, 0.6, seed=seed); x = x.mean(1) if x.ndim == 2 else x
+    n = min(len(x), secs(0.32)); y = x[:n].copy(); y[-secs(0.02):] *= np.linspace(1, 0, secs(0.02)); _GS[seed] = y.astype(np.float32); return _GS[seed]
 
 
 def groove(t0, t1, bpm, style, prog, vol=0.0, bass_vol=0.5):
@@ -318,7 +335,7 @@ for k in range(10): put(fx, shutter(100 + k), 60.2 + R.uniform(0, 4.8), -26, pan
 put(fx, sfx.lp(crowd(4.0, seed=12, intensity=0.7), 1500), 65.2, -20)
 for k in range(20): put(fx, shutter(200 + k), 65.3 + R.uniform(0, 3.8), -22, pan=R.uniform(-0.7, 0.7))
 # This Is It: empty arena, footsteps
-for k in range(6): put(fx, sfx.reverb(step(300 + k, 'concrete'), 2.5, 0.5, seed=k).mean(1) if sfx.reverb(step(300 + k, 'concrete'), 2.5, 0.5, seed=k).ndim == 2 else step(300 + k, 'concrete'), 69.4 + k * 0.6, -26)
+for k in range(6): put(fx, step(300 + k, 'concrete'), 69.4 + k * 0.6, -26)
 # silence -> legacy: the crowd sings
 put(fx, crowd(14.4, seed=14, intensity=1.2), 78.55, -17)
 
