@@ -1,7 +1,4 @@
 node_modules/
-*/roh/seg/
-*/roh/stills/
-*/roh/*.log
+**/roh/
 __pycache__/
-*/roh/video_stumm.mp4
-*/roh/master.wav
+**/audio/master.wav
