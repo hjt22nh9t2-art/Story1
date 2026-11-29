@@ -582,13 +582,13 @@ export function renderFrame(t, type = 'image/jpeg') {
   const post = { ...r.post }; post.fade = (post.fade ?? 1) * Math.min(1, t / 0.25);
   E.render(r.scene, t, post);
   overlays(E.ctx, t);
-  drawSubtitles(E.ctx, chunks, t);
+  if (!window.__noSubs) drawSubtitles(E.ctx, chunks, t);
   return E.out.toDataURL(type, 0.92);
 }
 
 // Cover (thumbnail): adult Siu with title
 export function renderCover() {
-  renderFrame(5.9);
+  window.__noSubs = true; renderFrame(5.9); window.__noSubs = false;
   const ctx = E.ctx; ctx.save(); ctx.fillStyle = 'rgba(0,0,0,0.25)'; ctx.fillRect(0, 0, W, H);
   ctx.textAlign = 'center'; ctx.font = '150px Anton'; ctx.lineWidth = 14; ctx.strokeStyle = '#000'; ctx.fillStyle = '#fff';
   ctx.strokeText('FROM ZERO', W / 2 - 30, 360); ctx.fillText('FROM ZERO', W / 2 - 30, 360);
