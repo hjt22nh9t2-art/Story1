@@ -425,7 +425,7 @@ const SHOTS = [
       const lit = smooth(0.4, 0.9, l);
       const A = arena(t, { crowdE: 0.3 + lit, flash: lit, led: lit > 0.5 ? 'rock' : 'dark', beams: 200 * smooth(1.5, 2.2, l), keyInt: 280 * lit, face: 50 * lit, close: true }); only(A.s, [P.rock]);
       at(P.rock, 0, A.R.userData.h, 0, 0); rest(P.rock); flex(P.rock, smooth(0.6, 1.3, l)); P.rock.face({ smile: 0.4 * smooth(1.2, 1.8, l) }); peoplesEyebrow(P.rock, smooth(1.3, 1.8, l));
-      const k = ease(l / 2.7); cam(v3(lerp(0, 0.6, k), lerp(2.4, 2.8, k), lerp(6.5, 3.4, k)), v3(0, 2.6, 0), 32, t, 0.3);
+      const hp = headPos(P.rock); const k = ease(l / 2.7); cam(v3(hp.x + lerp(0, 0.5, k), hp.y - lerp(0.6, 0.25, k), hp.z + lerp(6.0, 2.8, k)), v3(hp.x, hp.y - lerp(0.6, 0.35, k), hp.z), 32, t, 0.3);
       return { scene: A.s, post: { exposure: 0.9, bloom: 0.72, contrast: 1.15, warm: 0.25, flash: Math.max(0, 1 - Math.abs(l - 0.45) * 6) * 0.5 } };
     } },
   // 18 suddenly arenas chant his name: wide, crowd going wild, beams
@@ -438,11 +438,11 @@ const SHOTS = [
   // 19 1998: first WWF Championship – belt held high, confetti
   { a: 53.0, b: 56.4, run(t, l) {
       const A = arena(t, { crowdE: 1.6, flash: 1.4, led: 'rock', beams: 200, face: 50, conf: true, close: true }); only(A.s, [P.rock]);
-      at(P.rock, 0, A.R.userData.h, 0, 0.15); rest(P.rock); P.rock.liftTrophy(smooth(0, 0.6, l), Math.sin(t * 6) * 0.03); hold(P.rock, X.belt, 'R', [0.2, -0.12, 0]); X.belt.rotation.set(0, 0, Math.PI / 2);
+      at(P.rock, 0, A.R.userData.h, 0, 0.15); rest(P.rock); armsUp(P.rock, smooth(0, 0.6, l), t); if (X.belt.parent !== P.rock.hips) P.rock.hips.add(X.belt); X.belt.position.set(0, 0.1, 0.0); X.belt.rotation.set(0, 0, 0); X.belt.scale.setScalar(0.62);
       P.rock.face({ smile: 1, open: 0.3 });
-      const k = ease(l / 3.4); cam(v3(lerp(1.2, 0.6, k), lerp(1.8, 2.3, k), lerp(6.5, 4.6, k)), v3(0, 3.0, 0), 34, t, 0.4);
+      const k = ease(l / 3.4); cam(v3(lerp(1.2, 0.6, k), lerp(2.2, 2.6, k), lerp(7.5, 5.4, k)), v3(0, 2.6, 0), 34, t, 0.4);
       return { scene: A.s, post: { exposure: 0.9, bloom: 0.72, contrast: 1.12, warm: 0.3 } };
-    }, after() { drop(X.belt); } },
+    }, after() { drop(X.belt); X.belt.scale.setScalar(1); } },
   // 20 charisma on the microphone: promo in the ring, eyebrow, gestures
   { a: 56.4, b: 60.1, run(t, l) {
       const A = arena(t, { crowdE: 1.0, flash: 0.8, led: 'rock', beams: 120, face: 70, close: true }); only(A.s, [P.rock]);
@@ -520,8 +520,8 @@ function overlays(ctx, t) {
   drawBigText(ctx, t, { a: 23.9, b: 27.2, text: '1991', sub: 'NATIONALER MEISTER', size: 240, y: 520 });
   drawBigText(ctx, t, { a: 33.0, b: 37.5, text: '$7', sub: '1995 · AUSSORTIERT', size: 300, y: 520 });
   drawLowerThird(ctx, t, { a: 42.0, b: 46.4, top: '1996 · WWF-DEBÜT', bottom: 'ALS „ROCKY MAIVIA“' });
-  drawBigText(ctx, t, { a: 49.4, b: 50.85, text: 'THE ROCK', size: 210, y: 520 });
-  drawBigText(ctx, t, { a: 53.3, b: 56.2, text: '1998', sub: 'WWF CHAMPION', size: 240, y: 520 });
+  drawBigText(ctx, t, { a: 49.4, b: 50.85, text: 'THE ROCK', size: 190, y: 330 });
+  drawBigText(ctx, t, { a: 53.3, b: 56.2, text: '1998', sub: 'WWF CHAMPION', size: 220, y: 330 });
   drawLowerThird(ctx, t, { a: 62.0, b: 67.4, top: '2002 · THE SCORPION KING', bottom: 'REKORDGAGE FÜR EINE ERSTE HAUPTROLLE' });
   drawLowerThird(ctx, t, { a: 67.7, b: 68.75, top: 'FAST & FURIOUS', bottom: 'AB 2011' });
   drawLowerThird(ctx, t, { a: 68.85, b: 69.85, top: 'JUMANJI', bottom: 'AB 2017' });
@@ -552,7 +552,12 @@ export function renderFrame(t, type = 'image/jpeg') {
   const post = { ...r.post }; post.fade = (post.fade ?? 1) * Math.min(1, t / 0.3);
   E.render(r.scene, t, post);
   overlays(E.ctx, t);
-  if (!window.__noSubs && t < 90.5) drawSubtitles(E.ctx, chunks, t);
+  if (!window.__noSubs && t < 90.5) {
+    // long German compound words: shrink the font so that the longest word fits into the safe area
+    const ch = chunks.find((c) => t >= c.s && t < c.e); let size = 82;
+    if (ch) { const ctx = E.ctx; for (const w of ch.words) { ctx.font = `900 ${82 * (w.k ? 1.12 : 1)}px Montserrat`; const ww = ctx.measureText(w.text.toUpperCase()).width; if (ww > 820) size = Math.min(size, 82 * 820 / ww); } }
+    drawSubtitles(E.ctx, chunks, t, { size });
+  }
   return E.out.toDataURL(type, 0.92);
 }
 export function renderCover() {
