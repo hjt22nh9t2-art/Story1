@@ -1,0 +1,1348 @@
+{
+ "duration_voice": 90.443,
+ "words": [
+  {
+   "text": "Today,",
+   "s": 0.3,
+   "e": 0.836
+  },
+  {
+   "text": "he's",
+   "s": 0.925,
+   "e": 1.014
+  },
+  {
+   "text": "one",
+   "s": 1.014,
+   "e": 1.193
+  },
+  {
+   "text": "of",
+   "s": 1.193,
+   "e": 1.273
+  },
+  {
+   "text": "the",
+   "s": 1.193,
+   "e": 1.282
+  },
+  {
+   "text": "biggest",
+   "s": 1.282,
+   "e": 1.818
+  },
+  {
+   "text": "stars",
+   "s": 1.818,
+   "e": 2.264
+  },
+  {
+   "text": "in",
+   "s": 2.264,
+   "e": 2.354
+  },
+  {
+   "text": "the",
+   "s": 2.354,
+   "e": 2.443
+  },
+  {
+   "text": "world,",
+   "s": 2.443,
+   "e": 3.068
+  },
+  {
+   "text": "but",
+   "s": 3.336,
+   "e": 3.425
+  },
+  {
+   "text": "his",
+   "s": 3.425,
+   "e": 3.693
+  },
+  {
+   "text": "journey",
+   "s": 3.693,
+   "e": 4.05
+  },
+  {
+   "text": "started",
+   "s": 4.05,
+   "e": 4.496
+  },
+  {
+   "text": "with",
+   "s": 4.496,
+   "e": 4.675
+  },
+  {
+   "text": "failure,",
+   "s": 4.675,
+   "e": 5.3
+  },
+  {
+   "text": "rejection,",
+   "s": 5.389,
+   "e": 6.282
+  },
+  {
+   "text": "and",
+   "s": 6.371,
+   "e": 6.55
+  },
+  {
+   "text": "a",
+   "s": 6.55,
+   "e": 6.63
+  },
+  {
+   "text": "dream",
+   "s": 6.55,
+   "e": 7.086
+  },
+  {
+   "text": "that",
+   "s": 7.086,
+   "e": 7.264
+  },
+  {
+   "text": "almost",
+   "s": 7.264,
+   "e": 7.979
+  },
+  {
+   "text": "disappeared.",
+   "s": 7.979,
+   "e": 8.604
+  },
+  {
+   "text": "May",
+   "s": 8.996,
+   "e": 9.175
+  },
+  {
+   "text": "2nd,",
+   "s": 9.175,
+   "e": 9.621
+  },
+  {
+   "text": "1972,",
+   "s": 9.8,
+   "e": 10.871
+  },
+  {
+   "text": "Dwayne",
+   "s": 11.229,
+   "e": 11.496
+  },
+  {
+   "text": "Johnson",
+   "s": 11.496,
+   "e": 11.943
+  },
+  {
+   "text": "is",
+   "s": 11.943,
+   "e": 12.032
+  },
+  {
+   "text": "born",
+   "s": 12.032,
+   "e": 12.479
+  },
+  {
+   "text": "in",
+   "s": 12.479,
+   "e": 12.568
+  },
+  {
+   "text": "Hayward,",
+   "s": 12.568,
+   "e": 13.014
+  },
+  {
+   "text": "California.",
+   "s": 13.014,
+   "e": 13.639
+  },
+  {
+   "text": "His",
+   "s": 14.086,
+   "e": 14.175
+  },
+  {
+   "text": "father,",
+   "s": 14.175,
+   "e": 14.621
+  },
+  {
+   "text": "Rocky",
+   "s": 14.621,
+   "e": 14.979
+  },
+  {
+   "text": "Johnson,",
+   "s": 14.979,
+   "e": 15.425
+  },
+  {
+   "text": "is",
+   "s": 15.514,
+   "e": 15.693
+  },
+  {
+   "text": "a",
+   "s": 15.693,
+   "e": 15.773
+  },
+  {
+   "text": "pro",
+   "s": 15.693,
+   "e": 16.05
+  },
+  {
+   "text": "wrestler.",
+   "s": 16.05,
+   "e": 16.528
+  },
+  {
+   "text": "The",
+   "s": 16.532,
+   "e": 16.621
+  },
+  {
+   "text": "family",
+   "s": 16.621,
+   "e": 16.979
+  },
+  {
+   "text": "keeps",
+   "s": 16.979,
+   "e": 17.246
+  },
+  {
+   "text": "moving.",
+   "s": 17.246,
+   "e": 17.604
+  },
+  {
+   "text": "At",
+   "s": 17.818,
+   "e": 17.907
+  },
+  {
+   "text": "14,",
+   "s": 17.907,
+   "e": 18.532
+  },
+  {
+   "text": "they",
+   "s": 18.711,
+   "e": 18.889
+  },
+  {
+   "text": "are",
+   "s": 18.889,
+   "e": 18.979
+  },
+  {
+   "text": "evicted",
+   "s": 18.979,
+   "e": 19.425
+  },
+  {
+   "text": "from",
+   "s": 19.425,
+   "e": 19.514
+  },
+  {
+   "text": "their",
+   "s": 19.514,
+   "e": 19.693
+  },
+  {
+   "text": "apartment",
+   "s": 19.693,
+   "e": 20.229
+  },
+  {
+   "text": "in",
+   "s": 20.229,
+   "e": 20.318
+  },
+  {
+   "text": "Hawaii.",
+   "s": 20.318,
+   "e": 20.773
+  },
+  {
+   "text": "He",
+   "s": 20.8,
+   "e": 20.889
+  },
+  {
+   "text": "wins",
+   "s": 20.889,
+   "e": 21.246
+  },
+  {
+   "text": "a",
+   "s": 21.246,
+   "e": 21.336
+  },
+  {
+   "text": "scholarship",
+   "s": 21.336,
+   "e": 22.05
+  },
+  {
+   "text": "to",
+   "s": 22.05,
+   "e": 22.139
+  },
+  {
+   "text": "the",
+   "s": 22.139,
+   "e": 22.229
+  },
+  {
+   "text": "University",
+   "s": 22.229,
+   "e": 22.854
+  },
+  {
+   "text": "of",
+   "s": 22.854,
+   "e": 22.943
+  },
+  {
+   "text": "Miami.",
+   "s": 22.943,
+   "e": 23.479
+  },
+  {
+   "text": "In",
+   "s": 23.693,
+   "e": 23.872
+  },
+  {
+   "text": "1991,",
+   "s": 23.872,
+   "e": 24.943
+  },
+  {
+   "text": "his",
+   "s": 25.122,
+   "e": 25.3
+  },
+  {
+   "text": "team",
+   "s": 25.3,
+   "e": 25.657
+  },
+  {
+   "text": "wins",
+   "s": 25.657,
+   "e": 26.014
+  },
+  {
+   "text": "the",
+   "s": 26.014,
+   "e": 26.104
+  },
+  {
+   "text": "national",
+   "s": 26.104,
+   "e": 26.729
+  },
+  {
+   "text": "title.",
+   "s": 26.729,
+   "e": 27.175
+  },
+  {
+   "text": "He",
+   "s": 27.479,
+   "e": 27.568
+  },
+  {
+   "text": "dreamed",
+   "s": 27.568,
+   "e": 28.104
+  },
+  {
+   "text": "of",
+   "s": 28.104,
+   "e": 28.193
+  },
+  {
+   "text": "becoming",
+   "s": 28.193,
+   "e": 28.639
+  },
+  {
+   "text": "a",
+   "s": 28.639,
+   "e": 28.729
+  },
+  {
+   "text": "professional",
+   "s": 28.729,
+   "e": 29.354
+  },
+  {
+   "text": "football",
+   "s": 29.354,
+   "e": 29.711
+  },
+  {
+   "text": "player,",
+   "s": 29.711,
+   "e": 30.157
+  },
+  {
+   "text": "but",
+   "s": 30.371,
+   "e": 30.461
+  },
+  {
+   "text": "one",
+   "s": 30.461,
+   "e": 30.729
+  },
+  {
+   "text": "injury",
+   "s": 30.729,
+   "e": 31.023
+  },
+  {
+   "text": "changed",
+   "s": 31.032,
+   "e": 31.3
+  },
+  {
+   "text": "everything.",
+   "s": 31.3,
+   "e": 31.836
+  },
+  {
+   "text": "In",
+   "s": 32.318,
+   "e": 32.407
+  },
+  {
+   "text": "1995,",
+   "s": 32.407,
+   "e": 33.479
+  },
+  {
+   "text": "he's",
+   "s": 33.693,
+   "e": 33.782
+  },
+  {
+   "text": "cut",
+   "s": 33.782,
+   "e": 34.229
+  },
+  {
+   "text": "from",
+   "s": 34.229,
+   "e": 34.407
+  },
+  {
+   "text": "a",
+   "s": 34.407,
+   "e": 34.487
+  },
+  {
+   "text": "Canadian",
+   "s": 34.407,
+   "e": 34.943
+  },
+  {
+   "text": "team",
+   "s": 34.943,
+   "e": 35.3
+  },
+  {
+   "text": "with",
+   "s": 35.604,
+   "e": 35.693
+  },
+  {
+   "text": "seven",
+   "s": 35.693,
+   "e": 36.139
+  },
+  {
+   "text": "dollars",
+   "s": 36.139,
+   "e": 36.586
+  },
+  {
+   "text": "in",
+   "s": 36.675,
+   "e": 36.764
+  },
+  {
+   "text": "his",
+   "s": 36.764,
+   "e": 36.943
+  },
+  {
+   "text": "pocket.",
+   "s": 36.943,
+   "e": 37.389
+  },
+  {
+   "text": "So",
+   "s": 37.693,
+   "e": 37.872
+  },
+  {
+   "text": "he",
+   "s": 37.872,
+   "e": 37.961
+  },
+  {
+   "text": "follows",
+   "s": 37.961,
+   "e": 38.318
+  },
+  {
+   "text": "his",
+   "s": 38.318,
+   "e": 38.497
+  },
+  {
+   "text": "father",
+   "s": 38.497,
+   "e": 38.943
+  },
+  {
+   "text": "into",
+   "s": 38.943,
+   "e": 39.211
+  },
+  {
+   "text": "the",
+   "s": 39.211,
+   "e": 39.3
+  },
+  {
+   "text": "ring,",
+   "s": 39.3,
+   "e": 39.648
+  },
+  {
+   "text": "small",
+   "s": 39.782,
+   "e": 40.139
+  },
+  {
+   "text": "halls,",
+   "s": 40.139,
+   "e": 40.666
+  },
+  {
+   "text": "hard",
+   "s": 40.711,
+   "e": 41.068
+  },
+  {
+   "text": "training.",
+   "s": 41.068,
+   "e": 41.514
+  },
+  {
+   "text": "In",
+   "s": 41.693,
+   "e": 41.872
+  },
+  {
+   "text": "1996,",
+   "s": 41.872,
+   "e": 43.122
+  },
+  {
+   "text": "he",
+   "s": 43.3,
+   "e": 43.479
+  },
+  {
+   "text": "debuts",
+   "s": 43.479,
+   "e": 44.104
+  },
+  {
+   "text": "in",
+   "s": 44.104,
+   "e": 44.193
+  },
+  {
+   "text": "the",
+   "s": 44.193,
+   "e": 44.282
+  },
+  {
+   "text": "WWF",
+   "s": 44.282,
+   "e": 45.264
+  },
+  {
+   "text": "as",
+   "s": 45.354,
+   "e": 45.532
+  },
+  {
+   "text": "Rocky",
+   "s": 45.532,
+   "e": 45.889
+  },
+  {
+   "text": "Maivia.",
+   "s": 45.889,
+   "e": 46.425
+  },
+  {
+   "text": "The",
+   "s": 46.639,
+   "e": 46.729
+  },
+  {
+   "text": "crowds",
+   "s": 46.729,
+   "e": 47.175
+  },
+  {
+   "text": "turn",
+   "s": 47.175,
+   "e": 47.443
+  },
+  {
+   "text": "against",
+   "s": 47.443,
+   "e": 47.711
+  },
+  {
+   "text": "him,",
+   "s": 47.711,
+   "e": 47.979
+  },
+  {
+   "text": "so",
+   "s": 48.247,
+   "e": 48.425
+  },
+  {
+   "text": "he",
+   "s": 48.425,
+   "e": 48.604
+  },
+  {
+   "text": "reinvents",
+   "s": 48.604,
+   "e": 49.139
+  },
+  {
+   "text": "himself,",
+   "s": 49.139,
+   "e": 49.675
+  },
+  {
+   "text": "The",
+   "s": 50.032,
+   "e": 50.211
+  },
+  {
+   "text": "Rock.",
+   "s": 50.211,
+   "e": 50.657
+  },
+  {
+   "text": "Suddenly,",
+   "s": 50.872,
+   "e": 51.318
+  },
+  {
+   "text": "arenas",
+   "s": 51.497,
+   "e": 51.943
+  },
+  {
+   "text": "chant",
+   "s": 51.943,
+   "e": 52.3
+  },
+  {
+   "text": "his",
+   "s": 52.3,
+   "e": 52.479
+  },
+  {
+   "text": "name.",
+   "s": 52.479,
+   "e": 52.88
+  },
+  {
+   "text": "In",
+   "s": 52.88,
+   "e": 52.961
+  },
+  {
+   "text": "1998,",
+   "s": 52.961,
+   "e": 54.032
+  },
+  {
+   "text": "he",
+   "s": 54.032,
+   "e": 54.122
+  },
+  {
+   "text": "wins",
+   "s": 54.122,
+   "e": 54.389
+  },
+  {
+   "text": "his",
+   "s": 54.389,
+   "e": 54.479
+  },
+  {
+   "text": "first",
+   "s": 54.479,
+   "e": 54.836
+  },
+  {
+   "text": "WWF",
+   "s": 54.836,
+   "e": 55.639
+  },
+  {
+   "text": "championship.",
+   "s": 55.639,
+   "e": 56.269
+  },
+  {
+   "text": "His",
+   "s": 56.389,
+   "e": 56.479
+  },
+  {
+   "text": "charisma",
+   "s": 56.479,
+   "e": 57.014
+  },
+  {
+   "text": "on",
+   "s": 57.014,
+   "e": 57.104
+  },
+  {
+   "text": "the",
+   "s": 57.104,
+   "e": 57.193
+  },
+  {
+   "text": "microphone",
+   "s": 57.193,
+   "e": 57.818
+  },
+  {
+   "text": "makes",
+   "s": 57.818,
+   "e": 57.996
+  },
+  {
+   "text": "him",
+   "s": 57.996,
+   "e": 58.175
+  },
+  {
+   "text": "one",
+   "s": 58.175,
+   "e": 58.264
+  },
+  {
+   "text": "of",
+   "s": 58.264,
+   "e": 58.443
+  },
+  {
+   "text": "wrestling's",
+   "s": 58.443,
+   "e": 58.979
+  },
+  {
+   "text": "biggest",
+   "s": 58.979,
+   "e": 59.425
+  },
+  {
+   "text": "stars.",
+   "s": 59.425,
+   "e": 59.961
+  },
+  {
+   "text": "Then",
+   "s": 60.086,
+   "e": 60.354
+  },
+  {
+   "text": "Hollywood",
+   "s": 60.621,
+   "e": 60.979
+  },
+  {
+   "text": "calls.",
+   "s": 60.979,
+   "e": 61.514
+  },
+  {
+   "text": "In",
+   "s": 61.693,
+   "e": 61.871
+  },
+  {
+   "text": "2002,",
+   "s": 61.871,
+   "e": 63.032
+  },
+  {
+   "text": "The",
+   "s": 63.211,
+   "e": 63.3
+  },
+  {
+   "text": "Scorpion",
+   "s": 63.3,
+   "e": 63.925
+  },
+  {
+   "text": "King",
+   "s": 63.925,
+   "e": 64.282
+  },
+  {
+   "text": "makes",
+   "s": 64.371,
+   "e": 64.55
+  },
+  {
+   "text": "him",
+   "s": 64.55,
+   "e": 64.818
+  },
+  {
+   "text": "a",
+   "s": 64.818,
+   "e": 64.907
+  },
+  {
+   "text": "leading",
+   "s": 64.907,
+   "e": 65.354
+  },
+  {
+   "text": "man",
+   "s": 65.354,
+   "e": 65.889
+  },
+  {
+   "text": "with",
+   "s": 65.979,
+   "e": 66.157
+  },
+  {
+   "text": "a",
+   "s": 66.157,
+   "e": 66.246
+  },
+  {
+   "text": "record",
+   "s": 66.246,
+   "e": 66.693
+  },
+  {
+   "text": "salary.",
+   "s": 66.693,
+   "e": 67.229
+  },
+  {
+   "text": "Fast",
+   "s": 67.711,
+   "e": 67.979
+  },
+  {
+   "text": "and",
+   "s": 67.979,
+   "e": 68.157
+  },
+  {
+   "text": "furious,",
+   "s": 68.157,
+   "e": 68.693
+  },
+  {
+   "text": "Jumanji.",
+   "s": 68.871,
+   "e": 69.586
+  },
+  {
+   "text": "He",
+   "s": 69.943,
+   "e": 70.032
+  },
+  {
+   "text": "becomes",
+   "s": 70.032,
+   "e": 70.568
+  },
+  {
+   "text": "one",
+   "s": 70.568,
+   "e": 70.657
+  },
+  {
+   "text": "of",
+   "s": 70.657,
+   "e": 70.746
+  },
+  {
+   "text": "the",
+   "s": 70.746,
+   "e": 70.925
+  },
+  {
+   "text": "highest-paid",
+   "s": 70.925,
+   "e": 71.639
+  },
+  {
+   "text": "actors",
+   "s": 71.639,
+   "e": 72.086
+  },
+  {
+   "text": "in",
+   "s": 72.086,
+   "e": 72.264
+  },
+  {
+   "text": "the",
+   "s": 72.264,
+   "e": 72.354
+  },
+  {
+   "text": "world.",
+   "s": 72.354,
+   "e": 72.979
+  },
+  {
+   "text": "Today,",
+   "s": 73.371,
+   "e": 73.818
+  },
+  {
+   "text": "he",
+   "s": 74.086,
+   "e": 74.264
+  },
+  {
+   "text": "builds",
+   "s": 74.264,
+   "e": 74.621
+  },
+  {
+   "text": "his",
+   "s": 74.621,
+   "e": 74.8
+  },
+  {
+   "text": "own",
+   "s": 74.8,
+   "e": 75.157
+  },
+  {
+   "text": "production",
+   "s": 75.157,
+   "e": 75.693
+  },
+  {
+   "text": "company",
+   "s": 75.693,
+   "e": 76.139
+  },
+  {
+   "text": "and",
+   "s": 76.318,
+   "e": 76.496
+  },
+  {
+   "text": "Global",
+   "s": 76.496,
+   "e": 76.854
+  },
+  {
+   "text": "Brands.",
+   "s": 76.854,
+   "e": 77.479
+  },
+  {
+   "text": "From",
+   "s": 77.782,
+   "e": 77.961
+  },
+  {
+   "text": "a",
+   "s": 77.961,
+   "e": 78.041
+  },
+  {
+   "text": "young",
+   "s": 77.961,
+   "e": 78.318
+  },
+  {
+   "text": "boy",
+   "s": 78.318,
+   "e": 78.675
+  },
+  {
+   "text": "facing",
+   "s": 78.675,
+   "e": 79.032
+  },
+  {
+   "text": "uncertainty",
+   "s": 79.032,
+   "e": 79.836
+  },
+  {
+   "text": "to",
+   "s": 80.104,
+   "e": 80.282
+  },
+  {
+   "text": "a",
+   "s": 80.282,
+   "e": 80.371
+  },
+  {
+   "text": "wrestling",
+   "s": 80.371,
+   "e": 80.907
+  },
+  {
+   "text": "legend",
+   "s": 80.907,
+   "e": 81.443
+  },
+  {
+   "text": "and",
+   "s": 81.479,
+   "e": 81.657
+  },
+  {
+   "text": "global",
+   "s": 81.657,
+   "e": 82.104
+  },
+  {
+   "text": "superstar,",
+   "s": 82.104,
+   "e": 82.818
+  },
+  {
+   "text": "Dwayne",
+   "s": 83.086,
+   "e": 83.354
+  },
+  {
+   "text": "Johnson",
+   "s": 83.354,
+   "e": 83.8
+  },
+  {
+   "text": "proved",
+   "s": 83.8,
+   "e": 84.246
+  },
+  {
+   "text": "that",
+   "s": 84.246,
+   "e": 84.425
+  },
+  {
+   "text": "setbacks",
+   "s": 84.425,
+   "e": 85.139
+  },
+  {
+   "text": "don't",
+   "s": 85.229,
+   "e": 85.496
+  },
+  {
+   "text": "have",
+   "s": 85.496,
+   "e": 85.675
+  },
+  {
+   "text": "to",
+   "s": 85.675,
+   "e": 85.764
+  },
+  {
+   "text": "be",
+   "s": 85.764,
+   "e": 85.854
+  },
+  {
+   "text": "the",
+   "s": 85.854,
+   "e": 86.121
+  },
+  {
+   "text": "end",
+   "s": 86.121,
+   "e": 86.389
+  },
+  {
+   "text": "of",
+   "s": 86.389,
+   "e": 86.479
+  },
+  {
+   "text": "your",
+   "s": 86.479,
+   "e": 86.657
+  },
+  {
+   "text": "story.",
+   "s": 86.657,
+   "e": 87.104
+  },
+  {
+   "text": "Dwayne",
+   "s": 87.407,
+   "e": 87.764
+  },
+  {
+   "text": "Johnson,",
+   "s": 87.764,
+   "e": 88.3
+  },
+  {
+   "text": "from",
+   "s": 88.568,
+   "e": 88.746
+  },
+  {
+   "text": "zero",
+   "s": 88.746,
+   "e": 89.282
+  },
+  {
+   "text": "to",
+   "s": 89.461,
+   "e": 89.639
+  },
+  {
+   "text": "legend.",
+   "s": 89.639,
+   "e": 90.175
+  }
+ ],
+ "sentences": [
+  {
+   "s": 0.3,
+   "e": 3.068,
+   "en": "Today, he's one of the biggest stars in the world.",
+   "de": "Heute ist er einer der größten Stars der Welt."
+  },
+  {
+   "s": 3.336,
+   "e": 8.604,
+   "en": "But his journey started with failure, rejection and a dream that almost disappeared.",
+   "de": "Doch seine Reise begann mit Scheitern, Ablehnung und einem Traum, der fast verschwand."
+  },
+  {
+   "s": 8.996,
+   "e": 10.871,
+   "en": "May second, 1972.",
+   "de": "2. Mai 1972."
+  },
+  {
+   "s": 11.229,
+   "e": 13.639,
+   "en": "Dwayne Johnson is born in Hayward, California.",
+   "de": "Dwayne Johnson kommt in Hayward, Kalifornien zur Welt."
+  },
+  {
+   "s": 14.086,
+   "e": 16.528,
+   "en": "His father, Rocky Johnson, is a pro wrestler.",
+   "de": "Sein Vater Rocky Johnson ist Profi-Wrestler."
+  },
+  {
+   "s": 16.532,
+   "e": 17.604,
+   "en": "The family keeps moving.",
+   "de": "Die Familie zieht ständig um."
+  },
+  {
+   "s": 17.818,
+   "e": 20.773,
+   "en": "At fourteen, they are evicted from their apartment in Hawaii.",
+   "de": "Mit 14 wird die Familie in Hawaii aus ihrer Wohnung geworfen."
+  },
+  {
+   "s": 20.8,
+   "e": 23.479,
+   "en": "He wins a scholarship to the University of Miami.",
+   "de": "Er bekommt ein Stipendium an der University of Miami."
+  },
+  {
+   "s": 23.693,
+   "e": 27.175,
+   "en": "In 1991, his team wins the national title.",
+   "de": "1991 gewinnt sein Team die nationale Meisterschaft."
+  },
+  {
+   "s": 27.479,
+   "e": 30.157,
+   "en": "He dreamed of becoming a professional football player.",
+   "de": "Er träumte davon, Football-Profi zu werden."
+  },
+  {
+   "s": 30.371,
+   "e": 31.836,
+   "en": "But one injury changed everything.",
+   "de": "Doch eine Verletzung veränderte alles."
+  },
+  {
+   "s": 32.318,
+   "e": 37.389,
+   "en": "In 1995, he's cut from a Canadian team, with seven dollars in his pocket.",
+   "de": "1995 wird er von einem kanadischen Team aussortiert, mit sieben Dollar in der Tasche."
+  },
+  {
+   "s": 37.693,
+   "e": 39.648,
+   "en": "So he follows his father into the ring.",
+   "de": "Also folgt er seinem Vater in den Ring."
+  },
+  {
+   "s": 39.782,
+   "e": 41.514,
+   "en": "Small halls, hard training.",
+   "de": "Kleine Hallen, hartes Training."
+  },
+  {
+   "s": 41.693,
+   "e": 46.425,
+   "en": "In 1996, he debuts in the WWF as Rocky Maivia.",
+   "de": "1996 debütiert er in der WWF als Rocky Maivia."
+  },
+  {
+   "s": 46.639,
+   "e": 47.979,
+   "en": "The crowds turn against him.",
+   "de": "Das Publikum wendet sich gegen ihn."
+  },
+  {
+   "s": 48.247,
+   "e": 49.675,
+   "en": "So he reinvents himself:",
+   "de": "Also erfindet er sich neu:"
+  },
+  {
+   "s": 50.032,
+   "e": 50.657,
+   "en": "The Rock.",
+   "de": "The Rock."
+  },
+  {
+   "s": 50.872,
+   "e": 52.88,
+   "en": "Suddenly, arenas chant his name.",
+   "de": "Plötzlich rufen ganze Arenen seinen Namen."
+  },
+  {
+   "s": 52.88,
+   "e": 56.269,
+   "en": "In 1998, he wins his first WWF Championship.",
+   "de": "1998 gewinnt er seine erste WWF-Meisterschaft."
+  },
+  {
+   "s": 56.389,
+   "e": 59.961,
+   "en": "His charisma on the microphone makes him one of wrestling's biggest stars.",
+   "de": "Sein Charisma am Mikrofon macht ihn zu einem der größten Wrestling-Stars."
+  },
+  {
+   "s": 60.086,
+   "e": 61.514,
+   "en": "Then Hollywood calls.",
+   "de": "Dann ruft Hollywood."
+  },
+  {
+   "s": 61.693,
+   "e": 67.229,
+   "en": "In 2002, The Scorpion King makes him a leading man, with a record salary.",
+   "de": "2002 macht ihn The Scorpion King zum Hauptdarsteller, mit Rekordgage."
+  },
+  {
+   "s": 67.711,
+   "e": 68.693,
+   "en": "Fast and Furious.",
+   "de": "Fast & Furious."
+  },
+  {
+   "s": 68.871,
+   "e": 69.586,
+   "en": "Jumanji.",
+   "de": "Jumanji."
+  },
+  {
+   "s": 69.943,
+   "e": 72.979,
+   "en": "He becomes one of the highest-paid actors in the world.",
+   "de": "Er wird einer der bestbezahlten Schauspieler der Welt."
+  },
+  {
+   "s": 73.371,
+   "e": 77.479,
+   "en": "Today, he builds his own production company and global brands.",
+   "de": "Heute baut er seine eigene Produktionsfirma und weltweite Marken auf."
+  },
+  {
+   "s": 77.782,
+   "e": 82.818,
+   "en": "From a young boy facing uncertainty to a wrestling legend and global superstar.",
+   "de": "Vom Jungen voller Unsicherheit zur Wrestling-Legende und zum Weltstar."
+  },
+  {
+   "s": 83.086,
+   "e": 87.104,
+   "en": "Dwayne Johnson proved that setbacks don't have to be the end of your story.",
+   "de": "Dwayne Johnson bewies, dass Rückschläge nicht das Ende deiner Geschichte sein müssen."
+  },
+  {
+   "s": 87.407,
+   "e": 88.3,
+   "en": "Dwayne Johnson.",
+   "de": "Dwayne Johnson."
+  },
+  {
+   "s": 88.568,
+   "e": 90.175,
+   "en": "From zero to legend.",
+   "de": "From Zero to Legend."
+  }
+ ]
+}

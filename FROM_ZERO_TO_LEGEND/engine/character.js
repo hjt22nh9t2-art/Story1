@@ -73,9 +73,9 @@ function headShape(f, ex) {
       dz += 0.02 * ch * G((Math.abs(X) - 0.25) / 0.09, 1) * G((y - fy(-0.18)) / 0.08, 1); // chubby cheeks
       // mouth (muzzle + lips) incl. expressions
       const sm = ex.smile || 0, op = ex.open || 0, sad = ex.sad || 0;
-      const mw = 0.105 * (f.lips ?? 1) * (1 + 0.2 * sm - 0.05 * op);
+      const mw = 0.105 * (f.lips ?? 1) * (1 + 0.2 * sm * (f.smileK ?? 1) - 0.05 * op);
       const corner = clamp01(Math.abs(X) / mw);
-      const curve = (sm * 0.035 - sad * 0.025) * corner * corner;       // corners up/down
+      const curve = (sm * 0.035 * (f.smileK ?? 1) - sad * 0.025) * corner * corner;       // corners up/down
       const upY = mouthY + 0.03 + curve + op * 0.03, loY = mouthY - 0.028 + curve - op * 0.11;
       dz += 0.04 * G(X / 0.2, 1) * G((y - mouthY) / 0.09, 1);           // muzzle
       const lipMask = G(X / mw, 1) ** 0.6 * (Math.abs(X) < mw * 1.25 ? 1 : 0);
@@ -130,7 +130,7 @@ function buildHeadGeometry(f) {
 function hex(c) { const k = new THREE.Color(c); const o = {}; k.getRGB(o, THREE.SRGBColorSpace); return [o.r * 255, o.g * 255, o.b * 255]; }
 
 function skinTexture(f, hair, shape) {
-  const Wt = 1024, Ht = 512; const cv = document.createElement('canvas'); cv.width = Wt; cv.height = Ht;
+  const Wt = 1024 * (f.texRes || 1), Ht = 512 * (f.texRes || 1); const cv = document.createElement('canvas'); cv.width = Wt; cv.height = Ht;
   const g = cv.getContext('2d'); const img = g.createImageData(Wt, Ht); const d = img.data;
   const base = hex(f.skin), lip = hex(f.lipColor || '#a8605a'), blush = hex('#c8685a'), stub = hex(hair.color || '#1a120d');
   const ch = f.child || 0; const fy = (y0) => y0 * lerp(1, 0.84, ch) - 0.065 * ch; const fx = lerp(1, 0.86, ch);
@@ -142,7 +142,7 @@ function skinTexture(f, hair, shape) {
       const th = (px / Wt) * Math.PI * 2 + Math.PI; const s = Math.sin(th), c = Math.cos(th);
       const [x] = shape(th, y); const X = x / fx;
       let col = [...base];
-      const n = fbm(px / 40, py / 40, 3) * 10 + fbm(px / 6, py / 6, 2) * 5;  // pores/irregularity
+      const tr = f.texRes || 1; const n = fbm(px / (40 * tr), py / (40 * tr), 3) * 10 + fbm(px / (6 * tr), py / (6 * tr), 2) * 5;  // pores/irregularity
       col = col.map((v) => v + n);
       if (c > 0) {
         // blush on cheeks/nose, warmer lips
@@ -343,6 +343,21 @@ export function createPerson(spec, envMap = null) {
   if (o.type === 'kit') { shirtTex = kitTexture(o); topMat = fabric(0xffffff, shirtTex, 0.62); }
   else topMat = fabric(o.shirt || '#d8d2c4', null, 0.85);
   if (o.shirtMap) { topMat = fabric(0xffffff, o.shirtMap, 0.85); }
+  if (o.type === 'none') { // bare torso: skin with painted muscle definition (pecs, abs) – cylinder UV, u=0 front
+    const cv = document.createElement('canvas'); cv.width = 1024; cv.height = 512; const g = cv.getContext('2d');
+    g.fillStyle = spec.skin; g.fillRect(0, 0, 1024, 512);
+    const sh = (x, y, rx, ry, a) => { const gr = g.createRadialGradient(x, y, 1, x, y, Math.max(rx, ry)); gr.addColorStop(0, `rgba(0,0,0,${a})`); gr.addColorStop(1, 'rgba(0,0,0,0)'); g.save(); g.translate(x, y); g.scale(rx / Math.max(rx, ry), ry / Math.max(rx, ry)); g.translate(-x, -y); g.fillStyle = gr; g.fillRect(x - rx * 2, y - ry * 2, rx * 4, ry * 4); g.restore(); };
+    const hl = (x, y, rx, ry, a) => { const gr = g.createRadialGradient(x, y, 1, x, y, Math.max(rx, ry)); gr.addColorStop(0, `rgba(255,220,190,${a})`); gr.addColorStop(1, 'rgba(255,220,190,0)'); g.save(); g.translate(x, y); g.scale(rx / Math.max(rx, ry), ry / Math.max(rx, ry)); g.translate(-x, -y); g.fillStyle = gr; g.fillRect(x - rx * 2, y - ry * 2, rx * 4, ry * 4); g.restore(); };
+    for (const cx of [0, 1024]) { // front seam sits at u=0 / u=1
+      for (const sd of [-1, 1]) { const x = cx + sd * 70; hl(x, 130, 70, 40, 0.18); sh(x, 175, 80, 14, 0.22); }  // pecs + lower pec line
+      sh(cx, 300, 8, 150, 0.22);                                                                                       // linea alba
+      for (let r = 0; r < 3; r++) for (const sd of [-1, 1]) { hl(cx + sd * 34, 235 + r * 50, 28, 18, 0.1); sh(cx + sd * 34, 258 + r * 50, 30, 5, 0.14); } // abs
+      for (const sd of [-1, 1]) sh(cx + sd * 150, 300, 20, 120, 0.12);                                                 // obliques
+    }
+    for (let i = 0; i < 4000; i++) { g.fillStyle = `rgba(0,0,0,${Math.random() * 0.025})`; g.fillRect(Math.random() * 1024, Math.random() * 512, 2, 2); }
+    const tx = new THREE.CanvasTexture(cv); tx.colorSpace = THREE.SRGBColorSpace;
+    topMat = new THREE.MeshPhysicalMaterial({ map: tx, roughness: 0.5, sheen: 0.35, sheenColor: new THREE.Color('#ff9474'), sheenRoughness: 0.55, clearcoat: 0.12, clearcoatRoughness: 0.45, envMap, envMapIntensity: 0.7 });
+  }
   const neckR0 = (f.female ? 0.05 : 0.062) * H / 1.87 * lerp(1, 1.1, ch);
   const tg = torsoGeo(torsoLen, sw, ww, hw, cd, wd, f.female, mus, neckR0);
   // split into lower (spine) and upper (chest) part: one mesh on spine, enough for bending
@@ -389,7 +404,7 @@ export function createPerson(spec, envMap = null) {
     const tube = new THREE.TubeGeometry(curve, 16, 0.0105 * (f.browThick ?? 1) * lerp(1, 0.7, ch) * (f.female ? 0.6 : 1), 6, false);
     const tp = tube.attributes.position; // flatten (wider than tall), taper toward the outside
     for (let i = 0; i < tp.count; i++) { /* keep */ }
-    const bm = mesh(tube, browMat, false); bm.scale.set(1, 0.7, 0.45); bm.position.z = pts[4].z * 0.55; bg.add(bm); brows.push(bg);
+    const bm = mesh(tube, browMat, false); bm.scale.set(1, (f.browThick ?? 1) > 2 ? 0.95 : 0.7, (f.browThick ?? 1) > 2 ? 0.6 : 0.45); bm.position.z = pts[4].z * 0.55; bg.add(bm); brows.push(bg);
   }
   // ears
   for (const sd of [-1, 1]) {
