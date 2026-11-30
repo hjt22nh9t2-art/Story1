@@ -1,0 +1,20 @@
+{
+  "name": "tyson-legend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "stills": "tsx scripts/stills.ts",
+    "render": "tsx scripts/render.ts"
+  },
+  "dependencies": {
+    "@fontsource/anton": "^5.3.0",
+    "@fontsource/montserrat": "^5.3.0",
+    "@remotion/bundler": "4.0.542",
+    "@remotion/renderer": "4.0.542",
+    "remotion": "4.0.542",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": { "tsx": "^4.23.15", "typescript": "^5.9.3", "@types/react": "^19.3.0", "@types/node": "^26.6.6" }
+}

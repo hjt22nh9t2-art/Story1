@@ -1,0 +1,1368 @@
+{
+ "duration_voice": 94.659,
+ "words": [
+  {
+   "text": "He",
+   "s": 0.3,
+   "e": 0.388
+  },
+  {
+   "text": "became",
+   "s": 0.388,
+   "e": 0.914
+  },
+  {
+   "text": "the",
+   "s": 0.914,
+   "e": 1.089
+  },
+  {
+   "text": "youngest",
+   "s": 1.089,
+   "e": 1.791
+  },
+  {
+   "text": "heavyweight",
+   "s": 1.791,
+   "e": 2.405
+  },
+  {
+   "text": "champion",
+   "s": 2.405,
+   "e": 3.019
+  },
+  {
+   "text": "in",
+   "s": 3.019,
+   "e": 3.195
+  },
+  {
+   "text": "history,",
+   "s": 3.195,
+   "e": 3.809
+  },
+  {
+   "text": "but",
+   "s": 4.019,
+   "e": 4.195
+  },
+  {
+   "text": "his",
+   "s": 4.195,
+   "e": 4.282
+  },
+  {
+   "text": "journey",
+   "s": 4.282,
+   "e": 4.896
+  },
+  {
+   "text": "started",
+   "s": 4.896,
+   "e": 5.335
+  },
+  {
+   "text": "in",
+   "s": 5.335,
+   "e": 5.423
+  },
+  {
+   "text": "the",
+   "s": 5.423,
+   "e": 5.511
+  },
+  {
+   "text": "streets",
+   "s": 5.511,
+   "e": 6.037
+  },
+  {
+   "text": "of",
+   "s": 6.037,
+   "e": 6.125
+  },
+  {
+   "text": "Brooklyn.",
+   "s": 6.125,
+   "e": 6.651
+  },
+  {
+   "text": "June",
+   "s": 7.037,
+   "e": 7.388
+  },
+  {
+   "text": "30th,",
+   "s": 7.388,
+   "e": 7.914
+  },
+  {
+   "text": "1966,",
+   "s": 7.914,
+   "e": 9.23
+  },
+  {
+   "text": "Mike",
+   "s": 9.581,
+   "e": 9.844
+  },
+  {
+   "text": "Tyson",
+   "s": 9.844,
+   "e": 10.37
+  },
+  {
+   "text": "is",
+   "s": 10.37,
+   "e": 10.546
+  },
+  {
+   "text": "born",
+   "s": 10.546,
+   "e": 10.809
+  },
+  {
+   "text": "in",
+   "s": 10.809,
+   "e": 10.896
+  },
+  {
+   "text": "Brooklyn.",
+   "s": 10.896,
+   "e": 11.335
+  },
+  {
+   "text": "His",
+   "s": 11.458,
+   "e": 11.633
+  },
+  {
+   "text": "father",
+   "s": 11.633,
+   "e": 11.984
+  },
+  {
+   "text": "is",
+   "s": 11.984,
+   "e": 12.16
+  },
+  {
+   "text": "gone.",
+   "s": 12.16,
+   "e": 12.625
+  },
+  {
+   "text": "His",
+   "s": 12.633,
+   "e": 12.809
+  },
+  {
+   "text": "mother",
+   "s": 12.809,
+   "e": 13.16
+  },
+  {
+   "text": "raises",
+   "s": 13.247,
+   "e": 13.598
+  },
+  {
+   "text": "the",
+   "s": 13.598,
+   "e": 13.686
+  },
+  {
+   "text": "children",
+   "s": 13.686,
+   "e": 14.125
+  },
+  {
+   "text": "alone.",
+   "s": 14.212,
+   "e": 14.651
+  },
+  {
+   "text": "In",
+   "s": 14.949,
+   "e": 15.037
+  },
+  {
+   "text": "Brownsville,",
+   "s": 15.037,
+   "e": 15.739
+  },
+  {
+   "text": "the",
+   "s": 16.002,
+   "e": 16.09
+  },
+  {
+   "text": "shy",
+   "s": 16.09,
+   "e": 16.353
+  },
+  {
+   "text": "boy",
+   "s": 16.353,
+   "e": 16.704
+  },
+  {
+   "text": "is",
+   "s": 16.704,
+   "e": 16.879
+  },
+  {
+   "text": "bullied.",
+   "s": 16.879,
+   "e": 17.405
+  },
+  {
+   "text": "Then",
+   "s": 17.844,
+   "e": 18.107
+  },
+  {
+   "text": "he",
+   "s": 18.107,
+   "e": 18.282
+  },
+  {
+   "text": "starts",
+   "s": 18.282,
+   "e": 18.721
+  },
+  {
+   "text": "fighting",
+   "s": 18.721,
+   "e": 19.072
+  },
+  {
+   "text": "back.",
+   "s": 19.072,
+   "e": 19.423
+  },
+  {
+   "text": "By",
+   "s": 19.546,
+   "e": 19.721
+  },
+  {
+   "text": "13,",
+   "s": 19.721,
+   "e": 20.423
+  },
+  {
+   "text": "he",
+   "s": 20.511,
+   "e": 20.598
+  },
+  {
+   "text": "has",
+   "s": 20.598,
+   "e": 20.774
+  },
+  {
+   "text": "been",
+   "s": 20.774,
+   "e": 20.861
+  },
+  {
+   "text": "arrested",
+   "s": 20.861,
+   "e": 21.388
+  },
+  {
+   "text": "again",
+   "s": 21.475,
+   "e": 22.09
+  },
+  {
+   "text": "and",
+   "s": 22.177,
+   "e": 22.265
+  },
+  {
+   "text": "again.",
+   "s": 22.265,
+   "e": 22.791
+  },
+  {
+   "text": "At",
+   "s": 22.967,
+   "e": 23.054
+  },
+  {
+   "text": "a",
+   "s": 23.054,
+   "e": 23.142
+  },
+  {
+   "text": "reform",
+   "s": 23.142,
+   "e": 23.581
+  },
+  {
+   "text": "school,",
+   "s": 23.581,
+   "e": 24.107
+  },
+  {
+   "text": "Bobby",
+   "s": 24.195,
+   "e": 24.458
+  },
+  {
+   "text": "Stewart",
+   "s": 24.458,
+   "e": 24.984
+  },
+  {
+   "text": "teaches",
+   "s": 24.984,
+   "e": 25.335
+  },
+  {
+   "text": "him",
+   "s": 25.335,
+   "e": 25.423
+  },
+  {
+   "text": "to",
+   "s": 25.423,
+   "e": 25.511
+  },
+  {
+   "text": "box.",
+   "s": 25.511,
+   "e": 26.037
+  },
+  {
+   "text": "Then",
+   "s": 26.247,
+   "e": 26.598
+  },
+  {
+   "text": "he",
+   "s": 26.598,
+   "e": 26.774
+  },
+  {
+   "text": "meets",
+   "s": 26.774,
+   "e": 27.037
+  },
+  {
+   "text": "the",
+   "s": 27.037,
+   "e": 27.125
+  },
+  {
+   "text": "legendary",
+   "s": 27.125,
+   "e": 27.651
+  },
+  {
+   "text": "trainer",
+   "s": 27.651,
+   "e": 28.177
+  },
+  {
+   "text": "Cus",
+   "s": 28.265,
+   "e": 28.616
+  },
+  {
+   "text": "D'Amato.",
+   "s": 28.616,
+   "e": 29.142
+  },
+  {
+   "text": "Cus",
+   "s": 29.44,
+   "e": 29.704
+  },
+  {
+   "text": "becomes",
+   "s": 29.704,
+   "e": 30.054
+  },
+  {
+   "text": "his",
+   "s": 30.054,
+   "e": 30.23
+  },
+  {
+   "text": "coach,",
+   "s": 30.23,
+   "e": 30.844
+  },
+  {
+   "text": "his",
+   "s": 30.932,
+   "e": 31.019
+  },
+  {
+   "text": "guardian,",
+   "s": 31.019,
+   "e": 31.633
+  },
+  {
+   "text": "his",
+   "s": 31.897,
+   "e": 32.072
+  },
+  {
+   "text": "father",
+   "s": 32.072,
+   "e": 32.423
+  },
+  {
+   "text": "figure.",
+   "s": 32.423,
+   "e": 32.861
+  },
+  {
+   "text": "In",
+   "s": 33.423,
+   "e": 33.511
+  },
+  {
+   "text": "1985,",
+   "s": 33.511,
+   "e": 34.739
+  },
+  {
+   "text": "Tyson",
+   "s": 34.826,
+   "e": 35.265
+  },
+  {
+   "text": "turns",
+   "s": 35.265,
+   "e": 35.616
+  },
+  {
+   "text": "pro.",
+   "s": 35.616,
+   "e": 36.054
+  },
+  {
+   "text": "His",
+   "s": 36.177,
+   "e": 36.353
+  },
+  {
+   "text": "first",
+   "s": 36.353,
+   "e": 36.616
+  },
+  {
+   "text": "19",
+   "s": 36.616,
+   "e": 37.23
+  },
+  {
+   "text": "fights",
+   "s": 37.23,
+   "e": 37.668
+  },
+  {
+   "text": "all",
+   "s": 37.668,
+   "e": 38.019
+  },
+  {
+   "text": "end",
+   "s": 38.019,
+   "e": 38.282
+  },
+  {
+   "text": "in",
+   "s": 38.282,
+   "e": 38.458
+  },
+  {
+   "text": "knockouts.",
+   "s": 38.458,
+   "e": 39.072
+  },
+  {
+   "text": "November",
+   "s": 39.37,
+   "e": 39.984
+  },
+  {
+   "text": "1986,",
+   "s": 39.984,
+   "e": 41.037
+  },
+  {
+   "text": "Trevor",
+   "s": 41.16,
+   "e": 41.335
+  },
+  {
+   "text": "Berbick,",
+   "s": 41.335,
+   "e": 41.8
+  },
+  {
+   "text": "round",
+   "s": 41.809,
+   "e": 42.072
+  },
+  {
+   "text": "two.",
+   "s": 42.072,
+   "e": 42.423
+  },
+  {
+   "text": "It's",
+   "s": 42.809,
+   "e": 43.16
+  },
+  {
+   "text": "over.",
+   "s": 43.335,
+   "e": 43.861
+  },
+  {
+   "text": "At",
+   "s": 44.037,
+   "e": 44.125
+  },
+  {
+   "text": "just",
+   "s": 44.125,
+   "e": 44.388
+  },
+  {
+   "text": "20",
+   "s": 44.388,
+   "e": 44.739
+  },
+  {
+   "text": "years",
+   "s": 44.739,
+   "e": 45.002
+  },
+  {
+   "text": "old,",
+   "s": 45.002,
+   "e": 45.528
+  },
+  {
+   "text": "he",
+   "s": 45.616,
+   "e": 45.704
+  },
+  {
+   "text": "became",
+   "s": 45.704,
+   "e": 46.142
+  },
+  {
+   "text": "the",
+   "s": 46.142,
+   "e": 46.23
+  },
+  {
+   "text": "youngest",
+   "s": 46.23,
+   "e": 46.756
+  },
+  {
+   "text": "heavyweight",
+   "s": 46.756,
+   "e": 47.282
+  },
+  {
+   "text": "world",
+   "s": 47.282,
+   "e": 47.546
+  },
+  {
+   "text": "champion",
+   "s": 47.546,
+   "e": 48.072
+  },
+  {
+   "text": "in",
+   "s": 48.072,
+   "e": 48.247
+  },
+  {
+   "text": "boxing",
+   "s": 48.247,
+   "e": 48.686
+  },
+  {
+   "text": "history.",
+   "s": 48.686,
+   "e": 49.287
+  },
+  {
+   "text": "The",
+   "s": 49.423,
+   "e": 49.511
+  },
+  {
+   "text": "world",
+   "s": 49.511,
+   "e": 49.774
+  },
+  {
+   "text": "calls",
+   "s": 49.774,
+   "e": 50.125
+  },
+  {
+   "text": "him",
+   "s": 50.125,
+   "e": 50.475
+  },
+  {
+   "text": "Iron",
+   "s": 50.651,
+   "e": 51.002
+  },
+  {
+   "text": "Mike.",
+   "s": 51.002,
+   "e": 51.44
+  },
+  {
+   "text": "1990,",
+   "s": 51.914,
+   "e": 52.857
+  },
+  {
+   "text": "Tokyo.",
+   "s": 52.857,
+   "e": 53.353
+  },
+  {
+   "text": "Buster",
+   "s": 53.563,
+   "e": 53.914
+  },
+  {
+   "text": "Douglas",
+   "s": 53.914,
+   "e": 54.265
+  },
+  {
+   "text": "knocks",
+   "s": 54.265,
+   "e": 54.703
+  },
+  {
+   "text": "him",
+   "s": 54.703,
+   "e": 54.879
+  },
+  {
+   "text": "out.",
+   "s": 54.879,
+   "e": 55.142
+  },
+  {
+   "text": "One",
+   "s": 55.265,
+   "e": 55.353
+  },
+  {
+   "text": "of",
+   "s": 55.353,
+   "e": 55.44
+  },
+  {
+   "text": "the",
+   "s": 55.44,
+   "e": 55.528
+  },
+  {
+   "text": "biggest",
+   "s": 55.528,
+   "e": 55.879
+  },
+  {
+   "text": "upsets",
+   "s": 55.879,
+   "e": 56.405
+  },
+  {
+   "text": "ever.",
+   "s": 56.405,
+   "e": 56.756
+  },
+  {
+   "text": "In",
+   "s": 57.23,
+   "e": 57.317
+  },
+  {
+   "text": "1992,",
+   "s": 57.317,
+   "e": 58.458
+  },
+  {
+   "text": "he",
+   "s": 58.546,
+   "e": 58.721
+  },
+  {
+   "text": "is",
+   "s": 58.721,
+   "e": 58.809
+  },
+  {
+   "text": "convicted",
+   "s": 58.809,
+   "e": 59.247
+  },
+  {
+   "text": "of",
+   "s": 59.247,
+   "e": 59.335
+  },
+  {
+   "text": "rape",
+   "s": 59.335,
+   "e": 59.774
+  },
+  {
+   "text": "and",
+   "s": 59.774,
+   "e": 59.949
+  },
+  {
+   "text": "sentenced",
+   "s": 59.949,
+   "e": 60.388
+  },
+  {
+   "text": "to",
+   "s": 60.388,
+   "e": 60.475
+  },
+  {
+   "text": "six",
+   "s": 60.475,
+   "e": 60.738
+  },
+  {
+   "text": "years",
+   "s": 60.738,
+   "e": 61.089
+  },
+  {
+   "text": "in",
+   "s": 61.089,
+   "e": 61.177
+  },
+  {
+   "text": "prison.",
+   "s": 61.177,
+   "e": 61.616
+  },
+  {
+   "text": "He",
+   "s": 61.738,
+   "e": 61.826
+  },
+  {
+   "text": "denies",
+   "s": 61.826,
+   "e": 62.177
+  },
+  {
+   "text": "it.",
+   "s": 62.177,
+   "e": 62.352
+  },
+  {
+   "text": "He",
+   "s": 62.475,
+   "e": 62.563
+  },
+  {
+   "text": "serves",
+   "s": 62.563,
+   "e": 62.914
+  },
+  {
+   "text": "three.",
+   "s": 62.914,
+   "e": 63.265
+  },
+  {
+   "text": "After",
+   "s": 63.738,
+   "e": 64.002
+  },
+  {
+   "text": "his",
+   "s": 64.002,
+   "e": 64.089
+  },
+  {
+   "text": "release,",
+   "s": 64.089,
+   "e": 64.703
+  },
+  {
+   "text": "he",
+   "s": 64.791,
+   "e": 64.966
+  },
+  {
+   "text": "wins",
+   "s": 64.966,
+   "e": 65.23
+  },
+  {
+   "text": "back",
+   "s": 65.23,
+   "e": 65.581
+  },
+  {
+   "text": "two",
+   "s": 65.581,
+   "e": 65.844
+  },
+  {
+   "text": "world",
+   "s": 65.844,
+   "e": 66.195
+  },
+  {
+   "text": "titles.",
+   "s": 66.195,
+   "e": 66.721
+  },
+  {
+   "text": "1997,",
+   "s": 66.896,
+   "e": 68.388
+  },
+  {
+   "text": "in",
+   "s": 68.651,
+   "e": 68.738
+  },
+  {
+   "text": "a",
+   "s": 68.738,
+   "e": 68.826
+  },
+  {
+   "text": "rematch",
+   "s": 68.826,
+   "e": 69.352
+  },
+  {
+   "text": "with",
+   "s": 69.352,
+   "e": 69.528
+  },
+  {
+   "text": "Evander",
+   "s": 69.528,
+   "e": 69.879
+  },
+  {
+   "text": "Holyfield,",
+   "s": 69.879,
+   "e": 70.581
+  },
+  {
+   "text": "he",
+   "s": 70.756,
+   "e": 70.931
+  },
+  {
+   "text": "bites",
+   "s": 70.931,
+   "e": 71.458
+  },
+  {
+   "text": "Holyfield's",
+   "s": 71.458,
+   "e": 72.159
+  },
+  {
+   "text": "ears",
+   "s": 72.247,
+   "e": 72.861
+  },
+  {
+   "text": "and",
+   "s": 72.949,
+   "e": 73.124
+  },
+  {
+   "text": "is",
+   "s": 73.124,
+   "e": 73.212
+  },
+  {
+   "text": "disqualified.",
+   "s": 73.212,
+   "e": 74.089
+  },
+  {
+   "text": "In",
+   "s": 74.563,
+   "e": 74.651
+  },
+  {
+   "text": "2005,",
+   "s": 74.651,
+   "e": 75.791
+  },
+  {
+   "text": "he",
+   "s": 75.879,
+   "e": 76.054
+  },
+  {
+   "text": "walks",
+   "s": 76.054,
+   "e": 76.405
+  },
+  {
+   "text": "away",
+   "s": 76.405,
+   "e": 76.756
+  },
+  {
+   "text": "from",
+   "s": 76.756,
+   "e": 77.019
+  },
+  {
+   "text": "professional",
+   "s": 77.019,
+   "e": 77.545
+  },
+  {
+   "text": "boxing.",
+   "s": 77.545,
+   "e": 78.072
+  },
+  {
+   "text": "Later,",
+   "s": 78.545,
+   "e": 78.984
+  },
+  {
+   "text": "he",
+   "s": 79.072,
+   "e": 79.159
+  },
+  {
+   "text": "talks",
+   "s": 79.159,
+   "e": 79.598
+  },
+  {
+   "text": "openly",
+   "s": 79.598,
+   "e": 79.949
+  },
+  {
+   "text": "about",
+   "s": 79.949,
+   "e": 80.212
+  },
+  {
+   "text": "his",
+   "s": 80.212,
+   "e": 80.388
+  },
+  {
+   "text": "mistakes.",
+   "s": 80.388,
+   "e": 80.971
+  },
+  {
+   "text": "His",
+   "s": 81.037,
+   "e": 81.212
+  },
+  {
+   "text": "life",
+   "s": 81.212,
+   "e": 81.563
+  },
+  {
+   "text": "was",
+   "s": 81.563,
+   "e": 81.738
+  },
+  {
+   "text": "filled",
+   "s": 81.738,
+   "e": 82.089
+  },
+  {
+   "text": "with",
+   "s": 82.089,
+   "e": 82.352
+  },
+  {
+   "text": "victories,",
+   "s": 82.352,
+   "e": 83.142
+  },
+  {
+   "text": "mistakes,",
+   "s": 83.23,
+   "e": 83.931
+  },
+  {
+   "text": "and",
+   "s": 84.019,
+   "e": 84.195
+  },
+  {
+   "text": "controversy.",
+   "s": 84.195,
+   "e": 84.984
+  },
+  {
+   "text": "But",
+   "s": 85.195,
+   "e": 85.37
+  },
+  {
+   "text": "one",
+   "s": 85.37,
+   "e": 85.633
+  },
+  {
+   "text": "thing",
+   "s": 85.633,
+   "e": 85.984
+  },
+  {
+   "text": "is",
+   "s": 85.984,
+   "e": 86.159
+  },
+  {
+   "text": "certain.",
+   "s": 86.159,
+   "e": 86.598
+  },
+  {
+   "text": "Mike",
+   "s": 86.721,
+   "e": 86.984
+  },
+  {
+   "text": "Tyson",
+   "s": 86.984,
+   "e": 87.51
+  },
+  {
+   "text": "became",
+   "s": 87.686,
+   "e": 87.949
+  },
+  {
+   "text": "one",
+   "s": 87.949,
+   "e": 88.212
+  },
+  {
+   "text": "of",
+   "s": 88.212,
+   "e": 88.3
+  },
+  {
+   "text": "the",
+   "s": 88.3,
+   "e": 88.388
+  },
+  {
+   "text": "most",
+   "s": 88.388,
+   "e": 88.651
+  },
+  {
+   "text": "unforgettable",
+   "s": 88.651,
+   "e": 89.44
+  },
+  {
+   "text": "figures",
+   "s": 89.44,
+   "e": 90.142
+  },
+  {
+   "text": "in",
+   "s": 90.317,
+   "e": 90.493
+  },
+  {
+   "text": "boxing",
+   "s": 90.493,
+   "e": 90.931
+  },
+  {
+   "text": "history.",
+   "s": 90.931,
+   "e": 91.409
+  },
+  {
+   "text": "Mike",
+   "s": 91.409,
+   "e": 91.844
+  },
+  {
+   "text": "Tyson,",
+   "s": 91.844,
+   "e": 92.462
+  },
+  {
+   "text": "from",
+   "s": 92.58,
+   "e": 92.756
+  },
+  {
+   "text": "zero",
+   "s": 92.756,
+   "e": 93.458
+  },
+  {
+   "text": "to",
+   "s": 93.545,
+   "e": 93.809
+  },
+  {
+   "text": "legend.",
+   "s": 93.809,
+   "e": 94.423
+  }
+ ],
+ "sentences": [
+  {
+   "s": 0.3,
+   "e": 3.809,
+   "en": "He became the youngest heavyweight champion in history.",
+   "de": "Er wurde der jüngste Schwergewichts-Champion der Geschichte."
+  },
+  {
+   "s": 4.019,
+   "e": 6.651,
+   "en": "But his journey started in the streets of Brooklyn.",
+   "de": "Doch seine Reise begann auf den Straßen von Brooklyn."
+  },
+  {
+   "s": 7.037,
+   "e": 9.23,
+   "en": "June thirtieth, 1966.",
+   "de": "30. Juni 1966."
+  },
+  {
+   "s": 9.581,
+   "e": 11.335,
+   "en": "Mike Tyson is born in Brooklyn.",
+   "de": "Mike Tyson kommt in Brooklyn zur Welt."
+  },
+  {
+   "s": 11.458,
+   "e": 12.625,
+   "en": "His father is gone.",
+   "de": "Sein Vater ist weg."
+  },
+  {
+   "s": 12.633,
+   "e": 14.651,
+   "en": "His mother raises the children alone.",
+   "de": "Seine Mutter zieht die Kinder allein groß."
+  },
+  {
+   "s": 14.949,
+   "e": 17.405,
+   "en": "In Brownsville, the shy boy is bullied.",
+   "de": "In Brownsville wird der schüchterne Junge gemobbt."
+  },
+  {
+   "s": 17.844,
+   "e": 19.423,
+   "en": "Then he starts fighting back.",
+   "de": "Dann beginnt er, sich zu wehren."
+  },
+  {
+   "s": 19.546,
+   "e": 22.791,
+   "en": "By thirteen, he has been arrested again and again.",
+   "de": "Mit 13 ist er schon immer wieder festgenommen worden."
+  },
+  {
+   "s": 22.967,
+   "e": 26.037,
+   "en": "At a reform school, Bobby Stewart teaches him to box.",
+   "de": "In einer Erziehungsanstalt bringt ihm Bobby Stewart das Boxen bei."
+  },
+  {
+   "s": 26.247,
+   "e": 29.142,
+   "en": "Then he meets the legendary trainer Cus D'Amato.",
+   "de": "Dann trifft er den legendären Trainer Cus D'Amato."
+  },
+  {
+   "s": 29.44,
+   "e": 32.861,
+   "en": "Cus becomes his coach, his guardian, his father figure.",
+   "de": "Cus wird sein Trainer, sein Vormund, seine Vaterfigur."
+  },
+  {
+   "s": 33.423,
+   "e": 36.054,
+   "en": "In 1985, Tyson turns pro.",
+   "de": "1985 wird Tyson Profi."
+  },
+  {
+   "s": 36.177,
+   "e": 39.072,
+   "en": "His first nineteen fights all end in knockouts.",
+   "de": "Seine ersten 19 Kämpfe enden alle durch K.o."
+  },
+  {
+   "s": 39.37,
+   "e": 41.037,
+   "en": "November 1986.",
+   "de": "November 1986."
+  },
+  {
+   "s": 41.16,
+   "e": 41.8,
+   "en": "Trevor Berbick.",
+   "de": "Trevor Berbick."
+  },
+  {
+   "s": 41.809,
+   "e": 42.423,
+   "en": "Round two.",
+   "de": "Runde zwei."
+  },
+  {
+   "s": 42.809,
+   "e": 43.861,
+   "en": "It's over.",
+   "de": "Es ist vorbei."
+  },
+  {
+   "s": 44.037,
+   "e": 49.287,
+   "en": "At just 20 years old, he became the youngest heavyweight world champion in boxing history.",
+   "de": "Mit nur 20 Jahren wird er der jüngste Schwergewichts-Weltmeister der Boxgeschichte."
+  },
+  {
+   "s": 49.423,
+   "e": 51.44,
+   "en": "The world calls him Iron Mike.",
+   "de": "Die Welt nennt ihn Iron Mike."
+  },
+  {
+   "s": 51.914,
+   "e": 53.353,
+   "en": "1990, Tokyo.",
+   "de": "1990, Tokio."
+  },
+  {
+   "s": 53.563,
+   "e": 55.142,
+   "en": "Buster Douglas knocks him out.",
+   "de": "Buster Douglas schlägt ihn K.o."
+  },
+  {
+   "s": 55.265,
+   "e": 56.756,
+   "en": "One of the biggest upsets ever.",
+   "de": "Eine der größten Sensationen aller Zeiten."
+  },
+  {
+   "s": 57.23,
+   "e": 61.616,
+   "en": "In 1992, he is convicted of rape and sentenced to six years in prison.",
+   "de": "1992 wird er wegen Vergewaltigung zu sechs Jahren Haft verurteilt."
+  },
+  {
+   "s": 61.738,
+   "e": 62.352,
+   "en": "He denies it.",
+   "de": "Er bestreitet die Tat."
+  },
+  {
+   "s": 62.475,
+   "e": 63.265,
+   "en": "He serves three.",
+   "de": "Er sitzt drei Jahre ab."
+  },
+  {
+   "s": 63.738,
+   "e": 66.721,
+   "en": "After his release, he wins back two world titles.",
+   "de": "Nach seiner Entlassung holt er sich zwei WM-Titel zurück."
+  },
+  {
+   "s": 66.896,
+   "e": 68.388,
+   "en": "1997.",
+   "de": "1997."
+  },
+  {
+   "s": 68.651,
+   "e": 74.089,
+   "en": "In a rematch with Evander Holyfield, he bites Holyfield's ears and is disqualified.",
+   "de": "Im Rückkampf gegen Evander Holyfield beißt er Holyfield in die Ohren und wird disqualifiziert."
+  },
+  {
+   "s": 74.563,
+   "e": 78.072,
+   "en": "In 2005, he walks away from professional boxing.",
+   "de": "2005 beendet er seine Profikarriere."
+  },
+  {
+   "s": 78.545,
+   "e": 80.971,
+   "en": "Later, he talks openly about his mistakes.",
+   "de": "Später spricht er offen über seine Fehler."
+  },
+  {
+   "s": 81.037,
+   "e": 84.984,
+   "en": "His life was filled with victories, mistakes and controversy.",
+   "de": "Sein Leben war voller Siege, Fehler und Kontroversen."
+  },
+  {
+   "s": 85.195,
+   "e": 86.598,
+   "en": "But one thing is certain:",
+   "de": "Doch eines ist sicher:"
+  },
+  {
+   "s": 86.721,
+   "e": 91.409,
+   "en": "Mike Tyson became one of the most unforgettable figures in boxing history.",
+   "de": "Mike Tyson wurde eine der unvergesslichsten Figuren der Boxgeschichte."
+  },
+  {
+   "s": 91.409,
+   "e": 92.462,
+   "en": "Mike Tyson.",
+   "de": "Mike Tyson."
+  },
+  {
+   "s": 92.58,
+   "e": 94.423,
+   "en": "From zero to legend.",
+   "de": "From Zero to Legend."
+  }
+ ]
+}
