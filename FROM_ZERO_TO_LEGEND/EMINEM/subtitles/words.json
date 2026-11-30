@@ -1,0 +1,1401 @@
+{
+ "duration_voice": 96.078,
+ "words": [
+  {
+   "text": "Before",
+   "s": 0.3,
+   "e": 0.727
+  },
+  {
+   "text": "he",
+   "s": 0.727,
+   "e": 0.813
+  },
+  {
+   "text": "became",
+   "s": 0.813,
+   "e": 1.24
+  },
+  {
+   "text": "one",
+   "s": 1.24,
+   "e": 1.326
+  },
+  {
+   "text": "of",
+   "s": 1.326,
+   "e": 1.411
+  },
+  {
+   "text": "the",
+   "s": 1.411,
+   "e": 1.497
+  },
+  {
+   "text": "most",
+   "s": 1.497,
+   "e": 1.753
+  },
+  {
+   "text": "successful",
+   "s": 1.753,
+   "e": 2.351
+  },
+  {
+   "text": "rappers",
+   "s": 2.351,
+   "e": 2.95
+  },
+  {
+   "text": "in",
+   "s": 2.95,
+   "e": 3.035
+  },
+  {
+   "text": "history,",
+   "s": 3.035,
+   "e": 3.544
+  },
+  {
+   "text": "nobody",
+   "s": 3.753,
+   "e": 4.095
+  },
+  {
+   "text": "believed",
+   "s": 4.095,
+   "e": 4.864
+  },
+  {
+   "text": "Marshall",
+   "s": 4.864,
+   "e": 5.291
+  },
+  {
+   "text": "Mathers",
+   "s": 5.291,
+   "e": 5.804
+  },
+  {
+   "text": "would",
+   "s": 5.804,
+   "e": 5.975
+  },
+  {
+   "text": "make",
+   "s": 5.975,
+   "e": 6.232
+  },
+  {
+   "text": "it.",
+   "s": 6.232,
+   "e": 6.488
+  },
+  {
+   "text": "October",
+   "s": 7.035,
+   "e": 7.377
+  },
+  {
+   "text": "17th,",
+   "s": 7.377,
+   "e": 8.061
+  },
+  {
+   "text": "1972,",
+   "s": 8.061,
+   "e": 9.343
+  },
+  {
+   "text": "Marshall",
+   "s": 9.548,
+   "e": 9.89
+  },
+  {
+   "text": "Mathers",
+   "s": 9.89,
+   "e": 10.317
+  },
+  {
+   "text": "is",
+   "s": 10.317,
+   "e": 10.403
+  },
+  {
+   "text": "born",
+   "s": 10.403,
+   "e": 10.744
+  },
+  {
+   "text": "in",
+   "s": 10.744,
+   "e": 10.83
+  },
+  {
+   "text": "St.",
+   "s": 10.83,
+   "e": 11.086
+  },
+  {
+   "text": "Joseph,",
+   "s": 11.086,
+   "e": 11.514
+  },
+  {
+   "text": "Missouri.",
+   "s": 11.514,
+   "e": 11.941
+  },
+  {
+   "text": "His",
+   "s": 12.232,
+   "e": 12.403
+  },
+  {
+   "text": "father",
+   "s": 12.403,
+   "e": 12.659
+  },
+  {
+   "text": "leaves.",
+   "s": 12.659,
+   "e": 13.257
+  },
+  {
+   "text": "His",
+   "s": 13.514,
+   "e": 13.685
+  },
+  {
+   "text": "mother",
+   "s": 13.685,
+   "e": 13.856
+  },
+  {
+   "text": "keeps",
+   "s": 13.856,
+   "e": 14.112
+  },
+  {
+   "text": "moving",
+   "s": 14.112,
+   "e": 14.625
+  },
+  {
+   "text": "between",
+   "s": 14.71,
+   "e": 14.967
+  },
+  {
+   "text": "Missouri",
+   "s": 14.967,
+   "e": 15.479
+  },
+  {
+   "text": "and",
+   "s": 15.565,
+   "e": 15.65
+  },
+  {
+   "text": "Detroit.",
+   "s": 15.65,
+   "e": 16.163
+  },
+  {
+   "text": "At",
+   "s": 16.368,
+   "e": 16.454
+  },
+  {
+   "text": "school,",
+   "s": 16.454,
+   "e": 16.881
+  },
+  {
+   "text": "he",
+   "s": 17.138,
+   "e": 17.223
+  },
+  {
+   "text": "is",
+   "s": 17.223,
+   "e": 17.394
+  },
+  {
+   "text": "bullied",
+   "s": 17.394,
+   "e": 17.992
+  },
+  {
+   "text": "and",
+   "s": 18.078,
+   "e": 18.249
+  },
+  {
+   "text": "beaten.",
+   "s": 18.249,
+   "e": 18.719
+  },
+  {
+   "text": "In",
+   "s": 18.719,
+   "e": 18.881
+  },
+  {
+   "text": "Detroit,",
+   "s": 18.881,
+   "e": 19.479
+  },
+  {
+   "text": "the",
+   "s": 19.65,
+   "e": 19.736
+  },
+  {
+   "text": "teenager",
+   "s": 19.736,
+   "e": 20.334
+  },
+  {
+   "text": "discovers",
+   "s": 20.334,
+   "e": 20.847
+  },
+  {
+   "text": "hip-hop",
+   "s": 20.847,
+   "e": 21.445
+  },
+  {
+   "text": "and",
+   "s": 21.531,
+   "e": 21.616
+  },
+  {
+   "text": "starts",
+   "s": 21.616,
+   "e": 22.044
+  },
+  {
+   "text": "writing",
+   "s": 22.044,
+   "e": 22.385
+  },
+  {
+   "text": "rhymes.",
+   "s": 22.385,
+   "e": 22.984
+  },
+  {
+   "text": "At",
+   "s": 23.189,
+   "e": 23.36
+  },
+  {
+   "text": "night,",
+   "s": 23.36,
+   "e": 23.787
+  },
+  {
+   "text": "he",
+   "s": 23.873,
+   "e": 23.958
+  },
+  {
+   "text": "battles",
+   "s": 23.958,
+   "e": 24.471
+  },
+  {
+   "text": "in",
+   "s": 24.471,
+   "e": 24.642
+  },
+  {
+   "text": "underground",
+   "s": 24.642,
+   "e": 25.24
+  },
+  {
+   "text": "clubs.",
+   "s": 25.24,
+   "e": 25.817
+  },
+  {
+   "text": "The",
+   "s": 25.873,
+   "e": 25.958
+  },
+  {
+   "text": "crowds",
+   "s": 25.958,
+   "e": 26.385
+  },
+  {
+   "text": "doubt",
+   "s": 26.385,
+   "e": 26.642
+  },
+  {
+   "text": "him.",
+   "s": 26.642,
+   "e": 26.984
+  },
+  {
+   "text": "He",
+   "s": 27.155,
+   "e": 27.24
+  },
+  {
+   "text": "loses.",
+   "s": 27.24,
+   "e": 27.924
+  },
+  {
+   "text": "He",
+   "s": 27.958,
+   "e": 28.129
+  },
+  {
+   "text": "keeps",
+   "s": 28.129,
+   "e": 28.471
+  },
+  {
+   "text": "going.",
+   "s": 28.471,
+   "e": 28.898
+  },
+  {
+   "text": "In",
+   "s": 29.274,
+   "e": 29.36
+  },
+  {
+   "text": "1996,",
+   "s": 29.36,
+   "e": 30.471
+  },
+  {
+   "text": "his",
+   "s": 30.556,
+   "e": 30.727
+  },
+  {
+   "text": "first",
+   "s": 30.727,
+   "e": 31.069
+  },
+  {
+   "text": "album,",
+   "s": 31.069,
+   "e": 31.411
+  },
+  {
+   "text": "Infinite,",
+   "s": 31.497,
+   "e": 32.095
+  },
+  {
+   "text": "barely",
+   "s": 32.266,
+   "e": 32.608
+  },
+  {
+   "text": "sells.",
+   "s": 32.608,
+   "e": 33.099
+  },
+  {
+   "text": "In",
+   "s": 33.24,
+   "e": 33.326
+  },
+  {
+   "text": "1997,",
+   "s": 33.326,
+   "e": 34.351
+  },
+  {
+   "text": "he",
+   "s": 34.437,
+   "e": 34.522
+  },
+  {
+   "text": "finishes",
+   "s": 34.522,
+   "e": 34.95
+  },
+  {
+   "text": "second",
+   "s": 34.95,
+   "e": 35.377
+  },
+  {
+   "text": "at",
+   "s": 35.377,
+   "e": 35.462
+  },
+  {
+   "text": "the",
+   "s": 35.462,
+   "e": 35.548
+  },
+  {
+   "text": "Rap",
+   "s": 35.548,
+   "e": 35.804
+  },
+  {
+   "text": "Olympics,",
+   "s": 35.804,
+   "e": 36.403
+  },
+  {
+   "text": "but",
+   "s": 36.608,
+   "e": 36.693
+  },
+  {
+   "text": "his",
+   "s": 36.693,
+   "e": 36.864
+  },
+  {
+   "text": "tape",
+   "s": 36.864,
+   "e": 37.291
+  },
+  {
+   "text": "reaches",
+   "s": 37.377,
+   "e": 37.719
+  },
+  {
+   "text": "Dr.",
+   "s": 37.719,
+   "e": 38.061
+  },
+  {
+   "text": "Dre.",
+   "s": 38.061,
+   "e": 38.535
+  },
+  {
+   "text": "Dre",
+   "s": 38.535,
+   "e": 38.864
+  },
+  {
+   "text": "signs",
+   "s": 38.864,
+   "e": 39.462
+  },
+  {
+   "text": "him",
+   "s": 39.462,
+   "e": 39.804
+  },
+  {
+   "text": "and",
+   "s": 39.89,
+   "e": 40.061
+  },
+  {
+   "text": "the",
+   "s": 40.061,
+   "e": 40.146
+  },
+  {
+   "text": "world",
+   "s": 40.146,
+   "e": 40.574
+  },
+  {
+   "text": "meets",
+   "s": 40.574,
+   "e": 40.83
+  },
+  {
+   "text": "his",
+   "s": 40.83,
+   "e": 41.001
+  },
+  {
+   "text": "alter",
+   "s": 41.001,
+   "e": 41.428
+  },
+  {
+   "text": "ego,",
+   "s": 41.428,
+   "e": 41.941
+  },
+  {
+   "text": "Slim",
+   "s": 42.197,
+   "e": 42.625
+  },
+  {
+   "text": "Shady.",
+   "s": 42.625,
+   "e": 43.223
+  },
+  {
+   "text": "1999,",
+   "s": 43.514,
+   "e": 44.625
+  },
+  {
+   "text": "the",
+   "s": 44.796,
+   "e": 44.881
+  },
+  {
+   "text": "Slim",
+   "s": 44.881,
+   "e": 45.138
+  },
+  {
+   "text": "Shady",
+   "s": 45.138,
+   "e": 45.565
+  },
+  {
+   "text": "LP",
+   "s": 45.565,
+   "e": 46.078
+  },
+  {
+   "text": "wins",
+   "s": 46.078,
+   "e": 46.334
+  },
+  {
+   "text": "a",
+   "s": 46.334,
+   "e": 46.42
+  },
+  {
+   "text": "Grammy.",
+   "s": 46.42,
+   "e": 46.924
+  },
+  {
+   "text": "2000,",
+   "s": 46.967,
+   "e": 47.736
+  },
+  {
+   "text": "the",
+   "s": 47.821,
+   "e": 47.907
+  },
+  {
+   "text": "Marshall",
+   "s": 47.907,
+   "e": 48.334
+  },
+  {
+   "text": "Mathers",
+   "s": 48.334,
+   "e": 48.676
+  },
+  {
+   "text": "LP",
+   "s": 48.676,
+   "e": 49.103
+  },
+  {
+   "text": "sells",
+   "s": 49.103,
+   "e": 49.36
+  },
+  {
+   "text": "1.76",
+   "s": 49.36,
+   "e": 50.556
+  },
+  {
+   "text": "million",
+   "s": 50.556,
+   "e": 50.898
+  },
+  {
+   "text": "copies",
+   "s": 50.898,
+   "e": 51.411
+  },
+  {
+   "text": "in",
+   "s": 51.497,
+   "e": 51.753
+  },
+  {
+   "text": "one",
+   "s": 51.753,
+   "e": 52.009
+  },
+  {
+   "text": "week.",
+   "s": 52.009,
+   "e": 52.437
+  },
+  {
+   "text": "Then",
+   "s": 52.556,
+   "e": 52.984
+  },
+  {
+   "text": "the",
+   "s": 53.069,
+   "e": 53.24
+  },
+  {
+   "text": "Eminem",
+   "s": 53.24,
+   "e": 53.582
+  },
+  {
+   "text": "show,",
+   "s": 53.582,
+   "e": 54.009
+  },
+  {
+   "text": "and",
+   "s": 54.266,
+   "e": 54.437
+  },
+  {
+   "text": "with",
+   "s": 54.437,
+   "e": 54.608
+  },
+  {
+   "text": "8",
+   "s": 54.608,
+   "e": 54.779
+  },
+  {
+   "text": "Mile,",
+   "s": 54.779,
+   "e": 55.12
+  },
+  {
+   "text": "Lose",
+   "s": 55.377,
+   "e": 55.719
+  },
+  {
+   "text": "Yourself",
+   "s": 55.719,
+   "e": 56.232
+  },
+  {
+   "text": "wins",
+   "s": 56.232,
+   "e": 56.659
+  },
+  {
+   "text": "an",
+   "s": 56.659,
+   "e": 56.83
+  },
+  {
+   "text": "Oscar.",
+   "s": 56.83,
+   "e": 57.343
+  },
+  {
+   "text": "Suddenly,",
+   "s": 57.548,
+   "e": 57.975
+  },
+  {
+   "text": "the",
+   "s": 58.146,
+   "e": 58.232
+  },
+  {
+   "text": "kid",
+   "s": 58.232,
+   "e": 58.488
+  },
+  {
+   "text": "from",
+   "s": 58.488,
+   "e": 58.659
+  },
+  {
+   "text": "Detroit",
+   "s": 58.659,
+   "e": 59.176
+  },
+  {
+   "text": "had",
+   "s": 59.176,
+   "e": 59.291
+  },
+  {
+   "text": "become",
+   "s": 59.291,
+   "e": 59.548
+  },
+  {
+   "text": "one",
+   "s": 59.548,
+   "e": 59.633
+  },
+  {
+   "text": "of",
+   "s": 59.633,
+   "e": 59.719
+  },
+  {
+   "text": "the",
+   "s": 59.719,
+   "e": 59.804
+  },
+  {
+   "text": "biggest",
+   "s": 59.804,
+   "e": 60.232
+  },
+  {
+   "text": "names",
+   "s": 60.232,
+   "e": 60.659
+  },
+  {
+   "text": "in",
+   "s": 60.744,
+   "e": 60.83
+  },
+  {
+   "text": "music.",
+   "s": 60.83,
+   "e": 61.428
+  },
+  {
+   "text": "In",
+   "s": 61.514,
+   "e": 61.685
+  },
+  {
+   "text": "2006,",
+   "s": 61.685,
+   "e": 62.796
+  },
+  {
+   "text": "his",
+   "s": 62.881,
+   "e": 63.052
+  },
+  {
+   "text": "best",
+   "s": 63.052,
+   "e": 63.394
+  },
+  {
+   "text": "friend,",
+   "s": 63.394,
+   "e": 63.821
+  },
+  {
+   "text": "Proof,",
+   "s": 63.821,
+   "e": 64.334
+  },
+  {
+   "text": "is",
+   "s": 64.42,
+   "e": 64.591
+  },
+  {
+   "text": "shot",
+   "s": 64.591,
+   "e": 65.189
+  },
+  {
+   "text": "and",
+   "s": 65.189,
+   "e": 65.445
+  },
+  {
+   "text": "killed.",
+   "s": 65.445,
+   "e": 65.958
+  },
+  {
+   "text": "He",
+   "s": 66.249,
+   "e": 66.334
+  },
+  {
+   "text": "becomes",
+   "s": 66.334,
+   "e": 66.59
+  },
+  {
+   "text": "addicted",
+   "s": 66.59,
+   "e": 67.103
+  },
+  {
+   "text": "to",
+   "s": 67.103,
+   "e": 67.183
+  },
+  {
+   "text": "prescription",
+   "s": 67.103,
+   "e": 67.616
+  },
+  {
+   "text": "pills.",
+   "s": 67.616,
+   "e": 68.214
+  },
+  {
+   "text": "In",
+   "s": 68.471,
+   "e": 68.642
+  },
+  {
+   "text": "2007,",
+   "s": 68.642,
+   "e": 69.582
+  },
+  {
+   "text": "an",
+   "s": 69.753,
+   "e": 69.924
+  },
+  {
+   "text": "overdose",
+   "s": 69.924,
+   "e": 70.522
+  },
+  {
+   "text": "nearly",
+   "s": 70.522,
+   "e": 70.949
+  },
+  {
+   "text": "kills",
+   "s": 70.949,
+   "e": 71.291
+  },
+  {
+   "text": "him.",
+   "s": 71.291,
+   "e": 71.548
+  },
+  {
+   "text": "He",
+   "s": 71.838,
+   "e": 71.924
+  },
+  {
+   "text": "withdraws",
+   "s": 71.924,
+   "e": 72.608
+  },
+  {
+   "text": "and",
+   "s": 72.693,
+   "e": 72.864
+  },
+  {
+   "text": "fights",
+   "s": 72.864,
+   "e": 73.206
+  },
+  {
+   "text": "back.",
+   "s": 73.206,
+   "e": 73.608
+  },
+  {
+   "text": "Since",
+   "s": 73.753,
+   "e": 74.009
+  },
+  {
+   "text": "2008,",
+   "s": 74.009,
+   "e": 74.864
+  },
+  {
+   "text": "he",
+   "s": 74.949,
+   "e": 75.035
+  },
+  {
+   "text": "has",
+   "s": 75.035,
+   "e": 75.12
+  },
+  {
+   "text": "been",
+   "s": 75.12,
+   "e": 75.291
+  },
+  {
+   "text": "sober.",
+   "s": 75.291,
+   "e": 75.804
+  },
+  {
+   "text": "His",
+   "s": 75.838,
+   "e": 76.009
+  },
+  {
+   "text": "album,",
+   "s": 76.009,
+   "e": 76.437
+  },
+  {
+   "text": "Recovery,",
+   "s": 76.522,
+   "e": 77.12
+  },
+  {
+   "text": "becomes",
+   "s": 77.206,
+   "e": 77.548
+  },
+  {
+   "text": "the",
+   "s": 77.548,
+   "e": 77.633
+  },
+  {
+   "text": "world's",
+   "s": 77.633,
+   "e": 77.975
+  },
+  {
+   "text": "best-selling",
+   "s": 77.975,
+   "e": 78.573
+  },
+  {
+   "text": "album",
+   "s": 78.573,
+   "e": 78.915
+  },
+  {
+   "text": "of",
+   "s": 78.915,
+   "e": 79.001
+  },
+  {
+   "text": "2010.",
+   "s": 79.001,
+   "e": 79.971
+  },
+  {
+   "text": "In",
+   "s": 80.061,
+   "e": 80.232
+  },
+  {
+   "text": "2022,",
+   "s": 80.232,
+   "e": 81.39
+  },
+  {
+   "text": "he",
+   "s": 81.39,
+   "e": 81.548
+  },
+  {
+   "text": "enters",
+   "s": 81.548,
+   "e": 81.975
+  },
+  {
+   "text": "the",
+   "s": 81.975,
+   "e": 82.146
+  },
+  {
+   "text": "rock",
+   "s": 82.146,
+   "e": 82.402
+  },
+  {
+   "text": "and",
+   "s": 82.402,
+   "e": 82.488
+  },
+  {
+   "text": "roll",
+   "s": 82.488,
+   "e": 82.83
+  },
+  {
+   "text": "hall",
+   "s": 82.83,
+   "e": 83.086
+  },
+  {
+   "text": "of",
+   "s": 83.086,
+   "e": 83.172
+  },
+  {
+   "text": "fame.",
+   "s": 83.172,
+   "e": 83.685
+  },
+  {
+   "text": "He",
+   "s": 83.941,
+   "e": 84.112
+  },
+  {
+   "text": "lost",
+   "s": 84.112,
+   "e": 84.539
+  },
+  {
+   "text": "his",
+   "s": 84.539,
+   "e": 84.625
+  },
+  {
+   "text": "way,",
+   "s": 84.625,
+   "e": 85.223
+  },
+  {
+   "text": "fought",
+   "s": 85.479,
+   "e": 85.736
+  },
+  {
+   "text": "his",
+   "s": 85.736,
+   "e": 85.992
+  },
+  {
+   "text": "demons,",
+   "s": 85.992,
+   "e": 86.676
+  },
+  {
+   "text": "and",
+   "s": 86.761,
+   "e": 86.932
+  },
+  {
+   "text": "came",
+   "s": 86.932,
+   "e": 87.274
+  },
+  {
+   "text": "back",
+   "s": 87.274,
+   "e": 87.616
+  },
+  {
+   "text": "stronger.",
+   "s": 87.616,
+   "e": 88.385
+  },
+  {
+   "text": "Marshall",
+   "s": 88.59,
+   "e": 89.103
+  },
+  {
+   "text": "Mathers",
+   "s": 89.103,
+   "e": 89.616
+  },
+  {
+   "text": "proved",
+   "s": 89.616,
+   "e": 89.958
+  },
+  {
+   "text": "that",
+   "s": 89.958,
+   "e": 90.043
+  },
+  {
+   "text": "your",
+   "s": 90.043,
+   "e": 90.214
+  },
+  {
+   "text": "past",
+   "s": 90.214,
+   "e": 90.898
+  },
+  {
+   "text": "doesn't",
+   "s": 90.984,
+   "e": 91.411
+  },
+  {
+   "text": "have",
+   "s": 91.411,
+   "e": 91.582
+  },
+  {
+   "text": "to",
+   "s": 91.582,
+   "e": 91.667
+  },
+  {
+   "text": "define",
+   "s": 91.667,
+   "e": 92.18
+  },
+  {
+   "text": "your",
+   "s": 92.18,
+   "e": 92.266
+  },
+  {
+   "text": "future.",
+   "s": 92.266,
+   "e": 92.779
+  },
+  {
+   "text": "Eminem,",
+   "s": 93.155,
+   "e": 93.838
+  },
+  {
+   "text": "from",
+   "s": 93.958,
+   "e": 94.129
+  },
+  {
+   "text": "zero",
+   "s": 94.129,
+   "e": 94.727
+  },
+  {
+   "text": "to",
+   "s": 94.984,
+   "e": 95.155
+  },
+  {
+   "text": "legend.",
+   "s": 95.155,
+   "e": 95.924
+  }
+ ],
+ "sentences": [
+  {
+   "s": 0.3,
+   "e": 6.488,
+   "en": "Before he became one of the most successful rappers in history, nobody believed Marshall Mathers would make it.",
+   "de": "Bevor er einer der erfolgreichsten Rapper der Geschichte wurde, glaubte niemand, dass Marshall Mathers es schaffen würde."
+  },
+  {
+   "s": 7.035,
+   "e": 9.343,
+   "en": "October seventeenth, 1972.",
+   "de": "17. Oktober 1972."
+  },
+  {
+   "s": 9.548,
+   "e": 11.941,
+   "en": "Marshall Mathers is born in St. Joseph, Missouri.",
+   "de": "Marshall Mathers kommt in St. Joseph, Missouri zur Welt."
+  },
+  {
+   "s": 12.232,
+   "e": 13.257,
+   "en": "His father leaves.",
+   "de": "Sein Vater geht."
+  },
+  {
+   "s": 13.514,
+   "e": 16.163,
+   "en": "His mother keeps moving, between Missouri and Detroit.",
+   "de": "Seine Mutter zieht immer wieder um, zwischen Missouri und Detroit."
+  },
+  {
+   "s": 16.368,
+   "e": 18.719,
+   "en": "At school, he is bullied and beaten.",
+   "de": "In der Schule wird er gemobbt und verprügelt."
+  },
+  {
+   "s": 18.719,
+   "e": 22.984,
+   "en": "In Detroit, the teenager discovers hip-hop and starts writing rhymes.",
+   "de": "In Detroit entdeckt der Teenager Hip-Hop und schreibt eigene Reime."
+  },
+  {
+   "s": 23.189,
+   "e": 25.817,
+   "en": "At night, he battles in underground clubs.",
+   "de": "Nachts tritt er in Underground-Clubs zu Rap-Battles an."
+  },
+  {
+   "s": 25.873,
+   "e": 26.984,
+   "en": "The crowds doubt him.",
+   "de": "Das Publikum zweifelt an ihm."
+  },
+  {
+   "s": 27.155,
+   "e": 27.924,
+   "en": "He loses.",
+   "de": "Er verliert."
+  },
+  {
+   "s": 27.958,
+   "e": 28.898,
+   "en": "He keeps going.",
+   "de": "Er macht weiter."
+  },
+  {
+   "s": 29.274,
+   "e": 33.099,
+   "en": "In 1996, his first album, Infinite, barely sells.",
+   "de": "1996 verkauft sich sein erstes Album Infinite kaum."
+  },
+  {
+   "s": 33.24,
+   "e": 36.403,
+   "en": "In 1997, he finishes second at the Rap Olympics.",
+   "de": "1997 wird er Zweiter bei der Rap Olympics."
+  },
+  {
+   "s": 36.608,
+   "e": 38.535,
+   "en": "But his tape reaches Dr. Dre.",
+   "de": "Doch sein Tape landet bei Dr. Dre."
+  },
+  {
+   "s": 38.535,
+   "e": 41.941,
+   "en": "Dre signs him, and the world meets his alter ego:",
+   "de": "Dre nimmt ihn unter Vertrag, und die Welt lernt sein Alter Ego kennen:"
+  },
+  {
+   "s": 42.197,
+   "e": 43.223,
+   "en": "Slim Shady.",
+   "de": "Slim Shady."
+  },
+  {
+   "s": 43.514,
+   "e": 44.625,
+   "en": "1999.",
+   "de": "1999."
+  },
+  {
+   "s": 44.796,
+   "e": 46.924,
+   "en": "The Slim Shady LP wins a Grammy.",
+   "de": "The Slim Shady LP gewinnt einen Grammy."
+  },
+  {
+   "s": 46.967,
+   "e": 47.736,
+   "en": "2000.",
+   "de": "2000."
+  },
+  {
+   "s": 47.821,
+   "e": 52.437,
+   "en": "The Marshall Mathers LP sells 1.76 million copies in one week.",
+   "de": "The Marshall Mathers LP verkauft sich 1,76 Millionen Mal in einer Woche."
+  },
+  {
+   "s": 52.556,
+   "e": 54.009,
+   "en": "Then The Eminem Show.",
+   "de": "Dann The Eminem Show."
+  },
+  {
+   "s": 54.266,
+   "e": 57.343,
+   "en": "And with 8 Mile, Lose Yourself wins an Oscar.",
+   "de": "Und mit 8 Mile gewinnt Lose Yourself einen Oscar."
+  },
+  {
+   "s": 57.548,
+   "e": 61.428,
+   "en": "Suddenly, the kid from Detroit had become one of the biggest names in music.",
+   "de": "Plötzlich war der Junge aus Detroit einer der größten Namen der Musik."
+  },
+  {
+   "s": 61.514,
+   "e": 65.958,
+   "en": "In 2006, his best friend Proof is shot and killed.",
+   "de": "2006 wird sein bester Freund Proof erschossen."
+  },
+  {
+   "s": 66.249,
+   "e": 68.214,
+   "en": "He becomes addicted to prescription pills.",
+   "de": "Er wird abhängig von Medikamenten."
+  },
+  {
+   "s": 68.471,
+   "e": 71.548,
+   "en": "In 2007, an overdose nearly kills him.",
+   "de": "2007 hätte ihn eine Überdosis fast das Leben gekostet."
+  },
+  {
+   "s": 71.838,
+   "e": 73.608,
+   "en": "He withdraws and fights back.",
+   "de": "Er zieht sich zurück und kämpft."
+  },
+  {
+   "s": 73.753,
+   "e": 75.804,
+   "en": "Since 2008, he has been sober.",
+   "de": "Seit 2008 ist er clean."
+  },
+  {
+   "s": 75.838,
+   "e": 79.971,
+   "en": "His album Recovery becomes the world's best-selling album of 2010.",
+   "de": "Sein Album Recovery wird das meistverkaufte Album der Welt 2010."
+  },
+  {
+   "s": 80.061,
+   "e": 83.685,
+   "en": "In 2022, he enters the Rock and Roll Hall of Fame.",
+   "de": "2022 wird er in die Rock and Roll Hall of Fame aufgenommen."
+  },
+  {
+   "s": 83.941,
+   "e": 88.385,
+   "en": "He lost his way, fought his demons and came back stronger.",
+   "de": "Er verlor seinen Weg, besiegte seine Dämonen und kam stärker zurück."
+  },
+  {
+   "s": 88.59,
+   "e": 92.779,
+   "en": "Marshall Mathers proved that your past doesn't have to define your future.",
+   "de": "Marshall Mathers bewies, dass die Vergangenheit nicht die Zukunft bestimmen muss."
+  },
+  {
+   "s": 93.155,
+   "e": 93.838,
+   "en": "Eminem.",
+   "de": "Eminem."
+  },
+  {
+   "s": 93.958,
+   "e": 95.924,
+   "en": "From zero to legend.",
+   "de": "From Zero to Legend."
+  }
+ ]
+}
