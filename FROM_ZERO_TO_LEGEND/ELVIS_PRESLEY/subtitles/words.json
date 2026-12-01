@@ -1,0 +1,1432 @@
+{
+ "duration_voice": 93.674,
+ "words": [
+  {
+   "text": "Today,",
+   "s": 0.3,
+   "e": 0.909
+  },
+  {
+   "text": "he's",
+   "s": 0.996,
+   "e": 1.17
+  },
+  {
+   "text": "called",
+   "s": 1.17,
+   "e": 1.517
+  },
+  {
+   "text": "the",
+   "s": 1.517,
+   "e": 1.604
+  },
+  {
+   "text": "King",
+   "s": 1.604,
+   "e": 2.039
+  },
+  {
+   "text": "of",
+   "s": 2.039,
+   "e": 2.213
+  },
+  {
+   "text": "Rock",
+   "s": 2.213,
+   "e": 2.387
+  },
+  {
+   "text": "and",
+   "s": 2.387,
+   "e": 2.561
+  },
+  {
+   "text": "Roll.",
+   "s": 2.561,
+   "e": 2.909
+  },
+  {
+   "text": "But",
+   "s": 3.204,
+   "e": 3.291
+  },
+  {
+   "text": "he",
+   "s": 3.291,
+   "e": 3.378
+  },
+  {
+   "text": "started",
+   "s": 3.378,
+   "e": 3.987
+  },
+  {
+   "text": "as",
+   "s": 4.074,
+   "e": 4.248
+  },
+  {
+   "text": "a",
+   "s": 4.248,
+   "e": 4.328
+  },
+  {
+   "text": "poor,",
+   "s": 4.248,
+   "e": 4.857
+  },
+  {
+   "text": "shy",
+   "s": 4.857,
+   "e": 5.204
+  },
+  {
+   "text": "boy",
+   "s": 5.204,
+   "e": 5.639
+  },
+  {
+   "text": "nobody",
+   "s": 5.639,
+   "e": 6.074
+  },
+  {
+   "text": "believed",
+   "s": 6.074,
+   "e": 6.509
+  },
+  {
+   "text": "in.",
+   "s": 6.509,
+   "e": 6.683
+  },
+  {
+   "text": "January",
+   "s": 7.239,
+   "e": 7.848
+  },
+  {
+   "text": "eighth,",
+   "s": 7.848,
+   "e": 8.283
+  },
+  {
+   "text": "1935.",
+   "s": 8.283,
+   "e": 9.587
+  },
+  {
+   "text": "Elvis",
+   "s": 9.796,
+   "e": 10.143
+  },
+  {
+   "text": "Presley",
+   "s": 10.143,
+   "e": 10.578
+  },
+  {
+   "text": "is",
+   "s": 10.578,
+   "e": 10.665
+  },
+  {
+   "text": "born",
+   "s": 10.665,
+   "e": 11.1
+  },
+  {
+   "text": "in",
+   "s": 11.1,
+   "e": 11.187
+  },
+  {
+   "text": "a",
+   "s": 11.187,
+   "e": 11.274
+  },
+  {
+   "text": "two-room",
+   "s": 11.274,
+   "e": 11.883
+  },
+  {
+   "text": "house",
+   "s": 11.883,
+   "e": 12.404
+  },
+  {
+   "text": "in",
+   "s": 12.404,
+   "e": 12.578
+  },
+  {
+   "text": "Tupelo,",
+   "s": 12.578,
+   "e": 13.013
+  },
+  {
+   "text": "Mississippi.",
+   "s": 13.013,
+   "e": 13.535
+  },
+  {
+   "text": "His",
+   "s": 13.743,
+   "e": 13.83
+  },
+  {
+   "text": "twin",
+   "s": 13.83,
+   "e": 14.091
+  },
+  {
+   "text": "brother",
+   "s": 14.091,
+   "e": 14.526
+  },
+  {
+   "text": "doesn't",
+   "s": 14.613,
+   "e": 14.961
+  },
+  {
+   "text": "survive.",
+   "s": 14.961,
+   "e": 15.483
+  },
+  {
+   "text": "When",
+   "s": 15.865,
+   "e": 15.952
+  },
+  {
+   "text": "Elvis",
+   "s": 15.952,
+   "e": 16.3
+  },
+  {
+   "text": "is",
+   "s": 16.3,
+   "e": 16.474
+  },
+  {
+   "text": "three,",
+   "s": 16.474,
+   "e": 16.822
+  },
+  {
+   "text": "his",
+   "s": 16.996,
+   "e": 17.17
+  },
+  {
+   "text": "father",
+   "s": 17.17,
+   "e": 17.43
+  },
+  {
+   "text": "goes",
+   "s": 17.43,
+   "e": 17.691
+  },
+  {
+   "text": "to",
+   "s": 17.691,
+   "e": 17.865
+  },
+  {
+   "text": "prison.",
+   "s": 17.865,
+   "e": 18.213
+  },
+  {
+   "text": "The",
+   "s": 18.422,
+   "e": 18.502
+  },
+  {
+   "text": "family",
+   "s": 18.422,
+   "e": 18.943
+  },
+  {
+   "text": "loses",
+   "s": 18.943,
+   "e": 19.378
+  },
+  {
+   "text": "the",
+   "s": 19.378,
+   "e": 19.465
+  },
+  {
+   "text": "house.",
+   "s": 19.465,
+   "e": 19.9
+  },
+  {
+   "text": "At",
+   "s": 20.283,
+   "e": 20.37
+  },
+  {
+   "text": "eleven,",
+   "s": 20.37,
+   "e": 20.717
+  },
+  {
+   "text": "he",
+   "s": 20.839,
+   "e": 21.013
+  },
+  {
+   "text": "gets",
+   "s": 21.013,
+   "e": 21.448
+  },
+  {
+   "text": "his",
+   "s": 21.448,
+   "e": 21.709
+  },
+  {
+   "text": "first",
+   "s": 21.709,
+   "e": 22.143
+  },
+  {
+   "text": "guitar.",
+   "s": 22.143,
+   "e": 22.665
+  },
+  {
+   "text": "In",
+   "s": 22.7,
+   "e": 22.874
+  },
+  {
+   "text": "1948,",
+   "s": 22.874,
+   "e": 24.091
+  },
+  {
+   "text": "they",
+   "s": 24.178,
+   "e": 24.265
+  },
+  {
+   "text": "move",
+   "s": 24.265,
+   "e": 24.613
+  },
+  {
+   "text": "to",
+   "s": 24.613,
+   "e": 24.7
+  },
+  {
+   "text": "Memphis.",
+   "s": 24.7,
+   "e": 25.222
+  },
+  {
+   "text": "After",
+   "s": 25.43,
+   "e": 25.691
+  },
+  {
+   "text": "school,",
+   "s": 25.691,
+   "e": 26.213
+  },
+  {
+   "text": "he",
+   "s": 26.3,
+   "e": 26.387
+  },
+  {
+   "text": "drives",
+   "s": 26.387,
+   "e": 26.735
+  },
+  {
+   "text": "a",
+   "s": 26.735,
+   "e": 26.822
+  },
+  {
+   "text": "truck.",
+   "s": 26.822,
+   "e": 27.17
+  },
+  {
+   "text": "In",
+   "s": 27.465,
+   "e": 27.552
+  },
+  {
+   "text": "1953,",
+   "s": 27.552,
+   "e": 28.596
+  },
+  {
+   "text": "he",
+   "s": 28.77,
+   "e": 28.943
+  },
+  {
+   "text": "pays",
+   "s": 28.943,
+   "e": 29.204
+  },
+  {
+   "text": "a",
+   "s": 29.204,
+   "e": 29.291
+  },
+  {
+   "text": "few",
+   "s": 29.291,
+   "e": 29.465
+  },
+  {
+   "text": "dollars",
+   "s": 29.465,
+   "e": 29.987
+  },
+  {
+   "text": "to",
+   "s": 29.987,
+   "e": 30.074
+  },
+  {
+   "text": "record",
+   "s": 30.074,
+   "e": 30.422
+  },
+  {
+   "text": "a",
+   "s": 30.422,
+   "e": 30.502
+  },
+  {
+   "text": "song",
+   "s": 30.422,
+   "e": 30.857
+  },
+  {
+   "text": "for",
+   "s": 30.857,
+   "e": 31.03
+  },
+  {
+   "text": "his",
+   "s": 31.03,
+   "e": 31.117
+  },
+  {
+   "text": "mother.",
+   "s": 31.117,
+   "e": 31.378
+  },
+  {
+   "text": "A",
+   "s": 31.848,
+   "e": 31.928
+  },
+  {
+   "text": "year",
+   "s": 31.848,
+   "e": 32.022
+  },
+  {
+   "text": "later,",
+   "s": 32.022,
+   "e": 32.37
+  },
+  {
+   "text": "Sam",
+   "s": 32.717,
+   "e": 33.065
+  },
+  {
+   "text": "Phillips",
+   "s": 33.065,
+   "e": 33.413
+  },
+  {
+   "text": "at",
+   "s": 33.413,
+   "e": 33.587
+  },
+  {
+   "text": "Sun",
+   "s": 33.587,
+   "e": 33.761
+  },
+  {
+   "text": "Records",
+   "s": 33.761,
+   "e": 34.196
+  },
+  {
+   "text": "gives",
+   "s": 34.196,
+   "e": 34.37
+  },
+  {
+   "text": "him",
+   "s": 34.37,
+   "e": 34.457
+  },
+  {
+   "text": "a",
+   "s": 34.457,
+   "e": 34.543
+  },
+  {
+   "text": "chance.",
+   "s": 34.543,
+   "e": 34.978
+  },
+  {
+   "text": "But",
+   "s": 35.361,
+   "e": 35.448
+  },
+  {
+   "text": "at",
+   "s": 35.448,
+   "e": 35.535
+  },
+  {
+   "text": "the",
+   "s": 35.535,
+   "e": 35.615
+  },
+  {
+   "text": "Grand",
+   "s": 35.535,
+   "e": 35.883
+  },
+  {
+   "text": "Ole",
+   "s": 35.883,
+   "e": 36.057
+  },
+  {
+   "text": "Opry,",
+   "s": 36.057,
+   "e": 36.491
+  },
+  {
+   "text": "the",
+   "s": 36.665,
+   "e": 36.752
+  },
+  {
+   "text": "crowd",
+   "s": 36.752,
+   "e": 37.187
+  },
+  {
+   "text": "stays",
+   "s": 37.187,
+   "e": 37.622
+  },
+  {
+   "text": "cold.",
+   "s": 37.622,
+   "e": 38.057
+  },
+  {
+   "text": "He",
+   "s": 38.178,
+   "e": 38.265
+  },
+  {
+   "text": "is",
+   "s": 38.265,
+   "e": 38.352
+  },
+  {
+   "text": "never",
+   "s": 38.352,
+   "e": 38.787
+  },
+  {
+   "text": "invited",
+   "s": 38.874,
+   "e": 39.222
+  },
+  {
+   "text": "back.",
+   "s": 39.222,
+   "e": 39.483
+  },
+  {
+   "text": "He",
+   "s": 39.952,
+   "e": 40.039
+  },
+  {
+   "text": "doesn't",
+   "s": 40.039,
+   "e": 40.3
+  },
+  {
+   "text": "quit.",
+   "s": 40.3,
+   "e": 40.648
+  },
+  {
+   "text": "In",
+   "s": 40.943,
+   "e": 41.03
+  },
+  {
+   "text": "1955,",
+   "s": 41.03,
+   "e": 42.248
+  },
+  {
+   "text": "RCA",
+   "s": 42.422,
+   "e": 42.943
+  },
+  {
+   "text": "buys",
+   "s": 42.943,
+   "e": 43.291
+  },
+  {
+   "text": "his",
+   "s": 43.291,
+   "e": 43.465
+  },
+  {
+   "text": "contract",
+   "s": 43.465,
+   "e": 44.161
+  },
+  {
+   "text": "for",
+   "s": 44.248,
+   "e": 44.422
+  },
+  {
+   "text": "forty",
+   "s": 44.422,
+   "e": 44.914
+  },
+  {
+   "text": "thousand",
+   "s": 44.914,
+   "e": 45.407
+  },
+  {
+   "text": "dollars.",
+   "s": 45.407,
+   "e": 45.9
+  },
+  {
+   "text": "In",
+   "s": 45.943,
+   "e": 46.109
+  },
+  {
+   "text": "1956,",
+   "s": 46.109,
+   "e": 47.5
+  },
+  {
+   "text": "Heartbreak",
+   "s": 47.761,
+   "e": 48.283
+  },
+  {
+   "text": "Hotel",
+   "s": 48.283,
+   "e": 48.891
+  },
+  {
+   "text": "hits",
+   "s": 48.978,
+   "e": 49.239
+  },
+  {
+   "text": "number",
+   "s": 49.239,
+   "e": 49.5
+  },
+  {
+   "text": "one.",
+   "s": 49.5,
+   "e": 49.848
+  },
+  {
+   "text": "On",
+   "s": 50.23,
+   "e": 50.317
+  },
+  {
+   "text": "The",
+   "s": 50.317,
+   "e": 50.491
+  },
+  {
+   "text": "Ed",
+   "s": 50.491,
+   "e": 50.578
+  },
+  {
+   "text": "Sullivan",
+   "s": 50.578,
+   "e": 50.926
+  },
+  {
+   "text": "Show,",
+   "s": 50.926,
+   "e": 51.274
+  },
+  {
+   "text": "America",
+   "s": 51.709,
+   "e": 52.404
+  },
+  {
+   "text": "is",
+   "s": 52.578,
+   "e": 52.752
+  },
+  {
+   "text": "watching.",
+   "s": 52.752,
+   "e": 53.187
+  },
+  {
+   "text": "Then,",
+   "s": 53.657,
+   "e": 54.004
+  },
+  {
+   "text": "in",
+   "s": 54.178,
+   "e": 54.265
+  },
+  {
+   "text": "1958,",
+   "s": 54.265,
+   "e": 55.309
+  },
+  {
+   "text": "the",
+   "s": 55.483,
+   "e": 55.57
+  },
+  {
+   "text": "Army",
+   "s": 55.57,
+   "e": 55.83
+  },
+  {
+   "text": "drafts",
+   "s": 55.83,
+   "e": 56.178
+  },
+  {
+   "text": "him.",
+   "s": 56.178,
+   "e": 56.352
+  },
+  {
+   "text": "That",
+   "s": 56.735,
+   "e": 56.822
+  },
+  {
+   "text": "same",
+   "s": 56.822,
+   "e": 57.083
+  },
+  {
+   "text": "year,",
+   "s": 57.083,
+   "e": 57.343
+  },
+  {
+   "text": "his",
+   "s": 57.465,
+   "e": 57.639
+  },
+  {
+   "text": "mother",
+   "s": 57.639,
+   "e": 57.9
+  },
+  {
+   "text": "dies.",
+   "s": 57.9,
+   "e": 58.335
+  },
+  {
+   "text": "In",
+   "s": 58.978,
+   "e": 59.065
+  },
+  {
+   "text": "the",
+   "s": 59.065,
+   "e": 59.152
+  },
+  {
+   "text": "sixties,",
+   "s": 59.152,
+   "e": 59.587
+  },
+  {
+   "text": "he",
+   "s": 59.848,
+   "e": 59.935
+  },
+  {
+   "text": "stops",
+   "s": 59.935,
+   "e": 60.196
+  },
+  {
+   "text": "touring",
+   "s": 60.196,
+   "e": 60.717
+  },
+  {
+   "text": "and",
+   "s": 60.804,
+   "e": 60.891
+  },
+  {
+   "text": "makes",
+   "s": 60.891,
+   "e": 61.152
+  },
+  {
+   "text": "film",
+   "s": 61.152,
+   "e": 61.587
+  },
+  {
+   "text": "after",
+   "s": 61.587,
+   "e": 61.848
+  },
+  {
+   "text": "film.",
+   "s": 61.848,
+   "e": 62.283
+  },
+  {
+   "text": "In",
+   "s": 62.491,
+   "e": 62.578
+  },
+  {
+   "text": "1968,",
+   "s": 62.578,
+   "e": 63.622
+  },
+  {
+   "text": "dressed",
+   "s": 63.709,
+   "e": 64.056
+  },
+  {
+   "text": "in",
+   "s": 64.056,
+   "e": 64.23
+  },
+  {
+   "text": "black",
+   "s": 64.23,
+   "e": 64.491
+  },
+  {
+   "text": "leather,",
+   "s": 64.491,
+   "e": 64.839
+  },
+  {
+   "text": "he",
+   "s": 64.926,
+   "e": 65.1
+  },
+  {
+   "text": "returns",
+   "s": 65.1,
+   "e": 65.535
+  },
+  {
+   "text": "to",
+   "s": 65.535,
+   "e": 65.622
+  },
+  {
+   "text": "the",
+   "s": 65.622,
+   "e": 65.709
+  },
+  {
+   "text": "stage",
+   "s": 65.709,
+   "e": 66.269
+  },
+  {
+   "text": "and",
+   "s": 66.269,
+   "e": 66.439
+  },
+  {
+   "text": "wins",
+   "s": 66.439,
+   "e": 66.787
+  },
+  {
+   "text": "everyone",
+   "s": 66.874,
+   "e": 67.396
+  },
+  {
+   "text": "back.",
+   "s": 67.396,
+   "e": 67.696
+  },
+  {
+   "text": "In",
+   "s": 67.696,
+   "e": 67.865
+  },
+  {
+   "text": "1973,",
+   "s": 67.865,
+   "e": 69.065
+  },
+  {
+   "text": "Aloha",
+   "s": 69.065,
+   "e": 69.639
+  },
+  {
+   "text": "from",
+   "s": 69.639,
+   "e": 69.9
+  },
+  {
+   "text": "Hawaii",
+   "s": 69.9,
+   "e": 70.509
+  },
+  {
+   "text": "is",
+   "s": 70.596,
+   "e": 70.769
+  },
+  {
+   "text": "sent",
+   "s": 70.769,
+   "e": 71.03
+  },
+  {
+   "text": "by",
+   "s": 71.03,
+   "e": 71.117
+  },
+  {
+   "text": "satellite",
+   "s": 71.117,
+   "e": 71.726
+  },
+  {
+   "text": "to",
+   "s": 71.726,
+   "e": 71.9
+  },
+  {
+   "text": "more",
+   "s": 71.9,
+   "e": 71.987
+  },
+  {
+   "text": "than",
+   "s": 71.987,
+   "e": 72.161
+  },
+  {
+   "text": "forty",
+   "s": 72.161,
+   "e": 72.596
+  },
+  {
+   "text": "countries.",
+   "s": 72.596,
+   "e": 73.117
+  },
+  {
+   "text": "On",
+   "s": 73.935,
+   "e": 74.022
+  },
+  {
+   "text": "August",
+   "s": 74.022,
+   "e": 74.369
+  },
+  {
+   "text": "sixteenth,",
+   "s": 74.369,
+   "e": 75.065
+  },
+  {
+   "text": "1977,",
+   "s": 75.065,
+   "e": 76.196
+  },
+  {
+   "text": "Elvis",
+   "s": 76.491,
+   "e": 76.839
+  },
+  {
+   "text": "dies",
+   "s": 76.839,
+   "e": 77.274
+  },
+  {
+   "text": "at",
+   "s": 77.448,
+   "e": 77.535
+  },
+  {
+   "text": "just",
+   "s": 77.535,
+   "e": 77.795
+  },
+  {
+   "text": "forty-two.",
+   "s": 77.795,
+   "e": 78.404
+  },
+  {
+   "text": "But",
+   "s": 78.961,
+   "e": 79.048
+  },
+  {
+   "text": "his",
+   "s": 79.048,
+   "e": 79.135
+  },
+  {
+   "text": "voice",
+   "s": 79.135,
+   "e": 79.622
+  },
+  {
+   "text": "never",
+   "s": 79.622,
+   "e": 79.865
+  },
+  {
+   "text": "left.",
+   "s": 79.865,
+   "e": 80.213
+  },
+  {
+   "text": "He",
+   "s": 80.508,
+   "e": 80.595
+  },
+  {
+   "text": "became",
+   "s": 80.595,
+   "e": 80.856
+  },
+  {
+   "text": "one",
+   "s": 80.856,
+   "e": 80.943
+  },
+  {
+   "text": "of",
+   "s": 80.943,
+   "e": 81.03
+  },
+  {
+   "text": "the",
+   "s": 81.03,
+   "e": 81.117
+  },
+  {
+   "text": "best-selling",
+   "s": 81.117,
+   "e": 81.726
+  },
+  {
+   "text": "solo",
+   "s": 81.726,
+   "e": 82.074
+  },
+  {
+   "text": "artists",
+   "s": 82.074,
+   "e": 82.508
+  },
+  {
+   "text": "in",
+   "s": 82.508,
+   "e": 82.682
+  },
+  {
+   "text": "history.",
+   "s": 82.682,
+   "e": 83.204
+  },
+  {
+   "text": "From",
+   "s": 83.848,
+   "e": 83.935
+  },
+  {
+   "text": "a",
+   "s": 83.935,
+   "e": 84.022
+  },
+  {
+   "text": "poor",
+   "s": 84.022,
+   "e": 84.369
+  },
+  {
+   "text": "boy",
+   "s": 84.369,
+   "e": 84.63
+  },
+  {
+   "text": "in",
+   "s": 84.63,
+   "e": 84.717
+  },
+  {
+   "text": "Tupelo",
+   "s": 84.717,
+   "e": 85.239
+  },
+  {
+   "text": "to",
+   "s": 85.239,
+   "e": 85.319
+  },
+  {
+   "text": "the",
+   "s": 85.274,
+   "e": 85.448
+  },
+  {
+   "text": "King",
+   "s": 85.448,
+   "e": 85.795
+  },
+  {
+   "text": "of",
+   "s": 85.795,
+   "e": 85.969
+  },
+  {
+   "text": "Rock",
+   "s": 85.969,
+   "e": 86.143
+  },
+  {
+   "text": "and",
+   "s": 86.143,
+   "e": 86.317
+  },
+  {
+   "text": "Roll.",
+   "s": 86.317,
+   "e": 86.578
+  },
+  {
+   "text": "Elvis",
+   "s": 86.874,
+   "e": 87.221
+  },
+  {
+   "text": "Presley",
+   "s": 87.221,
+   "e": 87.569
+  },
+  {
+   "text": "proved",
+   "s": 87.569,
+   "e": 88.265
+  },
+  {
+   "text": "that",
+   "s": 88.352,
+   "e": 88.526
+  },
+  {
+   "text": "where",
+   "s": 88.526,
+   "e": 88.613
+  },
+  {
+   "text": "you",
+   "s": 88.613,
+   "e": 88.7
+  },
+  {
+   "text": "start",
+   "s": 88.7,
+   "e": 89.204
+  },
+  {
+   "text": "doesn't",
+   "s": 89.204,
+   "e": 89.43
+  },
+  {
+   "text": "decide",
+   "s": 89.43,
+   "e": 89.952
+  },
+  {
+   "text": "where",
+   "s": 89.952,
+   "e": 90.039
+  },
+  {
+   "text": "you",
+   "s": 90.039,
+   "e": 90.213
+  },
+  {
+   "text": "end.",
+   "s": 90.213,
+   "e": 90.552
+  },
+  {
+   "text": "Elvis",
+   "s": 90.595,
+   "e": 91.117
+  },
+  {
+   "text": "Presley.",
+   "s": 91.117,
+   "e": 91.726
+  },
+  {
+   "text": "From",
+   "s": 91.761,
+   "e": 91.934
+  },
+  {
+   "text": "zero",
+   "s": 91.934,
+   "e": 92.717
+  },
+  {
+   "text": "to",
+   "s": 92.804,
+   "e": 92.978
+  },
+  {
+   "text": "legend.",
+   "s": 92.978,
+   "e": 93.5
+  }
+ ],
+ "sentences": [
+  {
+   "s": 0.3,
+   "e": 2.909,
+   "en": "Today, he's called the King of Rock and Roll.",
+   "de": "Heute nennt man ihn den King of Rock 'n' Roll."
+  },
+  {
+   "s": 3.204,
+   "e": 6.683,
+   "en": "But he started as a poor, shy boy nobody believed in.",
+   "de": "Doch er begann als armer, schüchterner Junge, an den niemand glaubte."
+  },
+  {
+   "s": 7.239,
+   "e": 9.587,
+   "en": "January eighth, 1935.",
+   "de": "8. Januar 1935."
+  },
+  {
+   "s": 9.796,
+   "e": 13.535,
+   "en": "Elvis Presley is born in a two-room house in Tupelo, Mississippi.",
+   "de": "Elvis Presley kommt in einem Zwei-Zimmer-Haus in Tupelo, Mississippi, zur Welt."
+  },
+  {
+   "s": 13.743,
+   "e": 15.483,
+   "en": "His twin brother doesn't survive.",
+   "de": "Sein Zwillingsbruder überlebt nicht."
+  },
+  {
+   "s": 15.865,
+   "e": 18.213,
+   "en": "When Elvis is three, his father goes to prison.",
+   "de": "Als Elvis drei ist, kommt sein Vater ins Gefängnis."
+  },
+  {
+   "s": 18.422,
+   "e": 19.9,
+   "en": "The family loses the house.",
+   "de": "Die Familie verliert das Haus."
+  },
+  {
+   "s": 20.283,
+   "e": 22.665,
+   "en": "At eleven, he gets his first guitar.",
+   "de": "Mit elf bekommt er seine erste Gitarre."
+  },
+  {
+   "s": 22.7,
+   "e": 25.222,
+   "en": "In 1948, they move to Memphis.",
+   "de": "1948 zieht die Familie nach Memphis."
+  },
+  {
+   "s": 25.43,
+   "e": 27.17,
+   "en": "After school, he drives a truck.",
+   "de": "Nach der Schule fährt er Lastwagen."
+  },
+  {
+   "s": 27.465,
+   "e": 31.378,
+   "en": "In 1953, he pays a few dollars to record a song for his mother.",
+   "de": "1953 zahlt er ein paar Dollar, um ein Lied für seine Mutter aufzunehmen."
+  },
+  {
+   "s": 31.848,
+   "e": 34.978,
+   "en": "A year later, Sam Phillips at Sun Records gives him a chance.",
+   "de": "Ein Jahr später gibt ihm Sam Phillips von Sun Records eine Chance."
+  },
+  {
+   "s": 35.361,
+   "e": 38.057,
+   "en": "But at the Grand Ole Opry, the crowd stays cold.",
+   "de": "Doch in der Grand Ole Opry bleibt das Publikum kalt."
+  },
+  {
+   "s": 38.178,
+   "e": 39.483,
+   "en": "He is never invited back.",
+   "de": "Er wird nie wieder eingeladen."
+  },
+  {
+   "s": 39.952,
+   "e": 40.648,
+   "en": "He doesn't quit.",
+   "de": "Er gibt nicht auf."
+  },
+  {
+   "s": 40.943,
+   "e": 45.9,
+   "en": "In 1955, RCA buys his contract for forty thousand dollars.",
+   "de": "1955 kauft RCA seinen Vertrag für 40.000 Dollar."
+  },
+  {
+   "s": 45.943,
+   "e": 49.848,
+   "en": "In 1956, Heartbreak Hotel hits number one.",
+   "de": "1956 erreicht „Heartbreak Hotel“ Platz eins."
+  },
+  {
+   "s": 50.23,
+   "e": 53.187,
+   "en": "On The Ed Sullivan Show, America is watching.",
+   "de": "In der Ed Sullivan Show schaut ganz Amerika zu."
+  },
+  {
+   "s": 53.657,
+   "e": 56.352,
+   "en": "Then, in 1958, the Army drafts him.",
+   "de": "1958 wird er zur Armee eingezogen."
+  },
+  {
+   "s": 56.735,
+   "e": 58.335,
+   "en": "That same year, his mother dies.",
+   "de": "Im selben Jahr stirbt seine Mutter."
+  },
+  {
+   "s": 58.978,
+   "e": 62.283,
+   "en": "In the sixties, he stops touring and makes film after film.",
+   "de": "In den Sechzigern hört er auf zu touren und dreht Film um Film."
+  },
+  {
+   "s": 62.491,
+   "e": 67.696,
+   "en": "In 1968, dressed in black leather, he returns to the stage and wins everyone back.",
+   "de": "1968 kehrt er in schwarzem Leder auf die Bühne zurück und erobert alle zurück."
+  },
+  {
+   "s": 67.696,
+   "e": 73.117,
+   "en": "In 1973, Aloha from Hawaii is sent by satellite to more than forty countries.",
+   "de": "1973 geht „Aloha from Hawaii“ per Satellit in über 40 Länder."
+  },
+  {
+   "s": 73.935,
+   "e": 78.404,
+   "en": "On August sixteenth, 1977, Elvis dies at just forty-two.",
+   "de": "Am 16. August 1977 stirbt Elvis mit nur 42 Jahren."
+  },
+  {
+   "s": 78.961,
+   "e": 80.213,
+   "en": "But his voice never left.",
+   "de": "Doch seine Stimme blieb."
+  },
+  {
+   "s": 80.508,
+   "e": 83.204,
+   "en": "He became one of the best-selling solo artists in history.",
+   "de": "Er wurde einer der meistverkauften Solokünstler der Geschichte."
+  },
+  {
+   "s": 83.848,
+   "e": 86.578,
+   "en": "From a poor boy in Tupelo to the King of Rock and Roll.",
+   "de": "Vom armen Jungen aus Tupelo zum King of Rock 'n' Roll."
+  },
+  {
+   "s": 86.874,
+   "e": 90.552,
+   "en": "Elvis Presley proved that where you start doesn't decide where you end.",
+   "de": "Elvis Presley bewies: Wo du anfängst, entscheidet nicht, wo du endest."
+  },
+  {
+   "s": 90.595,
+   "e": 91.726,
+   "en": "Elvis Presley.",
+   "de": "Elvis Presley."
+  },
+  {
+   "s": 91.761,
+   "e": 93.5,
+   "en": "From zero to legend.",
+   "de": "From Zero to Legend."
+  }
+ ]
+}
