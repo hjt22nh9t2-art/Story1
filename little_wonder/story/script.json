@@ -1,0 +1,20 @@
+{
+  "id": "story_001",
+  "title_de": "Milo und das magische Ei",
+  "title_en": "Milo and the Magic Egg",
+  "fps": 30,
+  "duration": 36.0,
+  "lines": [
+    {"id": "n1", "who": "narrator", "at": 0.9,  "de": "Milo spielt auf der Wunderwiese.", "en": "Milo is playing in the Wonder Meadow."},
+    {"id": "m1", "who": "milo",     "at": 3.4,  "de": "Hihi! Hüpf, hüpf!", "en": "Hehe! Hop, hop!"},
+    {"id": "m2", "who": "milo",     "at": 6.4,  "de": "Nanu? Was leuchtet denn da?", "en": "Huh? What's that glowing?"},
+    {"id": "n2", "who": "narrator", "at": 9.6,  "de": "Unter dem Baum liegt ein geheimnisvolles Ei.", "en": "Under the tree, there's a mysterious egg."},
+    {"id": "m3", "who": "milo",     "at": 13.7, "de": "Ganz vorsichtig …", "en": "Gently … gently …"},
+    {"id": "m4", "who": "milo",     "at": 16.6, "de": "Huch! Es wackelt!", "en": "Whoa! It's wiggling!"},
+    {"id": "d1", "who": "dragon",   "at": 21.3, "de": "Piep!", "en": "Peep!"},
+    {"id": "m5", "who": "milo",     "at": 22.4, "de": "Ein kleiner Drache!", "en": "A baby dragon!"},
+    {"id": "d2", "who": "dragon",   "at": 25.0, "de": "Ha … ha … hatschi!", "en": "Ah … ah … achoo!"},
+    {"id": "m6", "who": "milo",     "at": 28.6, "de": "Hahaha! Gesundheit, kleiner Freund!", "en": "Haha! Bless you, little buddy!"},
+    {"id": "n3", "who": "narrator", "at": 31.8, "de": "Zwei neue Freunde sagen: Tschüss!", "en": "Two new friends say: bye-bye!"}
+  ]
+}

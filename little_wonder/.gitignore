@@ -1,0 +1,7 @@
+.venv/
+node_modules/
+voices/
+story_001/roh/seg/
+story_001/roh/stills/
+story_001/roh/*.log
+build/

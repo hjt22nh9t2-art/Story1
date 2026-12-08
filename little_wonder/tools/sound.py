@@ -1,0 +1,123 @@
+"""Eigenes, prozedural erzeugtes Sounddesign + Musik für Little Wonder World (keine Fremd-Samples,
+daher keine Lizenzfragen). 48 kHz, float32. Alle Funktionen geben Mono-Arrays zurück."""
+import numpy as np
+from scipy import signal
+SR = 48000
+def n(d): return int(round(d * SR))
+def t_(d): return np.arange(n(d)) / SR
+def env(d, a=0.005, r=0.2):
+    t = t_(d); e = np.minimum(1, t / max(a, 1e-4)) * np.exp(-t / max(r, 1e-4)); return e
+def lp(x, f): b, a = signal.butter(2, min(f, SR / 2 - 100) / (SR / 2), 'low'); return signal.lfilter(b, a, x)
+def hp(x, f): b, a = signal.butter(2, f / (SR / 2), 'high'); return signal.lfilter(b, a, x)
+def bp(x, f1, f2): b, a = signal.butter(2, [f1 / (SR / 2), f2 / (SR / 2)], 'band'); return signal.lfilter(b, a, x)
+rng = np.random.default_rng(2026)
+def noise(d): return rng.standard_normal(n(d))
+def midi(m): return 440 * 2 ** ((m - 69) / 12)
+
+# ---------- Instrumente ----------
+def marimba(f, d=0.6, v=1.0):
+    t = t_(d); x = np.sin(2 * np.pi * f * t) + 0.25 * np.sin(2 * np.pi * f * 4 * t) * np.exp(-t * 30) + 0.1 * np.sin(2 * np.pi * f * 10 * t) * np.exp(-t * 60)
+    return v * x * env(d, 0.002, 0.22)
+def glock(f, d=1.2, v=1.0):
+    t = t_(d); x = np.sin(2 * np.pi * f * t) + 0.4 * np.sin(2 * np.pi * f * 2.76 * t) * np.exp(-t * 6) + 0.2 * np.sin(2 * np.pi * f * 5.4 * t) * np.exp(-t * 12)
+    return v * x * env(d, 0.001, 0.45)
+def pluck_bass(f, d=0.45, v=1.0):
+    t = t_(d); x = signal.sawtooth(2 * np.pi * f * t) * 0.5 + np.sin(2 * np.pi * f * t)
+    return v * lp(x, 900) * env(d, 0.004, 0.16)
+def pad(freqs, d, v=1.0):
+    t = t_(d); x = sum(np.sin(2 * np.pi * f * t + np.sin(2 * np.pi * 0.3 * t) * 0.3) + 0.3 * np.sin(2 * np.pi * f * 2.002 * t) for f in freqs)
+    e = np.minimum(1, t / 0.6) * np.minimum(1, (d - t) / 0.6); return v * lp(x, 2500) * e / len(freqs)
+def shaker(d=0.08, v=1.0): return v * hp(noise(d), 6000) * env(d, 0.003, 0.025)
+
+# ---------- Geräusche ----------
+def boing(d=0.32, f0=260, f1=620, v=1.0):
+    t = t_(d); f = f0 + (f1 - f0) * (1 - np.exp(-t * 18)); ph = 2 * np.pi * np.cumsum(f) / SR
+    return v * np.sin(ph + 0.4 * np.sin(2 * np.pi * 14 * t)) * env(d, 0.003, 0.11)
+def pling(v=1.0):
+    out = np.zeros(n(1.4))
+    for i, m in enumerate([84, 88, 91, 96]):
+        g = glock(midi(m), 1.2, 0.5); o = n(i * 0.06); out[o:o + len(g)] += g[:len(out) - o]
+    return v * out
+def twinkle(v=1.0): return glock(midi(rng.choice([96, 98, 100, 103, 105])), 0.6, v * 0.35)
+def step(v=1.0): d = 0.11; x = bp(noise(d), 500, 3500) * env(d, 0.004, 0.03) + lp(noise(d), 200) * env(d, 0.002, 0.02) * 0.6; return v * x
+def rustle(d=0.6, v=1.0): x = bp(noise(d), 800, 5000); e = np.convolve(np.abs(noise(d)), np.ones(800) / 800, 'same'); e *= np.minimum(1, t_(d) / 0.1) * np.minimum(1, (d - t_(d)) / 0.2); return v * x * e * 0.6
+def tick(v=1.0): d = 0.05; return v * hp(noise(d), 2500) * env(d, 0.001, 0.008)
+def rattle(f=900, v=1.0):
+    d = 0.08; t = t_(d); x = (np.sin(2 * np.pi * f * t) + 0.6 * np.sin(2 * np.pi * f * 2.3 * t)) * env(d, 0.001, 0.015) + bp(noise(d), 1500, 6000) * env(d, 0.001, 0.008) * 0.5
+    return v * x
+def crack(v=1.0):
+    d = 0.18; x = np.zeros(n(d))
+    for k in range(4): o = n(k * 0.025 + rng.random() * 0.01); c = hp(noise(0.03), 1800) * env(0.03, 0.0005, 0.006); x[o:o + len(c)] += c * (1 - k * 0.2)
+    return v * x
+def riser(d=1.2, v=1.0):
+    t = t_(d); f = 300 * 2 ** (t / d * 2); ph = 2 * np.pi * np.cumsum(f) / SR
+    x = (np.sin(ph) + 0.5 * np.sin(2 * ph)) * (t / d) ** 2 + bp(noise(d), 2000, 8000) * (t / d) ** 3 * 0.4
+    return v * x * np.minimum(1, (d - t) / 0.05)
+def pop(v=1.0):
+    d = 0.25; t = t_(d); f = 900 * np.exp(-t * 25) + 180; ph = 2 * np.pi * np.cumsum(f) / SR
+    return v * (np.sin(ph) * env(d, 0.001, 0.06) + lp(noise(d), 3000) * env(d, 0.0005, 0.02) * 0.8)
+def poof(v=1.0):
+    d = 1.3; t = t_(d); x = lp(noise(d), 1800) * np.minimum(1, t / 0.02) * np.exp(-t * 3.2)
+    sp = np.zeros(n(d))
+    for k in range(10): g = glock(midi(rng.choice([91, 93, 96, 98, 100, 103])), 0.5, 0.18); o = n(0.05 + k * 0.08); sp[o:o + len(g)] += g[:len(sp) - o]
+    return v * (x * 1.1 + sp)
+def thud(v=1.0): d = 0.18; t = t_(d); return v * (np.sin(2 * np.pi * (90 + 60 * np.exp(-t * 30)) * t) * env(d, 0.002, 0.05) + lp(noise(d), 700) * env(d, 0.001, 0.02) * 0.5)
+def flap(v=1.0): d = 0.12; return v * bp(noise(d), 300, 1600) * np.sin(np.pi * t_(d) / d) ** 2
+def bird(v=1.0):
+    d = 0.35; t = t_(d); out = np.zeros(n(d))
+    for k in range(3):
+        o = n(k * 0.1); dd = 0.07; tt = t_(dd); f = 3200 + 1400 * np.sin(np.pi * tt / dd) + rng.random() * 400
+        out[o:o + len(tt)] += np.sin(2 * np.pi * np.cumsum(f) / SR) * np.sin(np.pi * tt / dd) ** 2
+    return v * out
+def wind(d, v=1.0): x = lp(noise(d), 500); m = 0.6 + 0.4 * np.sin(2 * np.pi * t_(d) * 0.13); return v * x * m
+
+# ---------- Musik ----------
+def music(dur, bpm=112):
+    """Eigene Komposition, C-Dur. Abschnitte: verspielt → geheimnisvoll → Spannung → Freude (Stop beim Nieser) → Finale"""
+    out = np.zeros(n(dur) + n(2)); beat = 60 / bpm
+    def put(x, at, g=1.0):
+        o = n(at)
+        if o >= len(out): return
+        e = min(len(out), o + len(x)); out[o:e] += g * x[:e - o]
+    chords = {'C': [60, 64, 67], 'F': [53, 57, 60], 'G': [55, 59, 62], 'Am': [57, 60, 64], 'Dm': [50, 53, 57], 'E': [52, 56, 59]}
+    melody_a = [72, 74, 76, 79, 76, 74, 72, None, 74, 76, 77, 76, 74, 72, 71, None]
+    prog_a = ['C', 'Am', 'F', 'G']
+    b = 0.0
+    # Teil 1 (0–5.5): verspielt
+    while b * beat < 5.4:
+        bar = int(b // 4); ch = chords[prog_a[bar % 4]]
+        if b % 1 == 0: put(pluck_bass(midi(ch[0] - 12)), b * beat, 0.5 if b % 2 == 0 else 0.3)
+        idx = int(b * 2) % len(melody_a); m = melody_a[idx]
+        if m: put(marimba(midi(m), 0.5), b * beat, 0.32)
+        put(shaker(), b * beat + beat / 2, 0.07)
+        b += 0.5
+    # Teil 2 (5.5–15.5): geheimnisvoll, Pads + Glockenspiel-Tupfer
+    for i, (c, at) in enumerate([('Am', 5.5), ('F', 8.0), ('Dm', 10.5), ('E', 13.0)]):
+        put(pad([midi(m) for m in chords[c]], 2.7), at, 0.22)
+        for k in range(4): put(glock(midi(chords[c][k % 3] + 24), 0.9), at + k * 0.62 + 0.2, 0.07)
+    # Teil 3 (15.5–20): Spannung – Tremolo, das aufsteigt
+    t0 = 15.5
+    for k in range(int(4.4 / 0.125)):
+        m = 64 + (k // 8) * 2; put(marimba(midi(m), 0.2), t0 + k * 0.125, 0.12 + 0.004 * k)
+    put(pad([midi(52), midi(56), midi(59)], 4.5), 15.5, 0.18)
+    # Teil 4 (20–26): Freude
+    melody_b = [79, 76, 79, 81, 79, 76, 74, 76, 72, 74, 76, 79, 77, 76, 74, None]
+    b = 0.0; t0 = 20.1
+    while t0 + b * beat < 25.95:
+        bar = int(b // 4); ch = chords[['C', 'F', 'G', 'C'][bar % 4]]
+        if b % 1 == 0: put(pluck_bass(midi(ch[0] - 12)), t0 + b * beat, 0.5)
+        if b % 2 == 1: put(marimba(midi(ch[1]), 0.3) + marimba(midi(ch[2]), 0.3), t0 + b * beat, 0.12)
+        m = melody_b[int(b * 2) % 16]
+        if m: put(marimba(midi(m), 0.45), t0 + b * beat, 0.3)
+        put(shaker(), t0 + b * beat + beat / 2, 0.07); b += 0.5
+    # Stille beim Nieser, dann Finale (27–36)
+    b = 0.0; t0 = 27.3
+    while t0 + b * beat < 35.0:
+        bar = int(b // 4); ch = chords[['F', 'G', 'Am', 'G', 'F', 'G', 'C', 'C'][bar % 8]]
+        if b % 1 == 0: put(pluck_bass(midi(ch[0] - 12)), t0 + b * beat, 0.5)
+        if b % 2 == 1: put(marimba(midi(ch[1]), 0.3) + marimba(midi(ch[2]), 0.3), t0 + b * beat, 0.12)
+        m = melody_a[int(b * 2) % 16]
+        if m: put(marimba(midi(m + 0), 0.45), t0 + b * beat, 0.28)
+        put(shaker(), t0 + b * beat + beat / 2, 0.07); b += 0.5
+    for m in [60, 64, 67, 72, 76]: put(marimba(midi(m), 1.5), 35.0, 0.18); put(glock(midi(m + 24), 1.5), 35.0, 0.06)
+    return out[:n(dur)]
