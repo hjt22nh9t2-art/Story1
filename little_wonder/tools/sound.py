@@ -121,3 +121,66 @@ def music(dur, bpm=112):
         put(shaker(), t0 + b * beat + beat / 2, 0.07); b += 0.5
     for m in [60, 64, 67, 72, 76]: put(marimba(midi(m), 1.5), 35.0, 0.18); put(glock(midi(m + 24), 1.5), 35.0, 0.06)
     return out[:n(dur)]
+
+# ---------- Pip (Welpe) + Seifenblasen ----------
+def yip(v=1.0, f0=950, up=1.45, d=0.14):
+    t = t_(d); u = t / d; f = f0 * (1 + (up - 1) * np.sin(np.pi * np.minimum(u * 1.4, 1)) ) * (1 - 0.25 * u)
+    ph = 2 * np.pi * np.cumsum(f) / SR; x = np.sin(ph) + 0.5 * np.sin(2 * ph) + 0.25 * np.sin(3 * ph)
+    x = bp(x, 700, 4500) * np.sin(np.pi * u) ** 0.6 + bp(noise(d), 2000, 5000) * 0.05 * np.exp(-t * 30)
+    return v * x
+def whimper(v=1.0, d=0.55):
+    t = t_(d); u = t / d; f = 1250 - 450 * u + 40 * np.sin(2 * np.pi * 7 * t); ph = 2 * np.pi * np.cumsum(f) / SR
+    return v * bp(np.sin(ph) + 0.4 * np.sin(2 * ph), 600, 4000) * np.sin(np.pi * u) ** 0.8
+def pant(v=1.0, n_=6):
+    out = np.zeros(n(n_ * 0.14 + 0.1))
+    for k in range(n_): x = bp(noise(0.08), 900 + 200 * (k % 2), 3500) * np.sin(np.pi * t_(0.08) / 0.08) ** 2; o = n(k * 0.14); out[o:o + len(x)] += x
+    return v * out
+def lick(v=1.0): d = 0.12; return v * bp(noise(d), 1500, 6000) * np.sin(np.pi * t_(d) / d) ** 3 * 0.7
+def blow_air(d=2.2, v=1.0): x = bp(noise(d), 300, 2500); e = np.minimum(1, t_(d) / 0.15) * np.minimum(1, (d - t_(d)) / 0.4); return v * x * e
+def bubble_grow(d=3.0, v=1.0):
+    t = t_(d); f = 220 + 180 * (t / d); ph = 2 * np.pi * np.cumsum(f) / SR
+    x = np.sin(ph + 2 * np.sin(2 * np.pi * 5.5 * t)) * 0.4 + blow_air(d, 0.5)
+    return v * x * np.minimum(1, t / 0.2) * np.minimum(1, (d - t) / 0.3)
+def bubble_pop(v=1.0, big=True):
+    d = 0.3 if big else 0.12; t = t_(d); f = (1400 if big else 2600) * np.exp(-t * 18) + 300; ph = 2 * np.pi * np.cumsum(f) / SR
+    x = np.sin(ph) * env(d, 0.0005, 0.03 if big else 0.015) + hp(noise(d), 3000) * env(d, 0.0003, 0.01) * 0.8
+    return v * x
+def shimmer(d=1.0, v=1.0):
+    out = np.zeros(n(d) + n(0.6))
+    for k in range(int(d / 0.09)): g = glock(midi(rng.choice([93, 96, 98, 100, 103, 105])), 0.5, 0.12); o = n(k * 0.09); out[o:o + len(g)] += g[:len(out) - o]
+    return v * out[:n(d)]
+def whoosh(d=0.5, v=1.0): t = t_(d); x = bp(noise(d), 400, 3000) * np.sin(np.pi * t / d) ** 2; return v * x
+
+def ukulele(f, d=0.5, v=1.0):
+    """Karplus-Strong-Zupfton (warm, ukulele-artig)"""
+    N_ = n(d); p = max(2, int(SR / f)); buf = rng.uniform(-1, 1, p); out = np.zeros(N_)
+    for i in range(N_): out[i] = buf[i % p]; buf[i % p] = 0.5 * (buf[i % p] + buf[(i + 1) % p]) * 0.996
+    return v * lp(out, 4000) * env(d, 0.002, 0.35)
+
+def music2(dur, bpm=104):
+    """„Bubble Song“ – eigene Komposition, F-Dur. Verspielt → schwebend → Idee → Freude."""
+    out = np.zeros(n(dur) + n(2)); beat = 60 / bpm
+    def put(x, at, g=1.0):
+        o = n(at)
+        if 0 <= o < len(out): e = min(len(out), o + len(x)); out[o:e] += g * x[:e - o]
+    ch = {'F': [53, 57, 60], 'Bb': [58, 62, 65], 'C': [48, 52, 55], 'Dm': [50, 53, 57], 'Gm': [55, 58, 62], 'A': [57, 61, 64]}
+    mel = [72, 69, 72, 74, 72, 69, 65, None, 67, 69, 70, 72, 74, 72, 69, None]
+    def groove(t0, t1, prog, g=1.0, melody=True):
+        b = 0.0
+        while t0 + b * beat < t1:
+            bar = int(b // 4); c = ch[prog[bar % len(prog)]]; at = t0 + b * beat
+            if b % 1 == 0: put(pluck_bass(midi(c[0] - 12)), at, 0.45 * g)
+            if b % 1 == 0.5: put(ukulele(midi(c[1] + 12), 0.4) + ukulele(midi(c[2] + 12), 0.4), at, 0.13 * g)
+            if melody:
+                m = mel[int(b * 2) % 16]
+                if m: put(marimba(midi(m), 0.45), at, 0.26 * g)
+            put(shaker(), at + beat / 2, 0.06 * g); b += 0.5
+    groove(0.0, 8.3, ['F', 'Dm', 'Bb', 'C'])
+    for c, at in [('Dm', 9.4), ('Bb', 12.0), ('Gm', 14.6), ('A', 17.2)]:
+        put(pad([midi(m) for m in ch[c]], 2.8), at, 0.2)
+        for k in range(8): put(glock(midi(ch[c][k % 3] + 24 + (12 if k % 4 == 3 else 0)), 0.8), at + k * 0.32, 0.06)
+    for k in range(int(3.9 / 0.25)): put(marimba(midi(65 + (k // 4) * 2 + [0, 4, 7, 12][k % 4]), 0.3), 20.6 + k * 0.25, 0.1 + 0.006 * k)
+    put(pad([midi(53), midi(57), midi(60), midi(64)], 3.9), 20.6, 0.15)
+    groove(25.0, 35.0, ['F', 'Bb', 'C', 'F'], 1.0)
+    for m in [53, 57, 60, 65, 69]: put(ukulele(midi(m + 12), 1.4), 35.0, 0.18); put(glock(midi(m + 24), 1.4), 35.0, 0.05)
+    return out[:n(dur)]

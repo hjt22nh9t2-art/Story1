@@ -16,6 +16,7 @@ export const DEFAULT_POSE = {
   hipsY: 0, hipsZ: 0, spineX: 0, spineZ: 0, spineY: 0, headX: 0, headY: 0, headZ: 0,
   armL_raise: 0.14, armL_fwd: 0, armL_twist: 0, elbowL: 0.15, armR_raise: 0.14, armR_fwd: 0, armR_twist: 0, elbowR: 0.15,
   legL_fwd: 0, kneeL: 0, legL_out: 0, legR_fwd: 0, kneeR: 0, legR_out: 0,
+  hairX: 0, hairZ: 0, gripL: 0.3, gripR: 0.3, cheeks: 0,
   gazeX: 0, gazeY: 0, lid: 0, squint: 0, wide: 0, browUp: 0, browTilt: 0, mouthOpen: 0, mouthSmile: 0.55, mouthWide: 1,
 };
 
@@ -60,9 +61,11 @@ export function createMilo() {
     const el = new THREE.Group(); el.position.y = -0.14; sh.add(el);
     const fo = capsule(0.034, 0.06, skin); fo.position.y = -0.05; el.add(fo);
     const hand = new THREE.Group(); hand.position.y = -0.115; el.add(hand);
-    const palm = ell(0.048, 0.052, 0.04, skin); hand.add(palm);
-    const thumb = capsule(0.016, 0.025, skin); thumb.position.set(-sx * 0.0, 0.01, 0.038); thumb.rotation.x = 0.9; hand.add(thumb);
-    arms[side] = { sh, el, hand };
+    const palm = ell(0.043, 0.044, 0.032, skin); palm.position.y = -0.005; hand.add(palm);
+    const fingers = [];
+    for (let f = 0; f < 3; f++) { const fg = new THREE.Group(); fg.position.set(sx * (f - 1) * 0.024, -0.035, 0.004); hand.add(fg); const c = capsule(0.0125, 0.03, skin); c.position.y = -0.02; fg.add(c); fingers.push(fg); }
+    const thumb = new THREE.Group(); thumb.position.set(-sx * 0.0, -0.008, 0.026); hand.add(thumb); const tc = capsule(0.0125, 0.022, skin); tc.position.y = -0.016; tc.rotation.x = 0.5; thumb.add(tc);
+    arms[side] = { sh, el, hand, fingers, thumb };
   }
   // Beine + bunte Schuhe
   const legs = {};
@@ -102,14 +105,15 @@ export function createMilo() {
   // Haare: Kappe + Strähnen + Locke
   const hairM = mat(C.hair, { rough: 0.55, sheen: 0.5, sheenColor: 0xc28a5a });
   const hcap = new THREE.Mesh(new THREE.SphereGeometry(1, 48, 24, 0, Math.PI * 2, 0, 1.25), hairM); hcap.scale.set(R * 1.04, R * 0.98, R * 1.0); hcap.rotation.x = -0.32; hcap.position.y = 0.01; head.add(hcap);
+  const hair = new THREE.Group(); hair.position.set(0, 0.2, 0); head.add(hair);
   const tufts = [[0.0, 0.2, 0.14, 0.09, 0.05, 0.08, 0.5], [0.09, 0.19, 0.13, 0.075, 0.045, 0.07, 0.3], [-0.09, 0.19, 0.13, 0.075, 0.045, 0.07, 0.7], [0.15, 0.13, 0.12, 0.06, 0.05, 0.06, 0.2], [-0.15, 0.13, 0.12, 0.06, 0.05, 0.06, -0.2], [0.0, 0.24, -0.02, 0.12, 0.06, 0.12, 0]];
-  for (const [x, y, z, sx, sy, sz, rz] of tufts) { const t = ell(sx, sy, sz, hairM, 24); t.position.set(x, y, z); t.rotation.set(0.5, 0, rz); head.add(t); }
-  const curl = new THREE.Mesh(new THREE.TorusGeometry(0.035, 0.014, 10, 24, Math.PI * 1.5), hairM); curl.position.set(0.01, 0.285, 0.03); curl.rotation.set(0, Math.PI / 2, 0.3); head.add(curl);
+  for (const [x, y, z, sx, sy, sz, rz] of tufts) { const t = ell(sx, sy, sz, hairM, 24); t.position.set(x, y - 0.2, z); t.rotation.set(0.5, 0, rz); hair.add(t); }
+  const curl = new THREE.Mesh(new THREE.TorusGeometry(0.035, 0.014, 10, 24, Math.PI * 1.5), hairM); curl.position.set(0.01, 0.085, 0.03); curl.rotation.set(0, Math.PI / 2, 0.3); hair.add(curl);
   shadowy(root);
   [mouth.mesh].forEach((m) => { m.castShadow = false; });
   root.traverse((o) => { if (o.isMesh && o.material === blushM) o.castShadow = false; });
 
-  const rig = { root, body, hips, spine, neck, head, arms, legs, eyes, brows, mouth };
+  const rig = { root, body, hips, spine, neck, head, arms, legs, eyes, brows, mouth, hair };
   function applyPose(p) {
     p = { ...DEFAULT_POSE, ...p };
     root.position.set(p.x, p.y, p.z); root.rotation.y = p.rotY;
@@ -122,6 +126,8 @@ export function createMilo() {
       const l = legs[s]; l.hip.rotation.set(-p[`leg${s}_fwd`], 0, sx * p[`leg${s}_out`]); l.kn.rotation.x = p[`knee${s}`];
       l.foot.rotation.x = p[`leg${s}_fwd`] - p[`knee${s}`] - p.lean;
     }
+    hair.rotation.set(p.hairX, 0, p.hairZ);
+    for (const s of ['L', 'R']) { const a = arms[s], g = p[`grip${s}`]; a.fingers.forEach((f) => (f.rotation.x = -g * 1.4)); a.thumb.rotation.x = -g * 0.6; }
     for (const s of ['L', 'R']) eyes[s].userData.set({ gx: p.gazeX, gy: p.gazeY, lid: p.lid, squint: p.squint, wide: p.wide });
     brows.L.position.y = 0.118 + p.browUp * 0.02; brows.R.position.y = brows.L.position.y;
     brows.L.rotation.z = -p.browTilt * 0.35 - p.browUp * 0.1; brows.R.rotation.z = p.browTilt * 0.35 + p.browUp * 0.1;

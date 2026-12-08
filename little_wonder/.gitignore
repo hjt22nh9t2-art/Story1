@@ -5,3 +5,7 @@ story_001/roh/seg/
 story_001/roh/stills/
 story_001/roh/*.log
 build/
+story_*/roh/seg/
+story_*/roh/stills/
+story_*/roh/*.log
+story_*/roh/video_stumm.mp4

@@ -25,7 +25,7 @@ export function createEye(r, { iris = 0x6b4226, lidMat }) {
   /** gaze [-1..1], lid 0 offen..1 zu, squint 0..1 (Unterlid hoch), wide 0..1 */
   eye.userData.set = ({ gx = 0, gy = 0, lid = 0, squint = 0, wide = 0 }) => {
     ball.rotation.y = gx * 0.45; ball.rotation.x = -gy * 0.35;
-    const open = -1.05 - wide * 0.35;
+    const open = -1.18 - wide * 0.3;
     up.rotation.x = open + (1.62 - open) * clamp(lid, 0, 1);
     lo.rotation.x = 1.0 - clamp(squint, 0, 1) * 1.05 - clamp(lid, 0, 1) * 0.2;
     lash.visible = lid < 0.97;
