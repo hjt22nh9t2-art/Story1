@@ -12,6 +12,7 @@ Alle Bestandteile sind entweder selbst erstellt oder ausdrücklich kommerziell n
 | Stimmen EN (Erzähler: Sprecher 20, Milo + Drache: Sprecher 250, Tonhöhe verschoben) | Piper-Stimme `en-us-libritts-high`, Datensatz LibriTTS (openslr.org/60) | CC BY 4.0 | ✅ mit Namensnennung (siehe unten) |
 | TTS-Software | piper-tts 1.9.0 (OHF-Voice/piper1-gpl) | GPL-3.0 | ✅ (die erzeugten Audiodateien fallen nicht unter die GPL) |
 | Figur Pip, Seifenblasen, Video 2 (`story_002/`) | selbst programmiert | eigenes Werk | ✅ |
+| Figur Luna, Baumstumpf mit Nest, Video 3 (`story_003/`) | selbst programmiert | eigenes Werk | ✅ |
 | Stimmen EN Video 2 (Erzähler: `af_heart`, Milo: `af_bella`, Tonhöhe +15 %) | Kokoro-82M (hexgrad), Modelldateien über kokoro-onnx-Releases | Apache-2.0 | ✅ (keine Namensnennung im Video nötig) |
 | TTS-Software Video 2 | kokoro-onnx 0.6.1 (MIT); Phonemisierung über espeak-ng (GPL-3.0, nur Werkzeug) | MIT / GPL-3.0 | ✅ (erzeugte Audiodateien sind frei) |
 | Pip-Laute (Jaulen, Hecheln, Schlecken) | prozedural synthetisiert | eigenes Werk | ✅ |

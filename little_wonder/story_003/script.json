@@ -1,0 +1,106 @@
+{
+ "id": "story_003",
+ "title": "Luna Learns to Fly",
+ "duration": 36.0,
+ "cast": {
+  "narrator": {
+   "voice": "af_heart",
+   "lang": "en-us",
+   "speed": 0.95,
+   "pitch": 1.0
+  },
+  "milo": {
+   "voice": "af_bella",
+   "lang": "en-us",
+   "speed": 1.04,
+   "pitch": 1.15
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "narrator",
+   "at": 0.5,
+   "en": "This is Luna. She wants to fly!"
+  },
+  {
+   "id": "m1",
+   "who": "milo",
+   "at": 3.4,
+   "en": "You can do it, Luna!"
+  },
+  {
+   "id": "m2",
+   "who": "milo",
+   "at": 7.4,
+   "en": "Whoa! Are you okay, Luna?"
+  },
+  {
+   "id": "n2",
+   "who": "narrator",
+   "at": 10.0,
+   "en": "Flying is hard for a little bird."
+  },
+  {
+   "id": "m3",
+   "who": "milo",
+   "at": 12.7,
+   "en": "Don't worry! Let's practice together!"
+  },
+  {
+   "id": "n3",
+   "who": "narrator",
+   "at": 15.6,
+   "en": "Flap, flap, flap!"
+  },
+  {
+   "id": "m4",
+   "who": "milo",
+   "at": 18.6,
+   "en": "Ready? One… two… three!",
+   "say": "Ready?"
+  },
+  {
+   "id": "m4b",
+   "who": "milo",
+   "at": 19.5,
+   "say": "One…",
+   "nosub": true,
+   "en": "One…"
+  },
+  {
+   "id": "m4c",
+   "who": "milo",
+   "at": 20.2,
+   "say": "Two…",
+   "nosub": true,
+   "en": "Two…"
+  },
+  {
+   "id": "m4d",
+   "who": "milo",
+   "at": 20.9,
+   "say": "Three!",
+   "nosub": true,
+   "en": "Three!"
+  },
+  {
+   "id": "m5",
+   "who": "milo",
+   "at": 24.8,
+   "en": "You did it, Luna!"
+  },
+  {
+   "id": "m6",
+   "who": "milo",
+   "at": 30.6,
+   "en": "Hehe! That tickles!"
+  },
+  {
+   "id": "n4",
+   "who": "narrator",
+   "at": 32.2,
+   "en": "With friends, you can do anything!"
+  }
+ ]
+}

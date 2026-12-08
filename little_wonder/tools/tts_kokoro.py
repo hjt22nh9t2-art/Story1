@@ -7,7 +7,7 @@ sc = json.loads((story / 'script.json').read_text()); out = story / 'audio'; out
 k = Kokoro(str(ROOT / 'voices/kokoro/kokoro-v1.0.onnx'), str(ROOT / 'voices/kokoro/voices-v1.0.bin'))
 dur = {}
 for ln in sc['lines']:
-    c = sc['cast'][ln['who']]; s, sr = k.create(ln['en'], voice=c['voice'], speed=c['speed'], lang=c['lang'])
+    c = sc['cast'][ln['who']]; s, sr = k.create(ln.get('say', ln['en']), voice=c['voice'], speed=c['speed'], lang=c['lang'])
     raw = out / f"{ln['id']}_raw.wav"; sf.write(raw, s, sr)
     af = 'aresample=48000,' + (f"rubberband=pitch={c['pitch']}:formant=shifted:pitchq=quality," if c['pitch'] != 1 else '')
     af += 'silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse,highpass=f=80,acompressor=threshold=-22dB:ratio=2.5:attack=8:release=120'

@@ -10,8 +10,11 @@ def ts(t, ass=True):
     return f"{h}:{m:02d}:{s:05.2f}" if ass else f"{h:02d}:{m:02d}:{int(s):02d},{int(round((s % 1) * 1000)):03d}"
 ls = sc['lines']; cues = []
 for i, l in enumerate(ls):
-    a, b = l['at'] - 0.05, max(l['at'] + dur[l['id']] + 0.35, l['at'] + 1.1)
-    if i + 1 < len(ls): b = min(b, ls[i + 1]['at'] - 0.08)
+    if l.get('nosub'): continue
+    grp = [l] + [x for x in ls[i + 1:i + 9] if x.get('nosub')][:max(0, next((k for k, x in enumerate(ls[i + 1:]) if not x.get('nosub')), len(ls)))]
+    last = grp[-1]; a, b = l['at'] - 0.05, max(last['at'] + dur[last['id']] + 0.35, l['at'] + 1.1)
+    nx = next((x for x in ls[i + 1:] if not x.get('nosub')), None)
+    if nx: b = min(b, nx['at'] - 0.08)
     cues.append((a, b, l['who'], l['en']))
 head = """[Script Info]
 ScriptType: v4.00+
@@ -53,7 +56,7 @@ chk('Keine schwarzen Szenen', not bl, ', '.join(bl)); chk('Keine eingefrorenen B
 I = float(re.findall(r'I:\s+(-?[\d.]+) LUFS', log)[-1]); TP = float(re.findall(r'Peak:\s+(-?[\d.]+) dBFS', log)[-1]); chk('Lautheit ≈ −14 LUFS', -15.5 <= I <= -12.5, I); chk('True Peak ≤ −1 dBTP', TP <= -1, TP)
 miss = [l['id'] for l in ls if (lambda x: 20 * np.log10(np.sqrt((x ** 2).mean()) + 1e-9))(sf.read(story / 'audio' / f"{l['id']}.wav")[0]) < -40]
 chk(f'Alle {len(ls)} Dialogzeilen hörbar', not miss, ', '.join(miss))
-srt = (OUT / f'{name}_EN.srt').read_text(); chk('Untertitel = Dialogtext', all(l['en'] in srt for l in ls) and srt.count('-->') == len(ls))
+srt = (OUT / f'{name}_EN.srt').read_text(); chk('Untertitel = Dialogtext', all(l['en'] in srt for l in ls if not l.get('nosub')) and srt.count('-->') == len([l for l in ls if not l.get('nosub')]))
 chk('Lippensync-Daten für alle Milo-Zeilen', all(l['id'] in json.loads((story / 'audio/lipsync.json').read_text()) for l in ls if l['who'] == 'milo'))
 sheet = OUT / f'{name}_qc_kontaktbogen.jpg'; subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', str(mp4), '-vf', f'fps=16/{d:.2f},scale=270:480,tile=8x2:padding=4', '-frames:v', '1', str(sheet)])
 rep += [f'- Kontaktbogen: `{sheet.name}`', '', f"**Gesamt: {'BESTANDEN' if ok else 'NICHT BESTANDEN'}** (automatisch). Sichtprüfung + Freigabe durch dich – keine automatische Veröffentlichung."]

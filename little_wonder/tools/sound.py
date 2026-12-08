@@ -184,3 +184,54 @@ def music2(dur, bpm=104):
     groove(25.0, 35.0, ['F', 'Bb', 'C', 'F'], 1.0)
     for m in [53, 57, 60, 65, 69]: put(ukulele(midi(m + 12), 1.4), 35.0, 0.18); put(glock(midi(m + 24), 1.4), 35.0, 0.05)
     return out[:n(dur)]
+
+# ---------- Folge 003: Luna ----------
+def chirp(v=1.0, f0=2600, d=0.09, up=True):
+    """Kurzer Küken-Piepser (Tonhöhen-Bogen, weich)"""
+    t = t_(d); u = t / d; f = f0 * (1 + (0.45 if up else -0.3) * u + 0.15 * np.sin(np.pi * u))
+    ph = 2 * np.pi * np.cumsum(f) / SR; x = np.sin(ph) + 0.25 * np.sin(2 * ph)
+    return v * x * np.sin(np.pi * u) ** 1.2
+def chirps(n_=2, v=1.0, f0=2600, gap=0.11):
+    out = np.zeros(n(n_ * gap + 0.12))
+    for k in range(n_): x = chirp(1, f0 * (1 + 0.08 * k), up=k % 2 == 0); o = n(k * gap); out[o:o + len(x)] += x
+    return v * out
+def sad_chirp(v=1.0): d = 0.32; t = t_(d); u = t / d; f = 2300 - 900 * u; ph = 2 * np.pi * np.cumsum(f) / SR; return v * np.sin(ph) * np.sin(np.pi * u) ** 0.8
+def flutter(d=1.0, hz=9, v=1.0):
+    out = np.zeros(n(d) + n(0.15))
+    for k in range(int(d * hz)): x = flap(1.0); o = n(k / hz); out[o:o + len(x)] += x * (0.7 + 0.3 * rng.random())
+    return v * out[:n(d)]
+def music3(dur, bpm=100):
+    """„Flying Song“ – eigene Komposition, G-Dur. Morgen im Nest → Plumps → traurig → Üben → Countdown → Fliegen → Freude."""
+    out = np.zeros(n(dur) + n(2)); beat = 60 / bpm
+    def put(x, at, g=1.0):
+        o = n(at)
+        if 0 <= o < len(out): e = min(len(out), o + len(x)); out[o:e] += g * x[:e - o]
+    ch = {'G': [55, 59, 62], 'C': [48, 52, 55], 'D': [50, 54, 57], 'Em': [52, 55, 59], 'Am': [57, 60, 64]}
+    mel = [74, None, 71, 74, 76, 74, 71, None, 72, 71, 69, None, 67, 69, 71, None]
+    def groove(t0, t1, prog, g=1.0, melody=True, mel_g=0.24):
+        b = 0.0
+        while t0 + b * beat < t1:
+            c = ch[prog[int(b // 4) % len(prog)]]; at = t0 + b * beat
+            if b % 1 == 0: put(pluck_bass(midi(c[0] - 12)), at, 0.42 * g)
+            if b % 1 == 0.5: put(ukulele(midi(c[1] + 12), 0.4) + ukulele(midi(c[2] + 12), 0.4), at, 0.12 * g)
+            if melody:
+                m = mel[int(b * 2) % 16]
+                if m: put(glock(midi(m), 0.6), at, mel_g * 0.5 * g); put(marimba(midi(m), 0.4), at, mel_g * 0.6 * g)
+            put(shaker(), at + beat / 2, 0.05 * g); b += 0.5
+    # Morgen: zarte Glocken + Pad
+    put(pad([midi(m) for m in ch['G']], 4.9), 0, 0.16)
+    for k, m in enumerate([79, 83, 86, 83, 79, 83, 86, 91]): put(glock(midi(m), 0.9), 0.3 + k * 0.55, 0.06)
+    groove(3.3, 4.9, ['G'], 0.8, melody=False)
+    # traurig (Em/Am, langsam)
+    for c, at in [('Em', 7.3), ('Am', 9.8), ('C', 12.3)]:
+        put(pad([midi(m) for m in ch[c]], 2.7), at, 0.18)
+        for k in range(4): put(glock(midi(ch[c][k % 3] + 24), 1.0), at + k * 0.62, 0.045)
+    # Üben: verspielter Groove
+    groove(14.8, 18.5, ['C', 'G', 'D', 'G'], 0.9)
+    # Countdown: Spannung, aufsteigend
+    for k in range(int(2.6 / 0.2)): put(marimba(midi(62 + k), 0.25), 18.6 + k * 0.2, 0.07 + 0.006 * k)
+    put(pad([midi(50), midi(54), midi(57), midi(62)], 2.7), 18.6, 0.14)
+    # Fliegen + Freude: voller Groove mit Melodie
+    groove(21.2, 34.9, ['G', 'Em', 'C', 'D'], 1.0)
+    for m in [55, 59, 62, 67, 71]: put(ukulele(midi(m + 12), 1.4), 34.9, 0.18); put(glock(midi(m + 24), 1.4), 34.9, 0.05)
+    return out[:n(dur)]

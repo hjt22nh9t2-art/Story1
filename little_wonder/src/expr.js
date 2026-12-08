@@ -15,6 +15,11 @@ export const EXPR = {
   bliss: { mouthSmile: 1, mouthOpen: 0.35, mouthWide: 1.1, lid: 0.85, squint: 0.6, browUp: 0.4 },
   laugh: { mouthSmile: 1, mouthOpen: 0.9, mouthWide: 1.15, lid: 0.62, squint: 0.85, browUp: 0.6 },
   beam: { mouthSmile: 1, mouthOpen: 0.5, mouthWide: 1.1, squint: 0.5, browUp: 0.5 },
+  sad: { mouthSmile: -0.6, mouthOpen: 0.05, mouthWide: 0.8, browUp: 0.7, browTilt: 1, lid: 0.3, wide: 0 },
+  determined: { mouthSmile: 0.35, mouthOpen: 0, mouthWide: 0.9, browUp: -0.2, browTilt: -0.6, squint: 0.35, wide: 0 },
+  dizzy: { mouthSmile: 0.2, mouthOpen: 0.3, mouthWide: 0.8, lid: 0.45, squint: 0.3, browUp: 0.5, browTilt: 0.3 },
+  hopeful: { mouthSmile: 0.6, mouthOpen: 0.1, browUp: 0.8, browTilt: 0.4, wide: 0.4 },
+  giggle: { mouthSmile: 1, mouthOpen: 0.6, mouthWide: 1.1, lid: 0.5, squint: 0.8, browUp: 0.5 },
 };
 const KEYS = ['mouthSmile', 'mouthOpen', 'browUp', 'browTilt', 'wide', 'lid', 'squint', 'mouthWide'];
 export function face(keys, t, defaults, dur = 0.22) {
