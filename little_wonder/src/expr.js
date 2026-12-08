@@ -19,6 +19,8 @@ export const EXPR = {
   determined: { mouthSmile: 0.35, mouthOpen: 0, mouthWide: 0.9, browUp: -0.2, browTilt: -0.6, squint: 0.35, wide: 0 },
   dizzy: { mouthSmile: 0.2, mouthOpen: 0.3, mouthWide: 0.8, lid: 0.45, squint: 0.3, browUp: 0.5, browTilt: 0.3 },
   hopeful: { mouthSmile: 0.6, mouthOpen: 0.1, browUp: 0.8, browTilt: 0.4, wide: 0.4 },
+  careful: { mouthSmile: 0.5, mouthOpen: 0, browUp: 0.3, browTilt: 0.3 },
+  squeeze: { mouthSmile: -0.3, mouthOpen: 0, lid: 1, browUp: -0.4, browTilt: -0.5 },
   giggle: { mouthSmile: 1, mouthOpen: 0.6, mouthWide: 1.1, lid: 0.5, squint: 0.8, browUp: 0.5 },
 };
 const KEYS = ['mouthSmile', 'mouthOpen', 'browUp', 'browTilt', 'wide', 'lid', 'squint', 'mouthWide'];
