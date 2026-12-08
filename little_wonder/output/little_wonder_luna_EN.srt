@@ -1,0 +1,39 @@
+1
+00:00:00,450 --> 00:00:02,702
+This is Luna. She wants to fly!
+
+2
+00:00:03,350 --> 00:00:04,621
+You can do it, Luna!
+
+3
+00:00:07,350 --> 00:00:09,135
+Whoa! Are you okay, Luna?
+
+4
+00:00:09,950 --> 00:00:12,125
+Flying is hard for a little bird.
+
+5
+00:00:12,650 --> 00:00:14,873
+Don't worry! Let's practice together!
+
+6
+00:00:15,550 --> 00:00:17,059
+Flap, flap, flap!
+
+7
+00:00:18,550 --> 00:00:21,666
+Ready? One… two… three!
+
+8
+00:00:24,750 --> 00:00:25,900
+You did it, Luna!
+
+9
+00:00:30,550 --> 00:00:32,115
+Hehe! That tickles!
+
+10
+00:00:32,150 --> 00:00:34,220
+With friends, you can do anything!
