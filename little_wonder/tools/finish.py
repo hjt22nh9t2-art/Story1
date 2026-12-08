@@ -4,7 +4,7 @@ import json, re, subprocess, sys, pathlib, textwrap, numpy as np, soundfile as s
 ROOT = pathlib.Path(__file__).resolve().parent.parent; story = ROOT / sys.argv[1]; name = sys.argv[2]
 sc = json.loads((story / 'script.json').read_text()); dur = json.loads((story / 'audio/durations.json').read_text())
 OUT = ROOT / 'output'; OUT.mkdir(exist_ok=True); B = ROOT / 'build'; B.mkdir(exist_ok=True)
-COL = {'narrator': '&H00FFFFFF', 'milo': '&H006AE3FF', 'pip': '&H0066B8FF'}
+COL = {'narrator': '&H00FFFFFF', 'milo': '&H006AE3FF', 'pip': '&H0066B8FF', 'dragon': '&H00A0D35F', 'luna': '&H00F06C9C'}
 def ts(t, ass=True):
     h, m, s = int(t // 3600), int(t % 3600 // 60), t % 60
     return f"{h}:{m:02d}:{s:05.2f}" if ass else f"{h:02d}:{m:02d}:{int(s):02d},{int(round((s % 1) * 1000)):03d}"
@@ -15,7 +15,7 @@ for i, l in enumerate(ls):
     last = grp[-1]; a, b = l['at'] - 0.05, max(last['at'] + dur[last['id']] + 0.35, l['at'] + 1.1)
     nx = next((x for x in ls[i + 1:] if not x.get('nosub')), None)
     if nx: b = min(b, nx['at'] - 0.08)
-    cues.append((a, b, l['who'], l['en']))
+    cues.append((a, b, l['who'], l['en'], l.get('top', False)))
 head = """[Script Info]
 ScriptType: v4.00+
 PlayResX: 1080
@@ -29,11 +29,11 @@ Style: Logo,Baloo 2 ExtraBold,118,&H00FFFFFF,&H00FFFFFF,&H00402A1E,&H80000000,0,
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
-ev = [f"Dialogue: 0,{ts(a)},{ts(b)},Sub,,0,0,0,,{{\\c{COL[w]}\\fad(80,80)\\t(0,120,\\fscx106\\fscy106)\\t(120,240,\\fscx100\\fscy100)}}{chr(92) + 'N' if False else ''}{r'\N'.join(textwrap.wrap(t, 20))}" for a, b, w, t in cues]
+ev = [f"Dialogue: 0,{ts(a)},{ts(b)},Sub,,0,0,0,,{{\\c{COL[w]}{'\\an8\\pos(540,150)' if top else ''}\\fad(80,80)\\t(0,120,\\fscx106\\fscy106)\\t(120,240,\\fscx100\\fscy100)}}{chr(92) + 'N' if False else ''}{r'\N'.join(textwrap.wrap(t, 20))}" for a, b, w, t, top in cues]
 rb = ['&H004E5AFF', '&H003CC9FF', '&H005ED46F', '&H00FFB13F', '&H00FF6BA5']
 ev.append(f"Dialogue: 1,{ts(34.2)},{ts(36.0)},Logo,,0,0,0,,{{\\fad(250,300)\\t(0,250,\\fscx112\\fscy112)\\t(250,450,\\fscx100\\fscy100)}}" + ''.join(f"{{\\c{rb[i % 5]}}}{c}" for i, c in enumerate('LITTLE WONDER')) + "\\N{\\c&H00FFFFFF}WORLD")
 (B / f'{story.name}_en.ass').write_text(head + '\n'.join(ev) + '\n')
-(OUT / f'{name}_EN.srt').write_text('\n'.join(f"{i + 1}\n{ts(a, False)} --> {ts(b, False)}\n{t}\n" for i, (a, b, w, t) in enumerate(cues)))
+(OUT / f'{name}_EN.srt').write_text('\n'.join(f"{i + 1}\n{ts(a, False)} --> {ts(b, False)}\n{t}\n" for i, (a, b, w, t, top) in enumerate(cues)))
 # Export
 mix = B / f'{story.name}_mix_en.wav'; video = story / 'roh/video_stumm.mp4'; mp4 = OUT / f'{name}_EN.mp4'
 j = json.loads(re.findall(r'\{[^{}]*\}', subprocess.run(['ffmpeg', '-hide_banner', '-i', str(mix), '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr)[-1])
