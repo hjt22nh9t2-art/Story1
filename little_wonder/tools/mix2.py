@@ -19,7 +19,7 @@ spec = importlib.util.spec_from_file_location('cues', story / 'cues.py'); cues =
 cues.build(S, add, DUR)
 bed = LR.mean(1).copy(); act = vr > 0.01
 LR += (voice * 2.7)[:, None]
-print('Sprache RMS dB', round(20 * np.log10(np.sqrt(((voice * 2.7)[act] ** 2).mean())), 1), '| Bett während Sprache dB', round(20 * np.log10(np.sqrt((bed[act] ** 2).mean())), 1))
-LR[:S.n(0.02)] *= np.linspace(0, 1, S.n(0.02))[:, None]; LR[-S.n(0.6):] *= np.linspace(1, 0, S.n(0.6))[:, None]
+if act.any(): print('Sprache RMS dB', round(20 * np.log10(np.sqrt(((voice * 2.7)[act] ** 2).mean())), 1), '| Bett während Sprache dB', round(20 * np.log10(np.sqrt((bed[act] ** 2).mean())), 1))
+if not sc.get('loop'): LR[:S.n(0.02)] *= np.linspace(0, 1, S.n(0.02))[:, None]; LR[-S.n(0.6):] *= np.linspace(1, 0, S.n(0.6))[:, None]
 (ROOT / 'build').mkdir(exist_ok=True); out = ROOT / 'build' / f'{story.name}_mix_en.wav'
 sf.write(out, (LR / np.abs(LR).max() * 0.7).astype(np.float32), S.SR, subtype='FLOAT'); print('ok', out)

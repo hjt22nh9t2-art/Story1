@@ -1,0 +1,17 @@
+{
+ "id": "story_005",
+ "title": "Pip and the Cookie",
+ "duration": 18.0,
+ "logo": false,
+ "cast": {},
+ "lines": [],
+ "overlays": [
+  {
+   "at": 0.08,
+   "end": 1.9,
+   "text": "Wait for it...",
+   "y": 230
+  }
+ ],
+ "loop": true
+}

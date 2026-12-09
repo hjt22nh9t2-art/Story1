@@ -235,3 +235,53 @@ def music3(dur, bpm=100):
     groove(21.2, 34.9, ['G', 'Em', 'C', 'D'], 1.0)
     for m in [55, 59, 62, 67, 71]: put(ukulele(midi(m + 12), 1.4), 34.9, 0.18); put(glock(midi(m + 24), 1.4), 34.9, 0.05)
     return out[:n(dur)]
+
+# ---------- Folge 005: Kurzformat-Comedy ----------
+def drip(v=1.0): d = 0.18; t = t_(d); f = 900 + 1500 * np.exp(-t * 30); return v * np.sin(2 * np.pi * np.cumsum(f) / SR) * env(d, 0.001, 0.05)
+def chomp(v=1.0): d = 0.12; return v * (lp(noise(d), 2500) * env(d, 0.0005, 0.02) + np.sin(2 * np.pi * 140 * t_(d)) * env(d, 0.001, 0.03) * 0.8)
+def crunch(v=1.0, d=0.16):
+    x = np.zeros(n(d))
+    for k in range(6): c = bp(noise(0.025), 1500, 7000) * env(0.025, 0.0005, 0.006); o = n(rng.random() * (d - 0.03)); x[o:o + len(c)] += c * (0.5 + rng.random() * 0.5)
+    return v * x
+def gulp(v=1.0): d = 0.22; t = t_(d); f = 380 - 220 * t / d; return v * np.sin(2 * np.pi * np.cumsum(f) / SR) * np.sin(np.pi * t / d) ** 2
+def slide_whistle(d=0.6, f0=1800, f1=500, v=1.0): t = t_(d); f = f0 * (f1 / f0) ** (t / d); return v * np.sin(2 * np.pi * np.cumsum(f) / SR) * np.minimum(1, t / 0.03) * np.minimum(1, (d - t) / 0.08)
+def bonk(v=1.0): return v * (boing(0.4, 420, 160) * 0.7 + np.pad(thud(), (0, n(0.4) - n(0.18))))
+def plop(v=1.0): d = 0.16; t = t_(d); f = 260 + 500 * np.exp(-t * 40); return v * (np.sin(2 * np.pi * np.cumsum(f) / SR) * env(d, 0.001, 0.05) + lp(noise(d), 1500) * env(d, 0.0005, 0.01) * 0.4)
+def wiggle(v=1.0): d = 0.09; t = t_(d); return v * np.sin(2 * np.pi * (700 + 300 * np.sin(np.pi * t / d)) * t) * np.sin(np.pi * t / d) ** 2
+def music4(dur, bpm=132):
+    """„Cookie Caper“ – eigene Komposition, d-Moll/F-Dur. Spannung (Loop-Anfang = Loop-Ende) → Schleichen → Chaos → Freude."""
+    out = np.zeros(n(dur) + n(2)); beat = 60 / bpm
+    def put(x, at, g=1.0):
+        o = n(at)
+        if 0 <= o < len(out): e = min(len(out), o + len(x)); out[o:e] += g * x[:e - o]
+    def suspense(t0, t1):
+        k = 0
+        while t0 + k * beat < t1:
+            at = t0 + k * beat
+            if k % 2 == 0: put(pluck_bass(midi(38 if k % 4 == 0 else 39)), at, 0.5)
+            put(glock(midi(86 + (k % 2)), 0.25), at + beat / 2, 0.05); k += 1
+    suspense(0.0, 2.0)
+    # Schleichen: staccato Marimba-Linie (eigene Melodie)
+    sneak = [62, None, 65, 64, None, 62, 61, None, 62, 65, 69, None, 68, None, 67, None]
+    for k in range(int(1.6 / (beat / 2))):
+        at = 2.0 + k * beat / 2; m = sneak[k % 16]
+        if m: put(marimba(midi(m), 0.18), at, 0.28)
+        if k % 2 == 0: put(pluck_bass(midi(38 if (k // 4) % 2 == 0 else 41)), at, 0.4)
+    put(riser(0.55), 3.08, 0.25)
+    # Sprung + Chaos bis zum Aufprall, dann Comedy-Pause
+    for k in range(5): put(marimba(midi(74 + k * 2), 0.15), 3.62 + k * 0.08, 0.2)
+    # benommen: wackelnde Glocken
+    for k in range(10): put(glock(midi([81, 84, 79, 83][k % 4]), 0.5), 5.1 + k * 0.2, 0.05)
+    # Freude
+    ch = {'F': [53, 57, 60], 'Bb': [58, 62, 65], 'C': [48, 52, 55], 'Dm': [50, 53, 57]}; prog = ['F', 'Dm', 'Bb', 'C']
+    mel = [72, 74, 77, None, 74, 72, 69, None, 70, 72, 74, 72, 69, None, 65, None]
+    b = 0.0
+    while 7.6 + b * beat < 14.25:
+        c = ch[prog[int(b // 4) % 4]]; at = 7.6 + b * beat
+        if b % 1 == 0: put(pluck_bass(midi(c[0] - 12)), at, 0.42)
+        if b % 1 == 0.5: put(ukulele(midi(c[1] + 12), 0.35) + ukulele(midi(c[2] + 12), 0.35), at, 0.12)
+        m = mel[int(b * 2) % 16]
+        if m: put(marimba(midi(m), 0.35), at, 0.22)
+        put(shaker(), at + beat / 2, 0.05); b += 0.5
+    suspense(15.4, dur + 0.5)
+    return out[:n(dur)]
