@@ -328,3 +328,100 @@ export function wristClose(ctx, x, y, s, o = {}) {
   }
   ctx.restore();
 }
+
+// ------------------------------------------------------------------ Fluss (ab Folge 2)
+// Seitenblick: Wasserband von yTop bis yBot, fließt nach rechts. o.B, o.speed
+export function river(ctx, t, yTop, yBot, o = {}) {
+  const B = o.B || BIG, sp = o.speed ?? 260;
+  const g = ctx.createLinearGradient(0, yTop, 0, yBot); g.addColorStop(0, o.far || '#5f8f96'); g.addColorStop(1, o.near || '#2f6e7e');
+  ctx.fillStyle = g; ctx.fillRect(B.x0, yTop, B.x1 - B.x0, yBot - yTop);
+  const r = rng(o.seed || 41), h = yBot - yTop;
+  ctx.lineCap = 'round';
+  for (let i = 0; i < 70; i++) {
+    const yy = yTop + Math.pow(r(), 0.8) * h, depth = (yy - yTop) / h, l = 60 + r() * 200 * (0.4 + depth);
+    const x = ((r() * 6000 + t * sp * (0.5 + depth)) % 6000) + B.x0 - 400;
+    ctx.strokeStyle = `rgba(230,245,245,${0.25 + 0.35 * r()})`; ctx.lineWidth = 3 + depth * 7;
+    ctx.beginPath(); ctx.moveTo(x, yy); ctx.quadraticCurveTo(x + l / 2, yy - 6 * Math.sin(t * 3 + i), x + l, yy); ctx.stroke();
+  }
+  // Uferkanten
+  ctx.fillStyle = 'rgba(255,255,255,0.5)'; for (let x = B.x0; x < B.x1; x += 40) { ellipse(ctx, x + Math.sin(t * 2 + x) * 6, yTop + 4, 26, 5); ctx.fill(); }
+}
+// nahes Ufer: Schlamm, Wurzeln, Steine
+export function bank(ctx, t, y, o = {}) {
+  const B = o.B || BIG;
+  ctx.fillStyle = o.mud || '#5e4a36'; ctx.beginPath(); ctx.moveTo(B.x0, y + 30);
+  for (let x = B.x0; x <= B.x1; x += 80) ctx.lineTo(x, y + Math.sin(x * 0.01) * 20);
+  ctx.lineTo(B.x1, B.y1); ctx.lineTo(B.x0, B.y1); ctx.closePath(); ctx.fill();
+  ctx.lineWidth = 5; ctx.strokeStyle = LINE; ctx.beginPath(); for (let x = B.x0; x <= B.x1; x += 80) ctx.lineTo(x, y + Math.sin(x * 0.01) * 20); ctx.stroke();
+  const r = rng(o.seed || 43);
+  for (let i = 0; i < 40; i++) { ctx.fillStyle = r() < 0.5 ? '#4a3a2a' : '#6e5842'; ellipse(ctx, lerp(B.x0, B.x1, r()), y + 40 + r() * (B.y1 - y), 30 + r() * 60, 8 + r() * 10); ctx.fill(); }
+  for (let i = 0; i < 8; i++) { ctx.fillStyle = 'rgba(120,170,180,0.5)'; ellipse(ctx, lerp(B.x0, B.x1, r()), y + 60 + r() * 400, 40 + r() * 50, 8); ctx.fill(); }
+}
+export function stone(ctx, x, y, w, h, o = {}) {
+  blob(ctx, [[x - w / 2, y], [x - w * 0.45, y - h * 0.6], [x - w * 0.1, y - h], [x + w * 0.35, y - h * 0.8], [x + w / 2, y]]); fillStroke(ctx, o.col || '#8a8e88', o.lw ?? 5);
+  ctx.fillStyle = 'rgba(0,0,0,0.18)'; blob(ctx, [[x + w * 0.1, y], [x + w * 0.3, y - h * 0.7], [x + w / 2, y]]); ctx.fill();
+  if (o.moss) { ctx.fillStyle = WC.moss; blob(ctx, [[x - w * 0.4, y - h * 0.55], [x - w * 0.1, y - h], [x + w * 0.2, y - h * 0.85], [x - w * 0.1, y - h * 0.75]]); ctx.fill(); }
+}
+// Wurzelgeflecht (Bogen über dem Boden)
+export function roots(ctx, x, y, s, o = {}) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  for (const [a, b, c, w] of [[[-300, 0], [-150, -170], [20, -20], 40], [[-120, 0], [40, -230], [260, 0], 48], [[100, 0], [220, -140], [360, -10], 34], [[-360, 10], [-260, -90], [-180, 10], 30]]) {
+    ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.quadraticCurveTo(b[0], b[1], c[0], c[1]); ctx.lineCap = 'round';
+    ctx.lineWidth = w + 10; ctx.strokeStyle = LINE; ctx.stroke(); ctx.lineWidth = w; ctx.strokeStyle = o.col || WC.bark; ctx.stroke();
+  }
+  ctx.restore();
+}
+// Fangeisen (Tellereisen) in Schrägsicht. o.open 0..1, o.mud 0..1 (Logo verdeckt), o.paw (Pfote drin), o.chain
+export function trap(ctx, x, y, s, o = {}) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s); const lw = o.lw ?? 6, open = clamp(o.open || 0);
+  const steel = '#9aa0a4', steelSh = '#6b7175', steelDk = '#4a5054';
+  // Kette + Pflock
+  if (o.chain !== false) { ctx.strokeStyle = steelDk; ctx.lineWidth = 8; for (let i = 0; i < 7; i++) { ellipse(ctx, -260 - i * 34, 20 + i * 6, 20, 12, i % 2 ? 0.2 : 1.4); ctx.stroke(); } tube(ctx, [[-500, 60], [-500, -40]], 24, '#6a4a30', 4); }
+  // Federn (Hebel links/rechts) – werden beim Öffnen heruntergedrückt
+  const press = open * 26;
+  for (const sg of [-1, 1]) { ctx.beginPath(); ctx.moveTo(sg * 90, 10); ctx.lineTo(sg * 300, -30 + press); ctx.lineTo(sg * 300, -6 + press); ctx.lineTo(sg * 90, 30); ctx.closePath(); fillStroke(ctx, steel, lw); ellipse(ctx, sg * 300, -18 + press, 24, 20); fillStroke(ctx, steelSh, lw); }
+  // Grundplatte
+  ellipse(ctx, 0, 20, 150, 46); fillStroke(ctx, steelSh, lw);
+  ellipse(ctx, 0, 14, 70, 22); fillStroke(ctx, steel, lw * 0.7);
+  // LUMEN-Prägung auf der Platte
+  ctx.save(); ctx.translate(0, 14); ctx.scale(1, 0.32);
+  ellipse(ctx, 0, 0, 52, 52); ctx.fillStyle = steelDk; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = '#c8ccce'; ctx.stroke();
+  ctx.fillStyle = '#c8ccce'; ctx.beginPath(); ctx.moveTo(0, -36); ctx.lineTo(26, 4); ctx.lineTo(10, 4); ctx.lineTo(30, 22); ctx.lineTo(-30, 22); ctx.lineTo(-10, 4); ctx.lineTo(-26, 4); ctx.closePath(); ctx.fill(); ctx.fillRect(-4, 18, 8, 22);
+  if (o.glow) { ctx.globalAlpha = o.glow; ctx.lineWidth = 8; ctx.strokeStyle = '#ff3b2f'; ellipse(ctx, 0, 0, 58, 58); ctx.stroke(); ctx.globalAlpha = 1; }
+  ctx.restore();
+  if (o.mud) { ctx.globalAlpha = o.mud; ctx.fillStyle = '#5a4532'; blob(ctx, [[-120, 20], [-60, -10], [20, -4], [90, 10], [110, 40], [10, 56], [-90, 50]]); ctx.fill(); ctx.globalAlpha = 1; }
+  if (o.paw) o.paw(ctx);
+  // Bügel mit Zähnen (zwei Halbkreise, die sich oben treffen)
+  for (const sg of [-1, 1]) {
+    ctx.save(); ctx.translate(sg * 140, 20); ctx.rotate(sg * open * 1.25);
+    ctx.beginPath(); ctx.arc(-sg * 140, 0, 140, sg < 0 ? Math.PI : -Math.PI / 2, sg < 0 ? Math.PI * 1.5 : 0); ctx.lineWidth = 22; ctx.strokeStyle = LINE; ctx.stroke(); ctx.lineWidth = 14; ctx.strokeStyle = steel; ctx.stroke();
+    ctx.fillStyle = steel; ctx.strokeStyle = LINE; ctx.lineWidth = 3;
+    for (let k = 1; k < 7; k++) { const a = (sg < 0 ? Math.PI : -Math.PI / 2) + (k / 7) * Math.PI / 2, cx = -sg * 140 + Math.cos(a) * 140, cy = Math.sin(a) * 140, nx = -Math.cos(a), ny = -Math.sin(a);
+      ctx.beginPath(); ctx.moveTo(cx - ny * 9, cy + nx * 9); ctx.lineTo(cx + nx * 24, cy + ny * 24); ctx.lineTo(cx + ny * 9, cy - nx * 9); ctx.closePath(); ctx.fill(); ctx.stroke(); }
+    ctx.restore();
+  }
+  ctx.restore();
+}
+// Stiefelabdruck im Schlamm (Sohle zeigt nach -y = vorwärts)
+export function bootPrint(ctx, x, y, ang, s, o = {}) {
+  ctx.save(); ctx.translate(x, y); ctx.rotate(ang); ctx.scale(s * (o.flip ? -1 : 1), s);
+  const dark = o.col || '#3b2c1f';
+  blob(ctx, [[-40, -40], [-30, -120], [0, -140], [36, -118], [44, -40], [32, 0], [-30, 0]]); ctx.fillStyle = dark; ctx.fill();
+  blob(ctx, [[-34, 20], [34, 20], [36, 90], [0, 104], [-36, 90]]); ctx.fill();
+  ctx.strokeStyle = 'rgba(150,120,90,0.55)'; ctx.lineWidth = 7;
+  for (let i = 0; i < 6; i++) { ctx.beginPath(); ctx.moveTo(-28, -24 - i * 18); ctx.lineTo(0, -34 - i * 18); ctx.lineTo(30, -24 - i * 18); ctx.stroke(); }
+  for (let i = 0; i < 3; i++) { ctx.beginPath(); ctx.moveTo(-26, 38 + i * 20); ctx.lineTo(26, 38 + i * 20); ctx.stroke(); }
+  if (o.water) { ctx.fillStyle = `rgba(150,195,205,${0.55 * o.water})`; ellipse(ctx, 2, -70, 30, 50); ctx.fill(); ellipse(ctx, 0, 60, 26, 32); ctx.fill();
+    ctx.strokeStyle = `rgba(255,255,255,${0.6 * o.water})`; ctx.lineWidth = 3; const rr = ((o.t || 0) * 30) % 30; ellipse(ctx, 6, -78, 6 + rr, 4 + rr * 0.6); ctx.stroke(); }
+  ctx.restore();
+}
+// Bein eines Wächters (grauer Overall, schwarzer Stiefel) – tritt von oben ins Bild
+export function guardLeg(ctx, x, y, s, o = {}) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  blob(ctx, [[-90, -1400], [90, -1400], [84, -260], [60, -120], [-60, -120], [-80, -260]]); fillStroke(ctx, '#8d9296', 7);
+  ctx.strokeStyle = 'rgba(0,0,0,0.25)'; ctx.lineWidth = 6; ctx.beginPath(); ctx.moveTo(30, -1300); ctx.lineTo(24, -200); ctx.stroke();
+  ctx.beginPath(); ctx.roundRect(-74, -170, 150, 60, 10); fillStroke(ctx, '#72777b', 6);
+  blob(ctx, [[-70, -120], [70, -120], [80, -40], [210, -20], [220, 20], [-80, 20]]); fillStroke(ctx, '#1d1f22', 7);
+  ctx.fillStyle = '#3a3d42'; ctx.fillRect(-80, 6, 300, 14);
+  ctx.restore();
+}

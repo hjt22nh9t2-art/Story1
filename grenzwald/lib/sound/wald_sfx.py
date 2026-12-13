@@ -94,3 +94,59 @@ def phone_on(seed=180):
     n = secs(0.6); t = np.arange(n) / SR
     x = (np.sin(2 * np.pi * 880 * t) * (t < 0.12) + np.sin(2 * np.pi * 1320 * t) * ((t > 0.14) & (t < 0.3))) * np.exp(-t * 4) * 0.25
     return stereo(x.astype(np.float32), 0.1, seed)
+
+
+# ------------------------------------------------------------ ab Folge 2: Fluss, Hund, Falle
+def river_amb(d, seed=200, power=1.0):
+    n = secs(d)
+    rush = bp(noise(d, seed), 200, 5000) * 0.12 * (0.85 + 0.15 * slow_lfo(n, 0.3, seed))
+    low = lp(noise(d, seed + 1), 180) * 0.15
+    bab = bp(noise(d, seed + 2), 1500, 4000) * 0.05 * np.abs(slow_lfo(n, 4.0, seed + 3))
+    return stereo(((rush + low + bab) * power).astype(np.float32), 0.9, seed)
+
+
+def whine(d=0.9, seed=210, f0=900.0, sad=1.0):
+    """Hundewinseln: gleitender Ton mit Vibrato"""
+    n = secs(d); t = np.arange(n) / SR; r = np.random.default_rng(seed)
+    f = f0 * (1 + 0.25 * np.sin(np.pi * t / d)) * (1 - 0.15 * sad * t / d) + 25 * np.sin(2 * np.pi * 7 * t)
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    x = (np.sin(ph) + 0.35 * np.sin(2 * ph) + 0.12 * np.sin(3 * ph)) * np.sin(np.pi * t / d) ** 1.5
+    x += bp(noise(d, seed), 800, 3000) * 0.08 * np.sin(np.pi * t / d)
+    return reverb((x * 0.22).astype(np.float32), 0.8, 0.2, seed=seed)
+
+
+def growl(d=1.4, seed=220):
+    n = secs(d); t = np.arange(n) / SR
+    base = lp(noise(d, seed), 400) * (0.6 + 0.4 * np.abs(np.sin(2 * np.pi * 28 * t)))
+    tone = np.sin(2 * np.pi * (95 + 8 * np.sin(2 * np.pi * 3 * t)) * t) * 0.5
+    env = np.minimum(1, t / 0.15) * np.minimum(1, (d - t) / 0.25)
+    x = np.tanh((base * 2.2 + tone) * 1.5) * env * 0.35
+    return stereo(x.astype(np.float32), 0.2, seed)
+
+
+def metal(seed=230, f0=420.0, d=1.2, hard=1.0):
+    """Metall-Klonk (unharmonische Partialtöne)"""
+    n = secs(d); t = np.arange(n) / SR
+    x = np.zeros(n)
+    for k, (m, a) in enumerate(((1.0, 1.0), (2.76, 0.6), (5.4, 0.4), (8.93, 0.25), (13.3, 0.15))):
+        x += a * np.sin(2 * np.pi * f0 * m * t + k) * np.exp(-t * (5 + 3 * k))
+    click = hp(noise(0.03, seed), 1500) * np.exp(-np.arange(secs(0.03)) / SR * 150)
+    x[: len(click)] += click * 1.5 * hard
+    return reverb((x * 0.3 * hard).astype(np.float32), 0.6, 0.15, seed=seed)
+
+
+def pant(d=2.0, seed=240, rate=4.5):
+    n = secs(d); t = np.arange(n) / SR
+    x = bp(noise(d, seed), 700, 3500) * (np.abs(np.sin(np.pi * rate * t)) ** 3) * 0.25
+    return stereo(x.astype(np.float32), 0.2, seed)
+
+
+def chomp(seed=250):
+    return S.crack(seed)
+
+
+def branch_snap(seed=260):
+    a = S.crack(seed); b = S.crack(seed + 1)
+    a = a if a.ndim == 2 else stereo(a); b = b if b.ndim == 2 else stereo(b)
+    o = secs(0.04); x = np.zeros((len(a) + o, 2), np.float32); x[: len(a)] += a; x[o: o + len(b)] += b * 0.8
+    return x * 1.6

@@ -8,14 +8,16 @@ Eine fortlaufende Survival-Mystery-Serie für TikTok, YouTube Shorts und Reels. 
 | `episodenplan.md` | Staffel 1: 20 Folgen mit Cliffhangern |
 | `kontinuitaet.md` | **aktueller Stand** nach der letzten Folge und wie die nächste beginnen muss |
 | `charaktere.png` | Referenzblatt Hauptfigur (Ansichten, Gesichter, Farben) |
+| `kompass.png` | Referenzblatt Kompass, der Hund (ab Folge 2) |
 | `welt.png` | Referenzblatt Welt (Wald, Drohne, Logo, Schild, Zaun, Inschrift, Ausrüstung) |
 | `folge_01/grenzwald_folge_01.mp4` | **fertige Folge 1** (90,6 s, H.264/AAC, −14 LUFS) |
 | `folge_01/cover.png` | Titelbild |
 | `folge_01/beschreibung.txt` | Captions, Titel, angepinnter Kommentar |
 | `folge_01/skript.md`, `prompts.md` | Erzähltext, Shotlist, Prompts |
+| `folge_02/grenzwald_folge_02.mp4` | **fertige Folge 2 „Der Fluss“** (92,2 s), dazu cover.png, beschreibung.txt, skript.md, prompts.md |
 
 ## Technik
-- **Bild:** Alles wird im Code gezeichnet (Canvas 2D in Headless-Chromium). Figuren entstehen aus *einem* Skelett und *einem* Kopf-Generator (`lib/hero.js`), deshalb sieht die Figur in jeder Szene gleich aus. Kulissen und Requisiten liegen in `lib/wald.js` und `lib/env.js`, Look und Untertitel in `lib/core.js`.
+- **Bild:** Alles wird im Code gezeichnet (Canvas 2D in Headless-Chromium). Figuren entstehen aus *einem* Skelett und *einem* Kopf-Generator (`lib/hero.js`), deshalb sieht die Figur in jeder Szene gleich aus. Der Hund steht in `lib/kompass.js`, gemeinsame Szenen-Bausteine in `lib/helfer.js`. Kulissen und Requisiten liegen in `lib/wald.js` und `lib/env.js`, Look und Untertitel in `lib/core.js`.
 - **Stimme:** Speko MCP → Cartesia „Sebastian – Orator“ (immer dieselbe). Wortzeiten kommen von Speko `audio.transcribe`.
 - **Ton:** Musik und Geräusche sind prozedural (`lib/sound/*.py`), es gibt keine Fremd-Samples.
 

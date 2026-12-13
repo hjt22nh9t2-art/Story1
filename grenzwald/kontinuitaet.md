@@ -5,6 +5,66 @@
 
 ---
 
+## STAND NACH FOLGE 2 – „Der Fluss“ (fertig produziert: `folge_02/grenzwald_folge_02.mp4`, 92,2 s)
+
+### Was ist passiert?
+1. Tag 2, 05:52: Am Inschrift-Baum entscheidest du dich, dem Fluss zu folgen. Du packst: Wasserflasche (voll) und den letzten Riegel.
+2. Im Nebel hörst du Wasser rauschen. Um ca. 07:05 erreichst du das Ufer eines breiten, schnellen, eiskalten Flusses (er fließt von links nach rechts).
+3. Du füllst die Flasche und trinkst.
+4. Du hörst ein Winseln: Zwischen Baumwurzeln am Ufer liegt ein grau-weißer Hund mit geknicktem linkem Ohr und blauem Halstuch. Seine **linke Vorderpfote** steckt in einem stählernen Fangeisen.
+5. Er knurrt aus Angst. Du redest ruhig mit ihm und drückst die Federhebel des Eisens mit beiden Händen herunter, bis die Pfote frei ist. Das Eisen schnappt danach leer zu.
+6. Der Hund humpelt, bleibt aber in deiner Nähe. Du gibst ihm deinen **letzten Riegel**. Er frisst ihn in zwei Bissen und legt seinen Kopf auf dein Knie.
+7. Am Halstuch hängt ein Metallring **ohne Marke, ohne Namen**. Du nennst ihn **KOMPASS**.
+8. Ca. 07:31: In die Grundplatte des Fangeisens ist das **LUMEN-Logo** gestanzt (Kreis mit Baum).
+9. Daneben im Uferschlamm sind **frische Stiefelabdrücke** (grobe Profilsohle, noch voller Wasser). Sie führen vom Eisen weg den Hang hinauf.
+10. Kompass knurrt an dir vorbei. Hinter dir (links im Bild) knackt ein Ast unter einem **grauen Overall-Bein mit schwarzem Stiefel**. Ein Gesicht ist nicht zu sehen.
+
+### Ort am Ende der Folge
+Schlammiges Flussufer, Tag 2, ca. 07:32, Morgensonne mit leichtem Dunst. Das Fangeisen liegt direkt neben dir. Der Fremde steht links hinter dir am Waldrand, wenige Meter entfernt.
+
+### Anwesende Figuren
+- **DU (07)**, sitzend und kniend am Ufer
+- **KOMPASS** (Hund), steht links neben dir und knurrt in Richtung des Fremden
+- **unbekannte Person** in grauem Overall und schwarzen Stiefeln (laut Plan ein Wächter mit weißer Maske), nur das Bein ist zu sehen
+
+### Gegenstände (Inventar)
+| Gegenstand | Zustand |
+|---|---|
+| roter Rucksack | liegt neben dir am Ufer (abgesetzt) |
+| Wasserflasche | **voll** (am Fluss aufgefüllt) |
+| Nussriegel | **keiner mehr** (der letzte ging an Kompass), ab jetzt hast du Hunger |
+| Feuerzeug (grün) | im Rucksack |
+| Seil | im Rucksack, unbenutzt |
+| Handy | kaputt, Akku fast leer |
+| Armband „07“ | links |
+| Fangeisen mit LUMEN-Logo | liegt am Ufer (könnte als Beweis oder Werkzeug mitgenommen werden) |
+
+### Verletzungen und Zustand
+- **DU:** keine Verletzungen; nasse, kalte Hände; hungrig (seit gestern Abend nur einen Riegel gegessen); müde. Schmutz Stufe 0,45, Bartschatten 0,2.
+- **KOMPASS:** linke Vorderpfote verletzt und geprellt, er **humpelt vorne links** (laut Plan bis Folge 5).
+
+### Bekannte Geheimnisse (was DU weißt)
+- alles aus Folge 1
+- LUMEN stellt Fallen im Wald auf, auch für Tiere oder für Menschen?
+- Jemand mit Stiefeln war vor Kurzem hier, er kontrolliert die Fallen.
+
+### Offene Fragen
+- Wem gehört Kompass? Warum trägt er ein Halstuch, aber keine Marke?
+- Wer steht hinter dir?
+- Wohin führt der Fluss?
+- Warum hat LUMEN hier Fallen aufgestellt?
+
+### Letzter Cliffhanger
+„Kompass knurrt. Nicht dich. Etwas hinter dir. Und dann knackt ein Ast.“ Ein grauer Stiefel zertritt einen Ast. Endkarte „WER STEHT HINTER DIR?“
+
+### So MUSS Folge 3 beginnen
+- **Unmittelbar danach** (Tag 2, ~07:32, gleiches Ufer): Du drehst dich um. Die Gestalt ist ein **Wächter** (grauer Overall, glatte weiße Maske, Leuchtstab). Er kontrolliert die Falle.
+- Laut Plan: Flucht mit Kompass (der humpelt, du musst langsamer laufen oder ihn tragen). Dabei reißt du dir am Stacheldraht den **linken Unterarm** auf (danach Verband aus Hoodie-Kordel und Stoff, `bandage: true`). Rauch führt dich zu einem verlassenen Lager mit den aufgeschnittenen Armbändern 04, 05 und 06. Cliffhanger: Lenas Pfeil, „Beweg dich nicht, Sieben. Du bist tot. Ich hab dich begraben.“
+- Hunger als Druck einbauen, denn es sind keine Riegel mehr da.
+- Lenas Stimme vor der Produktion auswählen und in `serienbibel.md` eintragen. Figurenblatt `lena.png` anlegen.
+
+---
+
 ## STAND NACH FOLGE 1 – „Nummer 7“ (fertig produziert: `folge_01/grenzwald_folge_01.mp4`, 90,6 s)
 
 ### Was ist passiert?

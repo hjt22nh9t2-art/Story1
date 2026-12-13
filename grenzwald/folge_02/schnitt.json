@@ -1,0 +1,80 @@
+{
+ "offset": 0.15,
+ "pausen": [
+  [
+   4.6,
+   -0.3
+  ],
+  [
+   17.85,
+   -0.25
+  ],
+  [
+   28.5,
+   -0.3
+  ],
+  [
+   34.5,
+   0.2
+  ],
+  [
+   39.05,
+   0.2
+  ],
+  [
+   50.65,
+   0.25
+  ],
+  [
+   63.15,
+   0.0
+  ],
+  [
+   64.15,
+   -0.2
+  ],
+  [
+   65.65,
+   -0.15
+  ],
+  [
+   70.5,
+   0.3
+  ],
+  [
+   86.4,
+   0.6
+  ]
+ ],
+ "nebenstimmen": [],
+ "abspann": 3.9,
+ "zusammen": [],
+ "ersetzen": {
+  "Rucksack,": "Rucksack.",
+  "Wasser,": "Wasser.",
+  "lauschst": "lauschst.",
+  "Nebel": "Nebel:",
+  "Rauschen,": "Rauschen …",
+  "es,": "es:",
+  "Winseln,": "Winseln.",
+  "leise,": "Leise.",
+  "Hund,": "Hund.",
+  "Falle,": "Falle.",
+  "Angst,": "Angst.",
+  "ihm,": "ihm.",
+  "Kraft,": "Kraft.",
+  "Zentimeter,": "Zentimeter.",
+  "Hals": "Hals:",
+  "Tuch,": "Tuch.",
+  "Kompass,": "Kompass.",
+  "gestanzt,": "gestanzt.",
+  "Baum,": "Baum.",
+  "Lumen,": "Lumen.",
+  "Schlamm": "Schlamm:",
+  "Stiefelabdrücke,": "Stiefelabdrücke.",
+  "frisch,": "Frisch.",
+  "knurrt,": "knurrt.",
+  "dich,": "dich.",
+  "Bissen": "Bissen."
+ }
+}
