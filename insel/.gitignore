@@ -1,0 +1,8 @@
+node_modules/
+video_*/roh/seg/
+video_*/roh/stills/
+video_*/roh/video_stumm.mp4
+video_*/roh/master.wav
+__pycache__/
+video_*/roh/mix.wav
+video_*/roh/*.log
