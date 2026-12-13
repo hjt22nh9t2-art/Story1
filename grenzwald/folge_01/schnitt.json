@@ -1,0 +1,10 @@
+{
+ "offset": 0.15,
+ "pausen": [[8.3, 0.3], [18.7, 0.3], [26.5, 0.3], [30.6, 0.4], [34.6, 0.5], [38.85, 0.4], [43.7, 0.3], [47.3, 0.6], [51.0, 0.3],
+            [56.6, 0.4], [62.45, 2.6], [64.05, 0.6], [65.25, 0.4], [69.4, 0.5], [71.9, 0.4], [73.9, 0.6], [75.25, 0.5]],
+ "nebenstimmen": [{"datei": "roh/drohne_take.wav", "woerter": "roh/asr_drohne.json", "pause": 10, "verzug": 0.25, "flag": 2}],
+ "abspann": 4.2,
+ "zusammen": [["hierher", "gekommen", "hierhergekommen"]],
+ "ersetzen": {"Handgelenk": "Handgelenk:", "Rucksack": "Rucksack:", "Datum.": "Datum …", "Plötzlich": "Plötzlich:", "Stimme": "Stimme:",
+              "es.": "es:", "Darunter": "Darunter:", "Verschluss,": "Verschluss.", "Keine": "Keine", "keine": "Keine"}
+}

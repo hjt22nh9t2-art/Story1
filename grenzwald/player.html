@@ -1,0 +1,23 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Grenzwald-Player</title>
+<style>body{margin:0;background:#111}canvas{width:360px;height:640px;display:block}</style></head><body>
+<script type="module">
+import { W, H, makeTextures } from './lib/core.js';
+const ep = new URLSearchParams(location.search).get('ep') || 'folge_01';
+try {
+  const base = '/node_modules/@fontsource';
+  for (const f of [new FontFace('Anton', `url(${base}/anton/files/anton-latin-400-normal.woff2)`),
+    new FontFace('Montserrat', `url(${base}/montserrat/files/montserrat-latin-900-normal.woff2)`, { weight: '900' }),
+    new FontFace('Montserrat', `url(${base}/montserrat/files/montserrat-latin-800-normal.woff2)`, { weight: '800' }),
+    new FontFace('Caveat', `url(${base}/caveat/files/caveat-latin-700-normal.woff2)`, { weight: '700' })]) { await f.load(); document.fonts.add(f); }
+  await document.fonts.ready;
+  makeTextures();
+  const mod = await import(`./${ep}/episode.js`); await (mod.init?.());
+  const cv = document.createElement('canvas'); cv.width = W; cv.height = H; document.body.appendChild(cv);
+  const ctx = cv.getContext('2d');
+  window.mod = mod;
+  window.renderFrame = (t, mime = 'image/jpeg') => { mod.render(ctx, t); return cv.toDataURL(mime, 0.93); };
+  window.renderSpecial = (name, mime = 'image/png') => { const w = mod.special[name].w || W, h = mod.special[name].h || H; cv.width = w; cv.height = h; mod.special[name].draw(ctx); const d = cv.toDataURL(mime, 0.95); cv.width = W; cv.height = H; return d; };
+  window.duration = mod.duration;
+  window.ready = true;
+} catch (e) { window.initError = String(e.stack || e); }
+</script></body></html>
