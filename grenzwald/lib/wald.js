@@ -518,3 +518,67 @@ export function glowStick(ctx, x, y, s, rot = 0, o = {}) {
   ctx.beginPath(); ctx.roundRect(-13, -300, 26, 266, 12); fillStroke(ctx, a > 0 ? '#dff4ff' : '#8a9aa2', 5);
   ctx.restore();
 }
+
+// ------------------------------------------------------------------ ab Folge 4
+// Birke: weißer Stamm mit schwarzen Querstrichen
+export function birch(ctx, x, gy, w, o = {}) {
+  const top = o.top ?? -4000; ctx.save();
+  blob(ctx, [[x - w * 0.5, top], [x - w * 0.52, gy - 120], [x - w * 0.8, gy + 8], [x + w * 0.8, gy + 10], [x + w * 0.52, gy - 120], [x + w * 0.5, top]], false); ctx.lineTo(x - w * 0.5, top); fillStroke(ctx, '#eeeae0', o.lw ?? 5);
+  ctx.save(); ctx.beginPath(); ctx.rect(x - w, top, w * 2, gy - top + 20); ctx.clip();
+  ctx.fillStyle = 'rgba(120,120,110,0.35)'; ctx.fillRect(x + w * 0.2, top, w * 0.32, gy - top);
+  const r = rng(o.seed || 5); ctx.fillStyle = '#2a2622';
+  for (let i = 0; i < 40; i++) { const yy = lerp(top, gy - 40, r()), xx = x + (r() - 0.5) * w * 0.9, l = w * (0.15 + r() * 0.35); ctx.beginPath(); ctx.ellipse(xx, yy, l, 5 + r() * 7, (r() - 0.5) * 0.2, 0, Math.PI * 2); ctx.fill(); }
+  ctx.restore(); ctx.restore();
+}
+// Grab: Erdhügel + Kreuz aus Ästen. o.dig 0..1 = aufgegraben, o.pack = roter Rucksack sichtbar, o.carve = Text auf dem Querbalken
+export function grave(ctx, x, y, s, o = {}) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  const dig = o.dig || 0;
+  if (dig > 0) { // Aushub seitlich
+    blob(ctx, [[-520, 20], [-470, -60 - dig * 60], [-360, -90 - dig * 80], [-300, 20]]); fillStroke(ctx, '#5a3f28', 5);
+  }
+  blob(ctx, [[-320, 20], [-280, -70 * (1 - dig * 0.8)], [0, -110 * (1 - dig * 0.85)], [280, -70 * (1 - dig * 0.8)], [320, 20]]); fillStroke(ctx, '#6b4a30', 6);
+  ctx.fillStyle = '#4e3522'; for (let i = 0; i < 14; i++) { ellipse(ctx, -240 + hash(i) * 480, -20 - hash(i + 3) * 70 * (1 - dig), 14, 9); ctx.fill(); }
+  if (dig > 0.2) { ctx.fillStyle = '#1c130c'; ellipse(ctx, 0, -10, 220 * Math.min(1, dig * 1.3), 50 * Math.min(1, dig * 1.3)); ctx.fill(); }
+  if (o.pack) { ctx.save(); ctx.translate(0, -40); ctx.rotate(-0.15); ctx.scale(0.55, 0.32); ctx.beginPath(); ctx.roundRect(-160, -60, 320, 200, 40); fillStroke(ctx, '#c8402e', 10); ctx.beginPath(); ctx.roundRect(-160, -60, 320, 80, 30); fillStroke(ctx, '#982c20', 10); ctx.restore();
+    ctx.fillStyle = 'rgba(70,45,25,0.6)'; ellipse(ctx, 40, -30, 60, 12); ctx.fill(); }
+  if (o.cross !== false) {
+    ctx.save(); ctx.translate(o.cx ?? 230, -40); ctx.rotate(o.crossRot ?? 0.06);
+    tube(ctx, [[0, 20], [6, -360]], 34, '#7a5a3a', 6); tube(ctx, [[-130, -250], [130, -262]], 40, '#86643f', 6);
+    ctx.beginPath(); ctx.moveTo(-20, -240); ctx.lineTo(20, -275); ctx.moveTo(20, -240); ctx.lineTo(-20, -275); ctx.lineWidth = 10; ctx.strokeStyle = '#3a2a1c'; ctx.stroke();
+    ctx.font = '700 50px Caveat'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillStyle = '#e7cf9e'; ctx.strokeStyle = '#3a2a1c'; ctx.lineWidth = 3;
+    ctx.fillText(o.carve ?? '07', -78, -254); ctx.strokeText(o.carve ?? '07', -78, -254);
+    ctx.restore();
+  }
+  ctx.restore();
+}
+// Foto (Sofortbild), Ursprung = Mitte. o.draw(ctx) zeichnet den Bildinhalt in [-150,-150,300,260]
+export function photo(ctx, x, y, s, rot = 0, o = {}) {
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);
+  ctx.fillStyle = 'rgba(0,0,0,0.25)'; ctx.fillRect(-170, -164, 350, 370);
+  ctx.beginPath(); ctx.rect(-180, -180, 360, 370); fillStroke(ctx, '#f4f0e6', 5);
+  ctx.save(); ctx.beginPath(); ctx.rect(-150, -150, 300, 260); ctx.clip(); ctx.fillStyle = '#9cc0d8'; ctx.fillRect(-150, -150, 300, 260); if (o.draw) o.draw(ctx); ctx.restore();
+  ctx.strokeStyle = LINE; ctx.lineWidth = 4; ctx.strokeRect(-150, -150, 300, 260);
+  ctx.fillStyle = 'rgba(120,90,50,0.15)'; ctx.fillRect(-180, -180, 360, 370);
+  ctx.restore();
+}
+// Trockenfleisch-Streifen
+export function jerky(ctx, x, y, s, rot = 0) {
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);
+  blob(ctx, [[-120, -10], [-60, -26], [20, -20], [110, -30], [124, 0], [60, 20], [-40, 24], [-118, 14]]); fillStroke(ctx, '#7a3a22', 5);
+  ctx.strokeStyle = '#a0553a'; ctx.lineWidth = 4; for (const xx of [-80, -20, 40, 90]) { ctx.beginPath(); ctx.moveTo(xx, -14); ctx.lineTo(xx + 14, 12); ctx.stroke(); }
+  ctx.restore();
+}
+// LUMEN-Lautsprecher am Mast mit roter Rundumleuchte
+export function speaker(ctx, x, y, s, t, o = {}) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  ctx.beginPath(); ctx.rect(-14, -40, 28, 2400); fillStroke(ctx, '#5e6468', 5);
+  for (const sg of [-1, 1]) { ctx.save(); ctx.translate(sg * 20, 0); ctx.scale(sg, 1);
+    ctx.beginPath(); ctx.moveTo(0, -30); ctx.lineTo(170, -90); ctx.lineTo(170, 90); ctx.lineTo(0, 30); ctx.closePath(); fillStroke(ctx, '#d8dad6', 6);
+    ellipse(ctx, 170, 0, 26, 90); fillStroke(ctx, '#3a3e42', 6); ctx.restore(); }
+  lumenLogo(ctx, 0, 110, 40, { lw: 4 });
+  const on = o.lamp ?? 0;
+  ctx.beginPath(); ctx.roundRect(-34, -150, 68, 90, 20); fillStroke(ctx, on ? '#ff3a2a' : '#7a2a24', 6);
+  if (on) { const a = Math.sin(t * 9) * 0.5 + 0.5; glow(ctx, 0, -105, 320, `rgba(255,40,30,${0.5 * a * on})`); ctx.save(); ctx.globalAlpha = 0.25 * on; ctx.fillStyle = '#ff5a40'; ctx.beginPath(); ctx.moveTo(0, -105); const ang = t * 6; ctx.arc(0, -105, 900, ang - 0.25, ang + 0.25); ctx.closePath(); ctx.fill(); ctx.restore(); }
+  ctx.restore();
+}

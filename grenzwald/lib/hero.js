@@ -26,6 +26,13 @@ export const GUARD = {
   iris: '#000', kind: 'guard', boot: true, mask: '#f1f0ea', maskSh: '#cfcec6',
 };
 
+// MIA – „Nummer 01“, deine Schwester (Fotos ab Folge 4): rotbraune Zöpfe, gelbes Haarband, lila Jacke, 17
+export const MIA = {
+  skin: '#f1c7a2', skinSh: '#d9a07a', hair: '#a4482a', hairSh: '#7a3018', hairHi: '#c8673e',
+  top: '#7b4fa0', topSh: '#5c3a7a', topHi: '#9a6fc0', pants: '#3d4c66', pantsSh: '#2c384d', shoe: '#f1ece2', shoeSh: '#b8b0a2',
+  iris: '#5a7a3a', kind: 'mia', band: '#ffd21f',
+};
+
 // Ausdruck-Voreinstellungen
 export const EXPR = {
   neutral: { eyes: 'open', brows: 0, mouth: 'neutral' },
@@ -58,6 +65,10 @@ export function drawHead(ctx, o = {}) {
   if (C.kind === 'guard') { guardHead(ctx, C, view, turn, lw, o); ctx.restore(); return; }
   if (view === 'side') { sideHead(ctx, C, e, o, lw); ctx.restore(); return; }
   const tx = turn * 26;
+  if (C.kind === 'mia' && view !== 'back') { // Zöpfe seitlich hinter dem Kopf
+    for (const sg of [-1, 1]) { blob(ctx, [[sg * 92, 10], [sg * 138, 60], [sg * 150, 140], [sg * 132, 200], [sg * 112, 150], [sg * 100, 80]]); fillStroke(ctx, C.hair, lw);
+      ctx.beginPath(); ctx.roundRect(sg * 118 - 18, 40, 36, 22, 6); fillStroke(ctx, C.band, lw * 0.8); }
+  }
   if (C.kind === 'lena' && view !== 'back') { // Bob hinten (rahmt das Gesicht)
     blob(ctx, [[-112, -40], [-124, 30], [-118, 88], [-84, 98], [-60, 60], [0, 40], [60, 60], [84, 98], [118, 88], [124, 30], [112, -40], [0, -120]]); fillStroke(ctx, C.hairSh, lw);
   }
@@ -79,7 +90,7 @@ export function drawHead(ctx, o = {}) {
   // Wangen
   if (e.blush || o.blush) { ctx.fillStyle = 'rgba(240,120,110,0.35)'; ellipse(ctx, -58 + tx, 38, 20, 11); ctx.fill(); ellipse(ctx, 58 + tx, 38, 20, 11); ctx.fill(); }
   face(ctx, C, e, o, tx, lw);
-  if (C.kind === 'lena') lenaHair(ctx, C, lw, tx); else frontHair(ctx, C, lw, o);
+  if (C.kind === 'lena') lenaHair(ctx, C, lw, tx); else if (C.kind === 'mia') miaHair(ctx, C, lw, tx); else frontHair(ctx, C, lw, o);
   // Schweiß / Tränen
   if (o.sweat) { const sy = -30 + ((o.t || 0) * 60 % 50); ctx.save(); ctx.translate(86, sy); blob(ctx, [[0, -22], [11, 4], [0, 14], [-11, 4]]); fillStroke(ctx, '#bfe8ff', 3.5); ctx.restore(); }
   if (o.tears) { ctx.fillStyle = 'rgba(160,220,255,0.85)'; for (const s of [-1, 1]) { const ty = 30 + ((o.t || 0) * 40 % 40); ellipse(ctx, s * 44 + tx, ty, 7, 11); ctx.fill(); } }
@@ -223,6 +234,11 @@ function lenaHair(ctx, C, lw, tx) {
   ctx.beginPath(); ctx.moveTo(-60, -100); ctx.quadraticCurveTo(-10, -120, 40, -108); ctx.stroke();
   ctx.strokeStyle = C.hairSh; ctx.lineWidth = lw * 0.7;
   for (const [a, b, c, d] of [[60, -96, 30, -64], [20, -110, -10, -56], [-30, -100, -60, -40], [-96, -20, -96, 50], [96, -10, 98, 60]]) { ctx.beginPath(); ctx.moveTo(a, b); ctx.quadraticCurveTo((a + c) / 2 - 6, (b + d) / 2, c, d); ctx.stroke(); }
+}
+function miaHair(ctx, C, lw, tx) { // Mittelscheitel, glatt, gelbes Haarband
+  blob(ctx, [[-100, 20], [-108, -50], [-80, -104], [-20, -124], [30, -124], [84, -104], [108, -50], [100, 20], [86, -20], [60, -60], [10 + tx * 0.3, -84], [-50, -64], [-84, -20]]); fillStroke(ctx, C.hair, lw);
+  ctx.beginPath(); ctx.moveTo(-92, -64); ctx.quadraticCurveTo(0, -128, 92, -64); ctx.lineWidth = 14 + lw * 2; ctx.strokeStyle = LINE; ctx.stroke(); ctx.lineWidth = 14; ctx.strokeStyle = C.band; ctx.stroke();
+  ctx.strokeStyle = C.hairSh; ctx.lineWidth = lw * 0.7; ctx.beginPath(); ctx.moveTo(4, -120); ctx.lineTo(8, -84); ctx.stroke();
 }
 function lenaBack(ctx, C, lw) {
   blob(ctx, [[-118, 80], [-124, 0], [-110, -80], [-50, -124], [50, -124], [110, -80], [124, 0], [118, 80], [60, 96], [0, 92], [-60, 96]]); fillStroke(ctx, C.hair, lw);

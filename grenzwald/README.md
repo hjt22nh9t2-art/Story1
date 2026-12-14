@@ -10,6 +10,7 @@ Eine fortlaufende Survival-Mystery-Serie für TikTok, YouTube Shorts und Reels. 
 | `charaktere.png` | Referenzblatt Hauptfigur (Ansichten, Gesichter, Farben) |
 | `kompass.png` | Referenzblatt Kompass, der Hund (ab Folge 2) |
 | `lena.png`, `waechter.png` | Referenzblätter Lena (03) und Wächter (ab Folge 3) |
+| `mia.png` | Referenzblatt Mia (01), deine Schwester (Foto ab Folge 4) |
 | `welt.png` | Referenzblatt Welt (Wald, Drohne, Logo, Schild, Zaun, Inschrift, Ausrüstung) |
 | `folge_01/grenzwald_folge_01.mp4` | **fertige Folge 1** (90,6 s, H.264/AAC, −14 LUFS) |
 | `folge_01/cover.png` | Titelbild |
@@ -17,6 +18,7 @@ Eine fortlaufende Survival-Mystery-Serie für TikTok, YouTube Shorts und Reels. 
 | `folge_01/skript.md`, `prompts.md` | Erzähltext, Shotlist, Prompts |
 | `folge_02/grenzwald_folge_02.mp4` | **fertige Folge 2 „Der Fluss“** (92,2 s), dazu cover.png, beschreibung.txt, skript.md, prompts.md |
 | `folge_03/grenzwald_folge_03.mp4` | **fertige Folge 3 „Nummer 3“** (92,0 s), dazu cover.png, beschreibung.txt, skript.md, prompts.md |
+| `folge_04/grenzwald_folge_04.mp4` | **fertige Folge 4 „Das Grab“** (85,4 s), dazu cover.png, beschreibung.txt, skript.md, prompts.md |
 
 ## Technik
 - **Bild:** Alles wird im Code gezeichnet (Canvas 2D in Headless-Chromium). Figuren entstehen aus *einem* Skelett und *einem* Kopf-Generator (`lib/hero.js`), deshalb sieht die Figur in jeder Szene gleich aus. Der Hund steht in `lib/kompass.js`, gemeinsame Szenen-Bausteine in `lib/helfer.js`. Kulissen und Requisiten liegen in `lib/wald.js` und `lib/env.js`, Look und Untertitel in `lib/core.js`.

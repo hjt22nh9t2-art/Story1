@@ -62,7 +62,7 @@ Graue Overalls, glatte weiße Masken ohne Gesicht, Leuchtstäbe. Man sieht nie e
 Schwarze Quadrokopter mit EINEM roten Auge und dem LUMEN-Logo. Sie summen und scannen mit einem roten Lichtkegel.
 
 ### MIA – „Nummer 01“ (Fotos ab Folge 4, live ab Folge 19)
-Deine Schwester, 17, rotbraune Zöpfe, gelbes Haarband, lila Jacke. Der gelbe Hoodie ist ein Geschenk von ihr (Enthüllung Folge 6).
+Deine Schwester, 17, rotbraune Zöpfe (gelbe Haargummis), gelbes Haarband, grüne Augen, lila Jacke. Referenz: `mia.png`. Auf dem Foto aus dem Grab (Folge 4) ist ihr Gesicht weggerieben. Der gelbe Hoodie ist ein Geschenk von ihr (Enthüllung Folge 6).
 
 ### Weitere Nummern
 02 (unbekannt), 04–06 (Armbänder im verlassenen Lager, Folge 3), **08 Tobi** (16, nervös, Brille, blaue Mütze, ab Folge 12), **11 Frau Okafor** (Krankenschwester, ruhig, ab Folge 12), 09/10/12 offen für Staffel 2.

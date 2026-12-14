@@ -213,3 +213,28 @@ def arrow_thunk(seed=330):
     hit = lp(noise(d, seed), 1200) * np.exp(-t * 40) + np.sin(2 * np.pi * 140 * t) * np.exp(-t * 25)
     vib = np.sin(2 * np.pi * 38 * t) * np.sin(2 * np.pi * 420 * t) * np.exp(-t * 5) * 0.25
     return stereo(reverb(((hit + vib) * 0.55).astype(np.float32), 0.5, 0.15, seed=seed), 0.1, seed)
+
+
+# ---------------------------------------------------------------- ab Folge 4
+def siren(d=4.0, seed=340, f_lo=420.0, f_hi=880.0, period=2.4):
+    """Alarmsirene (auf- und abschwellend), weit entfernt aus mehreren Masten"""
+    t = np.arange(secs(d)) / SR
+    ph = (t / period) % 1.0
+    f = f_lo + (f_hi - f_lo) * (0.5 - 0.5 * np.cos(2 * np.pi * ph))
+    w = 2 * np.pi * np.cumsum(f) / SR
+    x = np.sin(w) + 0.35 * np.sin(2 * w) + 0.15 * np.sin(3 * w)
+    x = np.tanh(x * 1.6) * 0.5
+    a = smooth_env(len(x), [(0, 0.0), (0.6, 1.0), (d - 0.4, 1.0), (d, 0.0)])
+    x = bp(x * a, 300, 3500)
+    # zweiter, entfernter Mast leicht verstimmt und verzögert
+    dl = secs(0.37); y = x.copy(); y[dl:] += 0.5 * lp(x, 1500)[:-dl]
+    return stereo(reverb(y.astype(np.float32), 2.4, 0.45, seed=seed, damp=3500), 0.4, seed)
+
+
+def dig(seed=350):
+    """Ein Griff in weiche Erde: dumpfes Rascheln mit Krümeln"""
+    rng = np.random.default_rng(seed); n = secs(0.35)
+    x = lp(noise(0.35, seed), 900) * np.exp(-np.linspace(0, 6, n)) * 1.4
+    for _ in range(6):
+        p = rng.integers(0, n - secs(0.02)); x[p:p + secs(0.02)] += hp(noise(0.02, seed + p), 2000) * 0.3
+    return x.astype(np.float32)

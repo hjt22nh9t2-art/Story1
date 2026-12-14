@@ -5,6 +5,69 @@
 
 ---
 
+## STAND NACH FOLGE 4 – „Das Grab“ (fertig produziert: `folge_04/grenzwald_folge_04.mp4`, 85,4 s)
+
+### Was ist passiert?
+1. Tag 2, 09:16: Lena zielt mit gespanntem Bogen auf dein Herz. Du hebst langsam die Hände. Kompass knurrt, greift aber nicht an und setzt sich.
+2. Lena mustert dein Armband 07 und deinen blutenden Arm. **„Tote bluten nicht.“** Sie senkt den Bogen (nur halb) und stellt sich vor: **„Ich bin Lena. Komm mit. Ich zeig dir was.“**
+3. Schweigender Marsch durch den Wald (Lena vorn, du, Kompass humpelt hinterher). Lena wirft dir einen **Streifen Trockenfleisch** zu. Du isst die Hälfte, **Kompass bekommt die andere Hälfte**. Der größte Hunger ist vorbei.
+4. Gegen 10:00 bleibt Lena zwischen **zwei Birken** stehen: ein Hügel aus frischer Erde, ein **Kreuz aus Ästen**, auf dem Querbalken eingeritzt **„07“**.
+5. Lena: **„Vor drei Tagen hab ich dich hier gefunden. Du hast nicht mehr geatmet.“** (Sie hat dich also begraben, vor 3 Tagen = die Tage, die dir fehlen.)
+6. Du gräbst mit bloßen Händen (der Verband ist jetzt erdverschmiert und blutet stärker). Die Erde ist zu weich. **Kein Körper.**
+7. Im Grab liegt nur ein **zweiter roter Rucksack**, genau wie deiner. Darin: ein **Sofortbild-Foto**. Darauf du, lachend, und neben dir ein **Mädchen mit roten Zöpfen** (gelbes Haarband, lila Jacke). Ihr **Gesicht ist weggerieben**. Du erkennst sie nicht, aber du fühlst, dass sie dir wichtig ist (Tränen).
+8. Lena: **„Wer bist du wirklich, Sieben?“** Du hast keine Antwort. Sie glaubt dir halb.
+9. ca. 10:05: Überall im Wald heulen **Sirenen**. An einem **LUMEN-Lautsprechermast** (zwei Trichter, rote Rundumleuchte, LUMEN-Logo) blinkt Rot, Vögel fliegen auf, Kompass winselt. Eine Lautsprecherstimme: **„Phase zwei beginnt in zehn Minuten.“**
+
+### Ort am Ende der Folge
+Das Grab zwischen den zwei Birken, ca. 10:05 (Tag 2), etwa 40 Minuten Fußweg von der Lichtung mit dem verlassenen Lager. Das Grab ist **aufgegraben**, der Aushub liegt links daneben, das Kreuz „07“ steht noch. In Sichtweite steht ein LUMEN-Lautsprechermast mit roter Leuchte. Leichter Dunst, am Ende rollt dichter Nebel heran (Endkarte).
+
+### Anwesende Figuren
+- **DU (07)**, steht/sitzt am Grab, das Foto in der Hand, erschrocken
+- **LENA (03)**, Bogen gesenkt, hält ihn in der rechten Hand; misstrauisch, aber nicht mehr feindlich
+- **KOMPASS**, liegt geduckt, Ohren angelegt, winselt
+- **MIA (01)**, nur auf dem Foto (Name noch NICHT genannt, du erinnerst dich noch nicht)
+
+### Gegenstände (Inventar)
+| Gegenstand | Zustand |
+|---|---|
+| roter Rucksack (deiner) | auf dem Rücken |
+| **zweiter roter Rucksack** (aus dem Grab) | neben dem Grab; Inhalt außer dem Foto noch unbekannt |
+| **Foto** (du + Mädchen, Gesicht verwischt) | in deiner Hand / ab Folge 5 in der Hoodie-Tasche |
+| Wasserflasche | voll |
+| Trockenfleisch | **gegessen** (Hälfte du, Hälfte Kompass) |
+| Feuerzeug (grün), Seil | im Rucksack |
+| Handy | kaputt |
+| Armband „07“ | links, darüber der Verband |
+| Armbänder 04–06 | liegen weiter auf dem Baumstumpf im Lager |
+
+### Verletzungen und Zustand
+- **DU:** linker Unterarm verbunden (cremefarbener Hoodie-Stoff + weiße Kordel), durch das Graben stärker durchgeblutet (`bandage: true, bandageBlood: 0.8`). Saum eingerissen (`torn: true`), eine Kordel fehlt (`cord: false`). Erde an den Händen, Schmutz 0,62, Bart 0,24. Weniger hungrig, emotional aufgewühlt.
+- **KOMPASS:** humpelt noch vorne links (bis Folge 5), hat gefressen.
+- **LENA:** unverletzt, Armband mit grauem Klebeband umwickelt, Köcher mit Pfeilen.
+
+### Bekannte Geheimnisse (was DU weißt)
+- Lena hat dich vor 3 Tagen leblos gefunden und begraben. Trotzdem lebst du, und im Grab lag kein Körper.
+- Jemand hat einen Rucksack wie deinen mit einem Foto von dir und einem Mädchen vergraben. Das Gesicht des Mädchens wurde absichtlich entfernt.
+- LUMEN hat Lautsprechermasten im Wald. Es gibt „Phasen“. Phase zwei beginnt um ca. 10:15.
+
+### Offene Fragen
+- Wer ist das Mädchen? (Antwort Folge 5: Mia, deine Schwester)
+- Wer hat dich aus dem Grab geholt – oder lagst du nie darin?
+- Was ist Phase zwei? (Folge 5: der Nebel, der Erinnerungen löscht)
+- Was ist sonst im zweiten Rucksack?
+
+### Letzter Cliffhanger
+Sirene, rote Lichter, Lautsprecher: „Phase zwei beginnt in zehn Minuten.“ Endkarte „WAS IST PHASE ZWEI?“ / „WER IST DAS MÄDCHEN?“, Nebel rollt heran.
+
+### So MUSS Folge 5 beginnen
+- **Unmittelbar danach** (Tag 2, ~10:06, am aufgegrabenen Grab): Sirene verstummt, Countdown läuft. Lena weiß, was kommt: **„Der Nebel. Wer ihn atmet, vergisst.“** (fester Satz, Lenas Stimme, hellblau)
+- Du steckst das Foto ein (Hoodie-Tasche) und nimmst den zweiten Rucksack mit oder schaust kurz hinein (Kontinuität festhalten!).
+- Plan „Der Nebel“: Weißer Nebel rollt heran, Flucht auf einen **Hochsitz**, Tuch vor dem Mund (Stoff wieder vom Hoodie oder Lenas Halstuch). Kompass bleibt unten und verschwindet im Nebel. Cliffhanger: Kompass kommt zurück, im Maul ein kleiner Handschuh mit dem Namen **„MIA“**. Erinnerung: Das ist deine Schwester.
+- Kompass humpelt laut Bibel bis Folge 5, danach heilt die Pfote.
+- Mia wie in `mia.png` (rotbraune Zöpfe, gelbes Haarband, lila Jacke).
+
+---
+
 ## STAND NACH FOLGE 3 – „Nummer 3“ (fertig produziert: `folge_03/grenzwald_folge_03.mp4`, 92,0 s)
 
 ### Was ist passiert?

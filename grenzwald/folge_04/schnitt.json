@@ -1,0 +1,15 @@
+{
+ "offset": 0.15,
+ "pausen": [[4.75, 0.3], [13.5, 1.9], [15.98, 3.5], [32.8, 4.3], [55.45, 2.5], [65.75, 3.4]],
+ "nebenstimmen": [
+  {"datei": "roh/lena1_take.wav", "woerter": "roh/asr_lena1.json", "pause": 1, "verzug": 0.25, "flag": 3},
+  {"datei": "roh/lena2_take.wav", "woerter": "roh/asr_lena2.json", "pause": 2, "verzug": 0.25, "flag": 3},
+  {"datei": "roh/lena3_take.wav", "woerter": "roh/asr_lena3.json", "pause": 3, "verzug": 0.35, "flag": 3},
+  {"datei": "roh/lena4_take.wav", "woerter": "roh/asr_lena4.json", "pause": 4, "verzug": 0.25, "flag": 3},
+  {"datei": "roh/lautsprecher_take.wav", "woerter": "roh/asr_lautsprecher.json", "pause": 5, "verzug": 0.4, "flag": 2}
+ ],
+ "abspann": 7.0,
+ "ersetzen": {"sagt,": "sagt:", "knurrt,": "knurrt.", "aber": "Aber", "Armband,": "Armband.", "Arm,": "Arm.", "Bogen,": "Bogen.", "stehen": "stehen.", "Birken,": "Birken:", "Erde,": "Erde.",
+   "eingeritzt": "eingeritzt:", "rast,": "rast.", "weich,": "weich.", "Körper,": "Körper.", "Rucksack,": "Rucksack.", "Darin": "Darin:", "lachend": "lachend.", "verwischt,": "verwischt.",
+   "Sirene": "Sirene.", "winselt": "winselt.", "Stimme.": "Stimme:", "überall.": "Überall.", "ist,": "ist."}
+}
