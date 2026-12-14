@@ -425,3 +425,96 @@ export function guardLeg(ctx, x, y, s, o = {}) {
   ctx.fillStyle = '#3a3d42'; ctx.fillRect(-80, 6, 300, 14);
   ctx.restore();
 }
+
+// ------------------------------------------------------------------ ab Folge 3
+// alter Weidezaun: Holzpfosten + 3 Reihen Stacheldraht (innen im Wald, NICHT der große Sperrzaun)
+export function barbed(ctx, x0, x1, y, h, o = {}) {
+  const lw = o.lw ?? 5, step = o.step || 420, t = o.t || 0;
+  for (let x = x0; x <= x1; x += step) { const lean = (hash(x) - 0.5) * 0.12; ctx.save(); ctx.translate(x, y); ctx.rotate(lean); ctx.beginPath(); ctx.roundRect(-16, -h, 32, h + 20, 6); fillStroke(ctx, '#7a5a3a', lw); ctx.fillStyle = 'rgba(0,0,0,0.2)'; ctx.fillRect(4, -h, 12, h); ctx.restore(); }
+  const rows = o.rows || [0.3, 0.6, 0.9];
+  rows.forEach((r, i) => {
+    const yy = y - h * r, sag = o.sag ?? 24, lift = i === 0 ? (o.lift || 0) : 0;
+    const P = (x) => { const u = ((x - x0) % step) / step; return yy - lift + Math.sin(u * Math.PI) * sag + Math.sin(t * 20 + x * 0.01) * (o.shake || 0); };
+    ctx.beginPath(); for (let x = x0; x <= x1; x += 12) ctx.lineTo(x, P(x)); ctx.lineWidth = 5; ctx.strokeStyle = '#2e3236'; ctx.stroke();
+    ctx.lineWidth = 2; ctx.strokeStyle = '#8a9096'; ctx.stroke();
+    ctx.strokeStyle = '#2e3236'; ctx.lineWidth = 4;
+    for (let x = x0 + 20; x < x1; x += 70) { const py = P(x); ctx.beginPath(); ctx.moveTo(x - 10, py - 10); ctx.lineTo(x + 10, py + 10); ctx.moveTo(x + 10, py - 10); ctx.lineTo(x - 10, py + 10); ctx.stroke(); }
+  });
+  if (o.cloth) { const [cx, cy] = o.cloth; blob(ctx, [[cx - 20, cy], [cx + 26, cy - 6], [cx + 18, cy + 40], [cx - 10, cy + 30]]); fillStroke(ctx, '#f7c325', 3); }
+}
+// Zelt (zerrissen), Ursprung = Bodenmitte
+export function tent(ctx, x, y, s, o = {}) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s * (o.flip ? -1 : 1), s);
+  const col = o.col || '#3f6e8c', sh = o.sh || '#2c5068';
+  blob(ctx, [[-300, 0], [-40, -320], [0, -330], [300, 0]]); fillStroke(ctx, col, 6);
+  ctx.fillStyle = sh; ctx.beginPath(); ctx.moveTo(0, -330); ctx.lineTo(300, 0); ctx.lineTo(60, 0); ctx.closePath(); ctx.fill();
+  ctx.beginPath(); ctx.moveTo(-60, 0); ctx.lineTo(0, -300); ctx.lineTo(70, 0); ctx.closePath(); fillStroke(ctx, '#1c1812', 5);
+  if (o.torn !== false) { // Risse + flatternde Fetzen
+    ctx.fillStyle = '#1c1812'; blob(ctx, [[-200, -90], [-150, -160], [-120, -110], [-160, -60]]); ctx.fill();
+    const f = Math.sin((o.t || 0) * 5) * 14;
+    blob(ctx, [[-150, -160], [-110, -200 + f], [-70, -150 + f], [-120, -110]]); fillStroke(ctx, col, 4);
+    ctx.beginPath(); ctx.moveTo(160, -140); ctx.lineTo(190, -90); ctx.lineTo(170, -60); ctx.lineWidth = 5; ctx.strokeStyle = '#1c1812'; ctx.stroke();
+  }
+  ctx.beginPath(); ctx.moveTo(0, -330); ctx.lineTo(-40, -380); ctx.lineWidth = 6; ctx.strokeStyle = LINE; ctx.stroke();
+  for (const sx of [-300, 300]) { ctx.beginPath(); ctx.moveTo(sx, 0); ctx.lineTo(sx * 1.25, 12); ctx.lineWidth = 3; ctx.strokeStyle = '#ddd'; ctx.stroke(); }
+  ctx.restore();
+}
+// Feuerstelle aus Steinen mit Glut (o.embers 0..1) und Rauch
+export function firepit(ctx, x, y, s, t, o = {}) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  ctx.fillStyle = '#2a2420'; ellipse(ctx, 0, 0, 150, 50); ctx.fill();
+  tube(ctx, [[-90, -10], [70, -30]], 30, '#3a2c22', 4); tube(ctx, [[-60, -34], [90, 4]], 26, '#2e241c', 4);
+  const e = o.embers ?? 0.6;
+  for (let i = 0; i < 9; i++) { const k = 0.5 + 0.5 * Math.sin(t * 3 + i * 1.7); ctx.fillStyle = `rgba(255,${90 + 80 * k},40,${e * (0.4 + 0.6 * k)})`; ellipse(ctx, -70 + i * 18, -14 + Math.sin(i * 2) * 10, 10, 6); ctx.fill(); }
+  for (let i = 0; i < 11; i++) { const a = (i / 11) * Math.PI * 2; stone(ctx, Math.cos(a) * 160, Math.sin(a) * 56 + 16, 70, 46, { col: i % 2 ? '#8a8e88' : '#777b76', lw: 4 }); }
+  ctx.restore();
+}
+// Baumstumpf (Oberseite sichtbar)
+export function stump(ctx, x, y, s, o = {}) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  blob(ctx, [[-170, 0], [-160, -160], [-140, -200], [140, -200], [160, -160], [170, 0], [230, 20], [-230, 20]]); fillStroke(ctx, WC.bark, 6);
+  ctx.fillStyle = WC.barkSh; ctx.globalAlpha = 0.6; ctx.fillRect(40, -190, 110, 190); ctx.globalAlpha = 1;
+  ellipse(ctx, 0, -200, 150, 52); fillStroke(ctx, '#d9b27a', 6);
+  ctx.strokeStyle = 'rgba(120,80,40,0.6)'; ctx.lineWidth = 3; for (const r of [0.25, 0.5, 0.75]) { ellipse(ctx, 6, -200, 150 * r, 52 * r); ctx.stroke(); }
+  ctx.restore();
+}
+// aufgeschnittenes Armband mit Nummer (flach liegend), Ursprung = Mitte
+export function cutBand(ctx, x, y, s, num, rot = 0, o = {}) {
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);
+  blob(ctx, [[-150, 10], [-120, -26], [-40, -40], [40, -40], [120, -26], [150, 6], [150, 40], [120, 16], [40, 4], [-40, 4], [-120, 16], [-150, 46]]); fillStroke(ctx, o.col || '#ff8a1f', 6);
+  ctx.fillStyle = '#d96a10'; ctx.fillRect(-150, 36, 6, 10);
+  ctx.beginPath(); ctx.moveTo(150, 6); ctx.lineTo(160, 20); ctx.lineTo(150, 40); ctx.lineWidth = 4; ctx.strokeStyle = LINE; ctx.stroke(); // Schnittkante
+  ctx.beginPath(); ctx.roundRect(-44, -36, 88, 40, 8); fillStroke(ctx, '#1c1c1f', 4);
+  ctx.font = '400 34px Anton'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillStyle = '#ffb36a'; ctx.fillText(num, 0, -15);
+  if (o.glow) { ctx.globalAlpha = o.glow; ctx.fillStyle = '#ffe9a0'; ctx.fillText(num, 0, -15); ctx.globalAlpha = 1; }
+  ctx.restore();
+}
+// Pfeil (Spitze bei 0,0, zeigt nach rechts), o.vib = Nachzittern
+export function arrow(ctx, x, y, s, rot = 0, o = {}) {
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot + (o.vib ? Math.sin((o.t || 0) * 60) * 0.05 * o.vib : 0)); ctx.scale(s, s);
+  const L = o.len || 520;
+  ctx.beginPath(); ctx.moveTo(-L, 0); ctx.lineTo(-20, 0); ctx.lineWidth = 14; ctx.strokeStyle = LINE; ctx.stroke(); ctx.lineWidth = 8; ctx.strokeStyle = '#a5784a'; ctx.stroke();
+  if (!o.buried) { ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(-44, -18); ctx.lineTo(-36, 0); ctx.lineTo(-44, 18); ctx.closePath(); fillStroke(ctx, '#7d8488', 4); }
+  for (const sg of [-1, 1]) { blob(ctx, [[-L + 10, 0], [-L - 20, sg * 30], [-L + 80, sg * 26], [-L + 100, 0]]); fillStroke(ctx, '#f4f1e8', 4); }
+  ctx.beginPath(); ctx.moveTo(-L + 40, -14); ctx.lineTo(-L + 40, 14); ctx.lineWidth = 6; ctx.strokeStyle = '#c8402e'; ctx.stroke();
+  ctx.restore();
+}
+// Bogen (Griff bei 0,0, Sehne links), o.draw 0..1 = Auszug
+export function bow(ctx, x, y, s, rot = 0, o = {}) {
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);
+  const d = o.draw ?? 0, nock = -30 - d * 260;
+  ctx.beginPath(); ctx.moveTo(-20, -300); ctx.lineTo(nock, 0); ctx.lineTo(-20, 300); ctx.lineWidth = 3; ctx.strokeStyle = '#eee'; ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(-20, -300); ctx.quadraticCurveTo(80 - d * 30, -150, 30, 0); ctx.quadraticCurveTo(80 - d * 30, 150, -20, 300); ctx.lineWidth = 22; ctx.strokeStyle = LINE; ctx.stroke(); ctx.lineWidth = 13; ctx.strokeStyle = '#5a3a22'; ctx.stroke();
+  ctx.beginPath(); ctx.roundRect(18, -34, 30, 68, 8); fillStroke(ctx, '#2a2a2e', 4);
+  if (o.arrow) arrow(ctx, 70, 0, 1, 0, { len: 100 - nock });
+  ctx.restore();
+}
+// Leuchtstab der Wächter (summt, weißblaues Licht)
+export function glowStick(ctx, x, y, s, rot = 0, o = {}) {
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);
+  const a = o.on ?? 1;
+  if (a > 0) { ctx.save(); ctx.globalCompositeOperation = 'lighter'; const g = ctx.createRadialGradient(0, -160, 0, 0, -160, 260); g.addColorStop(0, `rgba(120,170,210,${0.45 * a})`); g.addColorStop(1, 'rgba(120,170,210,0)'); ctx.fillStyle = g; ctx.fillRect(-260, -420, 520, 520); ctx.restore(); }
+  ctx.beginPath(); ctx.roundRect(-16, -40, 32, 90, 8); fillStroke(ctx, '#2a2c30', 5);
+  ctx.beginPath(); ctx.roundRect(-13, -300, 26, 266, 12); fillStroke(ctx, a > 0 ? '#dff4ff' : '#8a9aa2', 5);
+  ctx.restore();
+}

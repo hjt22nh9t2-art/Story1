@@ -30,7 +30,7 @@
 ## 3. Stimme (nie wechseln)
 - **Erzähler:** Speko `audio.synthesize` → Cartesia `sonic-3.5`, Stimme **„Sebastian – Orator“** (Voice-ID `b7187e84-fe22-4344-ba4a-bc013fcb533e`), `speed 0.9`, `language de`. Der ganze Erzähltext wird in EINEM Take erzeugt.
 - **Drohnen / LUMEN-Lautsprecher:** Soniox „Daniel“ (`tts-rt-v1`), im Mix verfremdet (Bandpass, Ringmodulation, Hall). Untertitel rot.
-- **Weitere Sprechrollen** (ab Folge 3): Lena = eine weibliche deutsche Stimme. Vor Folge 3 einmal auswählen und hier eintragen, dann nie wieder wechseln.
+- **Lena** (ab Folge 3, fest, nie wechseln): Speko `audio.synthesize` → Cartesia `sonic-3.5`, Stimme **„Alina“** (Voice-ID `38aabb6a-f52b-4fb0-a3d1-988518f4dc06`), `speed 0.85`, `language de`. Eigene Takes pro Szene, im Mix natürlich mit leichtem Waldhall. Untertitel hellblau.
 - Wortzeiten kommen aus Speko `audio.transcribe` (`word_timestamps`). Die Schnitte stehen in `folge_XX/schnitt.json`, gebaut wird mit `werkzeug/timing.py`.
 
 ## 4. Figuren (Referenz: `charaktere.png`)
@@ -44,15 +44,18 @@
 - Bartschatten wächst langsam über die Tage. Verletzungen bleiben sichtbar, bis sie in der Geschichte heilen (siehe `kontinuitaet.md`).
 
 ### KOMPASS – der Hund (ab Folge 2)
+Referenz: `kompass.png`. Code: `lib/kompass.js`.
 Grau-weißer Wolfsmischling mit einem geknickten Ohr (links) und blauem Halstuch. Er humpelt ab Folge 2 vorne links (Falle) bis Folge 5. Er ist treu, warnt mit Knurren und findet Spuren.
 
 ### LENA – „Nummer 03“ (ab Folge 3)
+Referenz: `lena.png` (Ansichten, Gesichter, Farben, Klebeband-Armband). Code: `LENA` in `lib/hero.js`.
 Mitte 20, schwarzer kurzer Bob, kleine Narbe durch die rechte Augenbraue, olivgrüne Feldjacke, schwarze Hose, braune Stiefel, Bogen und Köcher. Ihr Armband 03 ist mit Klebeband umwickelt (Geheimnis). Sie ist misstrauisch, kompetent und trocken-humorvoll und rettet Menschen, auch wenn sie es nicht zugibt.
 
 ### BRUNO – „der Förster“ (ab Folge 6)
 Ca. 65, grauer Schnurrbart, Hut mit Krempe, rot-schwarz kariertes Hemd, Hosenträger, Petroleumlaterne. Er ist freundlich, kocht Suppe und lügt. In Wahrheit ist er **Dr. Bruno Voss**, Gründer von LUMEN.
 
 ### DIE WÄCHTER
+Referenz: `waechter.png`. Code: `GUARD` in `lib/hero.js`, Leuchtstab `glowStick` in `lib/wald.js`.
 Graue Overalls, glatte weiße Masken ohne Gesicht, Leuchtstäbe. Man sieht nie ein Gesicht (außer bei der Enthüllung in Folge 19).
 
 ### DIE DROHNEN

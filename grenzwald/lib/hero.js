@@ -13,6 +13,19 @@ export const OLD = {
   iris: '#4a6a7a', old: true,
 };
 
+// LENA – „Nummer 03“ (ab Folge 3): schwarzer Bob, Narbe durch die rechte Augenbraue, olivgrüne Feldjacke, schwarze Hose, braune Stiefel
+export const LENA = {
+  skin: '#e9b892', skinSh: '#c9926b', hair: '#1f1d24', hairSh: '#0e0d11', hairHi: '#45424f',
+  top: '#66703f', topSh: '#4b5330', topHi: '#828c58', pants: '#27272d', pantsSh: '#18181c', shoe: '#6e4527', shoeSh: '#4a2d18',
+  iris: '#4f6b48', kind: 'lena', boot: true, tape: '#bdb7a4',
+};
+// WÄCHTER: grauer Overall, glatte weiße Maske ohne Gesicht, graue Kapuze, schwarze Stiefel, dunkle Handschuhe
+export const GUARD = {
+  skin: '#2e3134', skinSh: '#1f2123', hair: '#6f757a', hairSh: '#585d61', hairHi: '#9aa0a4',
+  top: '#8d9398', topSh: '#6e7479', topHi: '#a9aeb2', pants: '#8d9398', pantsSh: '#6e7479', shoe: '#1d1f22', shoeSh: '#3a3d42',
+  iris: '#000', kind: 'guard', boot: true, mask: '#f1f0ea', maskSh: '#cfcec6',
+};
+
 // Ausdruck-Voreinstellungen
 export const EXPR = {
   neutral: { eyes: 'open', brows: 0, mouth: 'neutral' },
@@ -42,8 +55,12 @@ export function drawHead(ctx, o = {}) {
   const e = Object.assign({}, EXPR[o.expr || 'neutral'] || EXPR.neutral, o.e || {});
   ctx.save();
   if (o.tilt) ctx.rotate(o.tilt);
+  if (C.kind === 'guard') { guardHead(ctx, C, view, turn, lw, o); ctx.restore(); return; }
   if (view === 'side') { sideHead(ctx, C, e, o, lw); ctx.restore(); return; }
   const tx = turn * 26;
+  if (C.kind === 'lena' && view !== 'back') { // Bob hinten (rahmt das Gesicht)
+    blob(ctx, [[-112, -40], [-124, 30], [-118, 88], [-84, 98], [-60, 60], [0, 40], [60, 60], [84, 98], [118, 88], [124, 30], [112, -40], [0, -120]]); fillStroke(ctx, C.hairSh, lw);
+  }
   // Haare hinten (bei der alten Figur lang und wild)
   if (C.old) { blob(ctx, [[-118, -20], [-128, 60], [-100, 120], [-60, 105], [0, 70], [60, 105], [100, 120], [128, 60], [118, -20]]); fillStroke(ctx, C.hairSh, lw); }
   // Ohren
@@ -51,7 +68,7 @@ export function drawHead(ctx, o = {}) {
   // Gesichtsform
   blob(ctx, [[-92, -70], [-98, 10], [-82, 70], [-40, 104], [0 + tx * 0.3, 112], [40, 104], [82, 70], [98, 10], [92, -70], [0, -112]]);
   fillStroke(ctx, C.skin, lw);
-  if (view === 'back') { backHair(ctx, C, lw); ctx.restore(); return; }
+  if (view === 'back') { if (C.kind === 'lena') lenaBack(ctx, C, lw); else backHair(ctx, C, lw); ctx.restore(); return; }
   // Schattenseite
   ctx.save(); blob(ctx, [[-92, -70], [-98, 10], [-82, 70], [-40, 104], [0, 112], [40, 104], [82, 70], [98, 10], [92, -70], [0, -112]]); ctx.clip();
   ctx.fillStyle = C.skinSh; ctx.globalAlpha = 0.55; blob(ctx, [[40 + tx, 120], [70, 60], [86, -10], [70, -80], [120, -80], [130, 120]]); ctx.fill(); ctx.globalAlpha = 1;
@@ -62,7 +79,7 @@ export function drawHead(ctx, o = {}) {
   // Wangen
   if (e.blush || o.blush) { ctx.fillStyle = 'rgba(240,120,110,0.35)'; ellipse(ctx, -58 + tx, 38, 20, 11); ctx.fill(); ellipse(ctx, 58 + tx, 38, 20, 11); ctx.fill(); }
   face(ctx, C, e, o, tx, lw);
-  frontHair(ctx, C, lw, o);
+  if (C.kind === 'lena') lenaHair(ctx, C, lw, tx); else frontHair(ctx, C, lw, o);
   // Schweiß / Tränen
   if (o.sweat) { const sy = -30 + ((o.t || 0) * 60 % 50); ctx.save(); ctx.translate(86, sy); blob(ctx, [[0, -22], [11, 4], [0, 14], [-11, 4]]); fillStroke(ctx, '#bfe8ff', 3.5); ctx.restore(); }
   if (o.tears) { ctx.fillStyle = 'rgba(160,220,255,0.85)'; for (const s of [-1, 1]) { const ty = 30 + ((o.t || 0) * 40 % 40); ellipse(ctx, s * 44 + tx, ty, 7, 11); ctx.fill(); } }
@@ -93,6 +110,10 @@ function face(ctx, C, e, o, tx, lw) {
     ctx.restore();
     if (C.old) { ctx.beginPath(); ctx.moveTo(x - 16, y + 30); ctx.quadraticCurveTo(x, y + 38, x + 16, y + 30); ctx.lineWidth = lw * 0.5; ctx.strokeStyle = C.skinSh; ctx.stroke(); }
   }
+  if (C.kind === 'lena') for (const s of [-1, 1]) { // Wimpern außen
+    const x = s * 40 + tx; if (blink > 0.5 || e.eyes === 'closed' || e.eyes === 'happy') continue;
+    ctx.beginPath(); ctx.moveTo(x + s * 16, -26); ctx.lineTo(x + s * 27, -34); ctx.moveTo(x + s * 19, -20); ctx.lineTo(x + s * 30, -24); ctx.lineWidth = lw * 0.8; ctx.strokeStyle = LINE; ctx.lineCap = 'round'; ctx.stroke();
+  }
   // Brauen
   let b = e.brows;
   for (const s of [-1, 1]) {
@@ -101,8 +122,11 @@ function face(ctx, C, e, o, tx, lw) {
     else { inner = -b * 14; outer = b * 4; }
     const y0 = -48 - (e.eyes === 'wide' ? 10 : 0);
     ctx.beginPath(); ctx.moveTo(x + s * 24, y0 + outer); ctx.quadraticCurveTo(x, y0 - 8 + (inner + outer) / 2, x - s * 22, y0 + inner);
-    ctx.lineCap = 'round'; ctx.strokeStyle = C.old ? '#ffffff' : C.hairSh; ctx.lineWidth = C.old ? 13 : 10; ctx.stroke();
+    ctx.lineCap = 'round'; ctx.strokeStyle = C.old ? '#ffffff' : C.hairSh; ctx.lineWidth = C.old ? 13 : (C.kind === 'lena' ? 8 : 10); ctx.stroke();
     if (C.old) { ctx.strokeStyle = LINE; ctx.lineWidth = 2; ctx.stroke(); }
+    if (C.kind === 'lena' && s < 0) { // Narbe durch die RECHTE Augenbraue (vom Betrachter aus links)
+      ctx.beginPath(); ctx.moveTo(x - 4, y0 - 26); ctx.lineTo(x + 8, y0 + 12); ctx.lineWidth = 8; ctx.strokeStyle = '#f7dcc6'; ctx.stroke(); ctx.lineWidth = 3; ctx.strokeStyle = '#b86a5a'; ctx.stroke();
+    }
   }
   // Nase
   ctx.beginPath(); ctx.moveTo(4 + tx * 1.1, 14); ctx.quadraticCurveTo(14 + tx * 1.1, 34, 0 + tx * 1.1, 38); ctx.lineWidth = lw * 0.8; ctx.strokeStyle = LINE; ctx.stroke();
@@ -181,11 +205,49 @@ function sideHead(ctx, C, e, o, lw) {
   else { ctx.moveTo(56, 66); ctx.lineTo(78, 64); ctx.lineWidth = lw; ctx.strokeStyle = LINE; ctx.stroke(); }
   if (C.old) { blob(ctx, [[30, 40], [70, 48], [92, 70], [80, 120], [50, 190], [20, 170], [-10, 110], [-30, 60]]); fillStroke(ctx, C.hair, 4); }
   // Haare
-  if (!C.old) {
+  if (C.kind === 'lena') {
+    blob(ctx, [[-30, 96], [-104, 92], [-120, 20], [-108, -70], [-50, -120], [30, -122], [88, -90], [104, -50], [80, -46], [40, -64], [-10, -40], [-30, 10]]); fillStroke(ctx, C.hair, lw);
+    ctx.strokeStyle = C.hairHi; ctx.lineWidth = lw; ctx.beginPath(); ctx.moveTo(-60, -96); ctx.quadraticCurveTo(0, -116, 50, -100); ctx.stroke();
+  } else if (!C.old) {
     ctx.beginPath(); ctx.moveTo(-60, 40);
     for (const [x, y] of [[-100, 20], [-120, -10], [-106, -40], [-128, -70], [-96, -96], [-104, -136], [-60, -124], [-40, -164], [0, -132], [24, -166], [44, -126], [84, -136], [78, -100], [110, -84], [86, -62], [70, -50], [60, -72], [40, -50], [20, -70], [-10, -46], [-30, -20], [-40, 10]]) ctx.lineTo(x, y);
     ctx.closePath(); fillStroke(ctx, C.hair, lw);
   }
+}
+
+function lenaHair(ctx, C, lw, tx) {
+  // Bob mit seitlichem Pony (von ihrer linken Seite nach rechts unten gekämmt)
+  blob(ctx, [[-104, 70], [-114, -10], [-104, -80], [-50, -124], [20, -128], [84, -100], [112, -40], [110, 30], [104, 72], [88, 74], [86, 10], [76, -40], [50, -58], [10 + tx * 0.3, -60], [-30, -50], [-64, -30], [-84, 10], [-88, 70]]);
+  fillStroke(ctx, C.hair, lw);
+  ctx.strokeStyle = C.hairHi; ctx.lineWidth = lw * 1.1; ctx.lineCap = 'round';
+  ctx.beginPath(); ctx.moveTo(-60, -100); ctx.quadraticCurveTo(-10, -120, 40, -108); ctx.stroke();
+  ctx.strokeStyle = C.hairSh; ctx.lineWidth = lw * 0.7;
+  for (const [a, b, c, d] of [[60, -96, 30, -64], [20, -110, -10, -56], [-30, -100, -60, -40], [-96, -20, -96, 50], [96, -10, 98, 60]]) { ctx.beginPath(); ctx.moveTo(a, b); ctx.quadraticCurveTo((a + c) / 2 - 6, (b + d) / 2, c, d); ctx.stroke(); }
+}
+function lenaBack(ctx, C, lw) {
+  blob(ctx, [[-118, 80], [-124, 0], [-110, -80], [-50, -124], [50, -124], [110, -80], [124, 0], [118, 80], [60, 96], [0, 92], [-60, 96]]); fillStroke(ctx, C.hair, lw);
+  ctx.strokeStyle = C.hairSh; ctx.lineWidth = lw * 0.7;
+  for (const x of [-70, -25, 20, 65]) { ctx.beginPath(); ctx.moveTo(x * 0.6, -100); ctx.quadraticCurveTo(x, -10, x * 1.05, 86); ctx.stroke(); }
+  ctx.strokeStyle = C.hairHi; ctx.lineWidth = lw; ctx.beginPath(); ctx.moveTo(-50, -104); ctx.quadraticCurveTo(0, -122, 50, -104); ctx.stroke();
+}
+// Wächter-Kopf: Kapuze + glatte weiße Maske, KEIN Gesicht
+function guardHead(ctx, C, view, turn, lw, o) {
+  const tx = turn * 30;
+  blob(ctx, [[-118, 100], [-128, 0], [-110, -90], [-50, -134], [50, -134], [110, -90], [128, 0], [118, 100], [0, 120]]); fillStroke(ctx, C.hair, lw);
+  if (view === 'back') { ctx.strokeStyle = C.hairSh; ctx.lineWidth = lw * 0.8; ctx.beginPath(); ctx.moveTo(0, -130); ctx.lineTo(0, 110); ctx.stroke(); return; }
+  if (view === 'side') {
+    blob(ctx, [[6, -98], [60, -84], [92, -30], [100, 30], [80, 90], [30, 106], [10, 40], [0, -20]]); fillStroke(ctx, C.mask, lw);
+    ctx.fillStyle = C.maskSh; blob(ctx, [[12, 60], [60, 96], [30, 104], [8, 40]]); ctx.fill();
+    return;
+  }
+  ctx.save(); ctx.translate(tx, 4 + (o.look?.[1] || 0) * 22);
+  blob(ctx, [[-76, -60], [-82, 10], [-64, 76], [0, 104], [64, 76], [82, 10], [76, -60], [0, -100]]); fillStroke(ctx, C.mask, lw);
+  ctx.save(); blob(ctx, [[-76, -60], [-82, 10], [-64, 76], [0, 104], [64, 76], [82, 10], [76, -60], [0, -100]]); ctx.clip();
+  ctx.fillStyle = C.maskSh; ctx.globalAlpha = 0.8; blob(ctx, [[30 - tx, 120], [64, 40], [70, -40], [50, -100], [120, -100], [120, 120]]); ctx.fill(); ctx.globalAlpha = 1;
+  ctx.fillStyle = 'rgba(255,255,255,0.7)'; ellipse(ctx, -36, -46, 16, 26, 0.3); ctx.fill();
+  ctx.restore();
+  if (o.slits) { ctx.strokeStyle = 'rgba(20,20,24,0.55)'; ctx.lineWidth = 4; for (const s of [-1, 1]) { ctx.beginPath(); ctx.moveTo(s * 22 - 12, -6); ctx.lineTo(s * 22 + 12, -6); ctx.stroke(); } }
+  ctx.restore();
 }
 
 // ------------------------------------------------------------------ Körper
@@ -232,8 +294,11 @@ export function drawFigure(ctx, o = {}) {
     if (!C.old) tube(ctx, [cuff, [hnd[0] - dx / L * 4, hnd[1] - dy / L * 4]], 44, C.topSh, lw);
     // Kontinuität: Armband „07“ und Verband sitzen immer am LINKEN Arm der Figur
     const isLeft = view === 'back' ? s < 0 : sideV ? s < 0 : s > 0;
-    if (isLeft && o.bandage) tube(ctx, [[e1[0] + dx * 0.25, e1[1] + dy * 0.25], [e1[0] + dx * 0.62, e1[1] + dy * 0.62]], 50, '#f2efe6', lw);
-    if (isLeft && o.band) { tube(ctx, [[hnd[0] - dx / L * 20, hnd[1] - dy / L * 20], [hnd[0] - dx / L * 4, hnd[1] - dy / L * 4]], 52, BAND.col, lw); if (o.bandGlow) { ctx.save(); ctx.globalAlpha = o.bandGlow; tube(ctx, [[hnd[0] - dx / L * 20, hnd[1] - dy / L * 20], [hnd[0] - dx / L * 4, hnd[1] - dy / L * 4]], 52, '#ffe9a0', 0); ctx.restore(); } }
+    if (isLeft && o.bandage) { tube(ctx, [[e1[0] + dx * 0.25, e1[1] + dy * 0.25], [e1[0] + dx * 0.62, e1[1] + dy * 0.62]], 50, '#efe2b0', lw);
+      if (o.bandageBlood) { ctx.fillStyle = `rgba(170,30,30,${0.75 * o.bandageBlood})`; ellipse(ctx, e1[0] + dx * 0.45, e1[1] + dy * 0.45, 13, 10); ctx.fill(); }
+      ctx.beginPath(); ctx.moveTo(e1[0] + dx * 0.44 - 18, e1[1] + dy * 0.44); ctx.lineTo(e1[0] + dx * 0.44 + 18, e1[1] + dy * 0.44); ctx.lineWidth = 5; ctx.strokeStyle = '#ffffff'; ctx.stroke(); }
+    if (isLeft && o.wound && !o.bandage) { ctx.strokeStyle = '#b3262a'; ctx.lineWidth = 6; ctx.lineCap = 'round'; for (let k = 0; k < 3; k++) { ctx.beginPath(); ctx.moveTo(e1[0] + dx * (0.3 + k * 0.1) - 16, e1[1] + dy * (0.3 + k * 0.1) - 6); ctx.lineTo(e1[0] + dx * (0.36 + k * 0.1) + 16, e1[1] + dy * (0.36 + k * 0.1) + 6); ctx.stroke(); } }
+    if (isLeft && o.band) { tube(ctx, [[hnd[0] - dx / L * 20, hnd[1] - dy / L * 20], [hnd[0] - dx / L * 4, hnd[1] - dy / L * 4]], 52, o.bandCol || C.tape || BAND.col, lw); if (o.bandGlow) { ctx.save(); ctx.globalAlpha = o.bandGlow; tube(ctx, [[hnd[0] - dx / L * 20, hnd[1] - dy / L * 20], [hnd[0] - dx / L * 4, hnd[1] - dy / L * 4]], 52, '#ffe9a0', 0); ctx.restore(); } }
     ellipse(ctx, hnd[0] + dx / L * 6, hnd[1] + dy / L * 6, 22, 22); fillStroke(ctx, C.skin, lw);
     if (o.holding && o.holding[s > 0 ? 'R' : 'L']) { ctx.save(); ctx.translate(hnd[0] + dx / L * 8, hnd[1] + dy / L * 8); o.holding[s > 0 ? 'R' : 'L'](ctx, Math.atan2(dy, dx)); ctx.restore(); }
     return hnd;
@@ -241,6 +306,7 @@ export function drawFigure(ctx, o = {}) {
   const backArmFirst = view === 'back';
   // Reihenfolge: Rucksack (Seite), hinterer Arm (Seitenansicht), Beine, Körper, Kopf, Arme
   if (o.pack && sideV) packBody(ctx, -88, shY + 30, 0.95, lw);
+  if (C.kind === 'lena' && o.quiver !== false && view !== 'back') quiver(ctx, sideV ? -70 : 60, shY + 10, sideV ? -0.5 : 0.35, lw);
   if (sideV) arm(-1, armL);
   if (!sit) { leg(-1, legL); leg(1, legR); }
   // Torso (Hoodie)
@@ -256,10 +322,15 @@ export function drawFigure(ctx, o = {}) {
     ctx.beginPath(); ctx.moveTo(-bw + 6, hipY + 34); for (let i = 0; i <= 8; i++) ctx.lineTo(-bw + 6 + i * (2 * bw - 12) / 8, hipY + 34 + (i % 2 ? 18 : 0)); ctx.lineTo(bw - 6, hipY + 34); fillStroke(ctx, C.top, lw);
     ctx.beginPath(); ctx.roundRect(-50, shY + 90, 38, 34, 4); fillStroke(ctx, '#8a7a5a', lw * 0.7);
     ctx.setLineDash([6, 6]); ctx.strokeStyle = LINE; ctx.lineWidth = 2; ctx.strokeRect(-46, shY + 94, 30, 26); ctx.setLineDash([]);
+  } else if (C.kind && view !== 'back') {
+    kindTorso(ctx, C, view, shY, hipY, lw, o);
+  } else if (C.kind) {
+    if (C.kind === 'guard') { ctx.fillStyle = '#3a3d42'; ctx.fillRect(-bw + 4, hipY - 6, 2 * bw - 8, 24); }
   } else if (view === 'front') {
     // Bauchtasche + Kordeln
     ctx.beginPath(); ctx.moveTo(-50, hipY - 6); ctx.lineTo(-36, hipY - 80); ctx.lineTo(36, hipY - 80); ctx.lineTo(50, hipY - 6); ctx.lineWidth = lw * 0.8; ctx.strokeStyle = LINE; ctx.stroke();
-    ctx.lineWidth = lw * 0.9; ctx.beginPath(); ctx.moveTo(-18, shY + 20); ctx.lineTo(-22, shY + 96); ctx.moveTo(18, shY + 20); ctx.lineTo(22, shY + 96); ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 7; ctx.stroke(); ctx.lineWidth = 2; ctx.strokeStyle = LINE; ctx.stroke();
+    ctx.lineWidth = lw * 0.9; ctx.beginPath(); ctx.moveTo(-18, shY + 20); ctx.lineTo(-22, shY + 96); if (o.cord !== false) { ctx.moveTo(18, shY + 20); ctx.lineTo(22, shY + 96); } ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 7; ctx.stroke(); ctx.lineWidth = 2; ctx.strokeStyle = LINE; ctx.stroke();
+    if (o.torn) { ctx.beginPath(); ctx.moveTo(-60, hipY + 38); ctx.lineTo(-50, hipY + 14); ctx.lineTo(-36, hipY + 30); ctx.lineTo(-22, hipY + 10); ctx.lineTo(-8, hipY + 28); ctx.lineTo(4, hipY + 39); ctx.closePath(); ctx.fillStyle = C.pants; ctx.fill(); ctx.lineWidth = lw * 0.7; ctx.strokeStyle = LINE; ctx.stroke(); }
   } else if (view === 'back') {
     blob(ctx, [[-62, shY - 4], [-70, shY + 50], [-40, shY + 110], [0, shY + 124], [40, shY + 110], [70, shY + 50], [62, shY - 4]]); fillStroke(ctx, C.topSh, lw);
     ctx.beginPath(); ctx.moveTo(-40, shY + 30); ctx.quadraticCurveTo(0, shY + 70, 40, shY + 30); ctx.strokeStyle = LINE; ctx.lineWidth = lw * 0.6; ctx.stroke();
@@ -275,8 +346,33 @@ export function drawFigure(ctx, o = {}) {
   ctx.restore();
   if (view === 'back' && !C.old) { blob(ctx, [[-66, shY + 10], [-56, shY - 14], [0, shY - 4], [56, shY - 14], [66, shY + 10], [0, shY + 22]]); fillStroke(ctx, C.topSh, lw); }
   if (o.pack && view === 'back') packBody(ctx, 0, shY + 40, 1, lw);
+  if (C.kind === 'lena' && o.quiver !== false && view === 'back') quiver(ctx, -30, shY + 10, -0.35, lw, true);
   if (sideV) arm(1, armR); else { arm(-1, armL); arm(1, armR); }
   if (o.over) o.over(ctx, { shY, hipY });
+  ctx.restore();
+}
+// Jacke (Lena) / Overall (Wächter): Vorderseite
+function kindTorso(ctx, C, view, shY, hipY, lw, o) {
+  const sideV = view === 'side';
+  ctx.strokeStyle = LINE; ctx.lineWidth = lw * 0.8;
+  if (!sideV) { ctx.beginPath(); ctx.moveTo(0, shY + 20); ctx.lineTo(0, hipY + 36); ctx.stroke(); }
+  if (C.kind === 'lena') {
+    for (const s of sideV ? [1] : [-1, 1]) { const x = sideV ? 10 : s * 44; ctx.beginPath(); ctx.roundRect(x - 26, shY + 70, 52, 54, 6); fillStroke(ctx, C.topHi, lw * 0.7); ctx.beginPath(); ctx.roundRect(x - 28, shY + 64, 56, 20, 4); fillStroke(ctx, C.topSh, lw * 0.7); }
+    ctx.fillStyle = '#3a2a1c'; ctx.fillRect(-90, hipY - 4, 180, 20);
+    if (!sideV) { ctx.beginPath(); ctx.moveTo(-70, shY + 4); ctx.lineTo(60, hipY - 10); ctx.lineWidth = 16 + lw * 2; ctx.strokeStyle = LINE; ctx.stroke(); ctx.lineWidth = 16; ctx.strokeStyle = '#7a4a2a'; ctx.stroke(); }
+  } else {
+    ctx.fillStyle = '#3a3d42'; ctx.fillRect(-90, hipY - 6, 180, 24);
+    const px = sideV ? 14 : -40; ellipse(ctx, px, shY + 84, 18, 18); fillStroke(ctx, '#e8e6de', lw * 0.6);
+    ctx.fillStyle = '#5a6066'; ctx.beginPath(); ctx.moveTo(px, shY + 72); ctx.lineTo(px + 9, shY + 90); ctx.lineTo(px - 9, shY + 90); ctx.closePath(); ctx.fill();
+  }
+}
+// Köcher (Lena): braunes Leder, Pfeile mit weißen Federn
+export function quiver(ctx, x, y, rot, lw = 5, back = false) {
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot);
+  for (let i = 0; i < 4; i++) { const ax = -24 + i * 16; ctx.beginPath(); ctx.moveTo(ax, -40); ctx.lineTo(ax, -110 - (i % 2) * 14); ctx.lineWidth = 5; ctx.strokeStyle = '#6b4a30'; ctx.stroke();
+    blob(ctx, [[ax, -96 - (i % 2) * 14], [ax - 9, -128 - (i % 2) * 14], [ax, -146 - (i % 2) * 14], [ax + 9, -128 - (i % 2) * 14]]); fillStroke(ctx, '#f4f1e8', 3); }
+  ctx.beginPath(); ctx.roundRect(-42, -50, 84, back ? 300 : 230, 18); fillStroke(ctx, '#7a4a2a', lw);
+  ctx.fillStyle = '#5c361d'; ctx.fillRect(-42, -30, 84, 16);
   ctx.restore();
 }
 // roter Rucksack (fester Bestandteil von „Nummer 07“)
@@ -293,6 +389,7 @@ export function packBody(ctx, x, y, s = 1, lw = 5) {
 }
 function shoe(ctx, C, x, y, s, lw, view) {
   if (C.old) { ellipse(ctx, x + s * 6, y - 8, 30, 14); fillStroke(ctx, C.skin, lw); return; }
+  if (C.boot) { ctx.beginPath(); ctx.roundRect(x - 33, y - 78, 66, 108, 12); fillStroke(ctx, C.shoe, lw); ellipse(ctx, x + 26 * s, y + 12, 34, 20); fillStroke(ctx, C.shoe, lw); ctx.fillStyle = C.shoeSh; ctx.fillRect(x - 31, y + 18, 62, 8); return; }
   blob(ctx, [[x - 30 * (view === 'side' ? 0.6 : 1), y - 6], [x - 24, y - 30], [x + 10 * s, y - 30], [x + 40 * s, y - 14], [x + 40 * s, y + 2], [x - 30, y + 2]]);
   fillStroke(ctx, C.shoe, lw);
   ctx.fillStyle = C.shoeSh; ctx.fillRect(Math.min(x - 30, x + 40 * s), y - 6, 70, 6);

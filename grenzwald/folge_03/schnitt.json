@@ -1,0 +1,7 @@
+{
+ "offset": 0.15,
+ "pausen": [[3.15, 0.3], [12.3, -0.2], [14.3, 0.4], [29.9, 0.3], [40.2, 0.3], [54.5, -0.2], [75.65, 0.4], [79.25, 0.25], [82.15, 4.5]],
+ "nebenstimmen": [{"datei": "roh/lena_take.wav", "woerter": "roh/asr_lena.json", "pause": 8, "verzug": 0.25, "flag": 3}],
+ "abspann": 3.6,
+ "ersetzen": {"jemand": "jemand.", "und": "und", "Overall,": "Overall.", "an,": "an.", "bellt": "bellt.", "rennst": "rennst", "Streifenstoff": "Streifen Stoff", "ab": "ab.", "durch,": "durch.", "Bäumen": "Bäumen:", "warm,": "warm.", "Armbänder,": "Armbänder.", "orange,": "Orange.", "deins,": "deins.", "04,": "04.", "05,": "05.", "hier": "hier.", "vorbei,": "vorbei.", "Pfeil,": "Pfeil.", "drumherum.": "drumherum.", "Stacheldraht,": "Stacheldraht.", "Schritte,": "Schritte.", "ruhig,": "ruhig.", "weiter,": "weiter …", "auf,": "auf.", "Hoodie": "Hoodie."}
+}

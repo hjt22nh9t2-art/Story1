@@ -150,3 +150,66 @@ def branch_snap(seed=260):
     a = a if a.ndim == 2 else stereo(a); b = b if b.ndim == 2 else stereo(b)
     o = secs(0.04); x = np.zeros((len(a) + o, 2), np.float32); x[: len(a)] += a; x[o: o + len(b)] += b * 0.8
     return x * 1.6
+
+
+# ------------------------------------------------------------------ ab Folge 3
+def bark(seed=270, f0=520.0):
+    """kurzes Bellen: Formant-Ton mit hartem Einsatz + Rauschanteil"""
+    d = 0.32; n = secs(d); t = np.arange(n) / SR
+    f = f0 * (1 + 0.35 * np.exp(-t * 18)) * (1 - 0.25 * t / d)
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    x = np.tanh((np.sin(ph) + 0.6 * np.sin(2 * ph) + 0.3 * np.sin(3.1 * ph)) * 2.0)
+    x = bp(x, 300, 3500) + bp(noise(d, seed), 500, 2500) * 0.35
+    env = np.minimum(1, t / 0.012) * np.exp(-t * 9)
+    return stereo(reverb((x * env * 0.45).astype(np.float32), 0.7, 0.18, seed=seed), 0.2, seed)
+
+
+def stick_hum(d, seed=280):
+    """Leuchtstab der Wächter: leises elektrisches Summen mit Schwebung"""
+    n = secs(d); t = np.arange(n) / SR
+    x = (np.sin(2 * np.pi * 110 * t) + 0.5 * np.sin(2 * np.pi * 220.7 * t) + 0.25 * np.sin(2 * np.pi * 331 * t)) * (0.75 + 0.25 * np.sin(2 * np.pi * 3.1 * t))
+    x += bp(noise(d, seed), 2000, 6000) * 0.05
+    return stereo((x * 0.08).astype(np.float32), 0.3, seed)
+
+
+def wire_twang(seed=290, f0=180.0, d=1.4):
+    """gespannter Draht: metallisches Schwingen mit Schwebung"""
+    n = secs(d); t = np.arange(n) / SR
+    x = sum(a * np.sin(2 * np.pi * f0 * m * t + k) * np.exp(-t * (3 + 2 * k)) for k, (m, a) in enumerate(((1, 1), (2.01, 0.6), (3.03, 0.4), (4.07, 0.25))))
+    x *= 1 + 0.3 * np.sin(2 * np.pi * 6 * t)
+    return reverb((x * 0.18).astype(np.float32), 0.8, 0.2, seed=seed)
+
+
+def tear(d=0.7, seed=300):
+    """Stoff reißt: raues, schnell gepulstes Rauschen"""
+    n = secs(d); t = np.arange(n) / SR; r = np.random.default_rng(seed)
+    x = bp(noise(d, seed), 900, 7000) * (r.random(n) > 0.55) * np.sin(np.pi * np.clip(t / d, 0, 1)) ** 0.5
+    return stereo((x * 0.5).astype(np.float32), 0.3, seed)
+
+
+def stomach(d=1.4, seed=310):
+    """Magenknurren: tiefes, blubberndes Brummen"""
+    n = secs(d); t = np.arange(n) / SR
+    f = 70 + 25 * np.sin(2 * np.pi * 1.3 * t) + 15 * slow_lfo(n, 6, seed)
+    x = np.sin(2 * np.pi * np.cumsum(f) / SR) * (0.5 + 0.5 * np.abs(slow_lfo(n, 9, seed + 1)))
+    x = lp(np.tanh(x * 2) + lp(noise(d, seed), 300) * 0.4, 500) * np.sin(np.pi * t / d)
+    return stereo((x * 0.35).astype(np.float32), 0.1, seed)
+
+
+def arrow_fly(d=0.6, seed=320):
+    """Pfeil zischt vorbei: Rauschen hoch -> tief (Doppler), links -> rechts"""
+    n = secs(d); t = np.arange(n) / SR; x = noise(d, seed)
+    k = np.clip((t - d * 0.4) / (d * 0.25), 0, 1)
+    y = bp(x, 2500, 9000) * (1 - k) + bp(x, 600, 2500) * k
+    env = np.exp(-((t - d * 0.5) / 0.1) ** 2)
+    y = (y * env * 0.7).astype(np.float32)
+    pnn = np.clip(t / d, 0, 1)
+    return np.stack([y * (1 - pnn), y * pnn], 1).astype(np.float32)
+
+
+def arrow_thunk(seed=330):
+    """Pfeil schlägt ins Holz: dumpfer Schlag + Schaft-Vibration"""
+    d = 0.9; n = secs(d); t = np.arange(n) / SR
+    hit = lp(noise(d, seed), 1200) * np.exp(-t * 40) + np.sin(2 * np.pi * 140 * t) * np.exp(-t * 25)
+    vib = np.sin(2 * np.pi * 38 * t) * np.sin(2 * np.pi * 420 * t) * np.exp(-t * 5) * 0.25
+    return stereo(reverb(((hit + vib) * 0.55).astype(np.float32), 0.5, 0.15, seed=seed), 0.1, seed)

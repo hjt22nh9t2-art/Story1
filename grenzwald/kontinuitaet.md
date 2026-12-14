@@ -5,6 +5,69 @@
 
 ---
 
+## STAND NACH FOLGE 3 – „Nummer 3“ (fertig produziert: `folge_03/grenzwald_folge_03.mp4`, 92,0 s)
+
+### Was ist passiert?
+1. Tag 2, 07:33: Hinter dir am Flussufer steht ein **Wächter** (grauer Overall, Kapuze, glatte weiße Maske ohne Gesicht, summender Leuchtstab, LUMEN-Abzeichen auf der Brust). Er sieht zuerst nur die Falle an, dann hebt er langsam den Kopf.
+2. Kompass bellt, und du fliehst den Hang hinauf in den Wald. Kompass humpelt zu langsam, also **trägst du ihn** ein Stück.
+3. Der Wächter folgt dir ruhig und gleichmäßig. Er rennt nie.
+4. Ein alter **Weidezaun aus Stacheldraht** (Holzpfosten, drei Drahtreihen) versperrt den Weg. Du schiebst Kompass unten durch und kriechst hinterher. Dabei reißt dir der Draht den **linken Unterarm** tief auf.
+5. Du rennst weiter, bis keine Schritte mehr zu hören sind (ca. 08:40). Dann bindest du die Wunde ab, mit einem **Stoffstreifen vom Hoodie-Saum** und **einer Hoodie-Kordel**. Es blutet durch.
+6. Hunger: Seit gestern Abend hast du nichts gegessen.
+7. Kompass wittert Rauch. Gegen 09:15 erreicht ihr ein **verlassenes Lager** auf einer Lichtung: zwei zerrissene Zelte (blau und braun), eine noch warme Feuerstelle aus Steinen und ein Baumstumpf.
+8. Auf dem Baumstumpf liegen drei **orange Armbänder: 04, 05, 06**. Alle sind **aufgeschnitten**. Von ihren Trägern fehlt jede Spur.
+9. Kompass erstarrt. Ein **Pfeil** zischt an deinem Ohr vorbei und bleibt eine Handbreit neben deinem Kopf im Baum stecken.
+10. Eine junge Frau mit gespanntem Bogen (LENA, Name noch nicht genannt) sagt: **„Beweg dich nicht, Sieben. Du bist tot. Ich hab dich begraben.“**
+
+### Ort am Ende der Folge
+Rand der Lichtung mit dem verlassenen Lager, Tag 2, ca. 09:16, Vormittag mit leichtem Dunst. Du stehst mit dem Rücken an einem dicken Baum, der Pfeil steckt rechts neben deinem Kopf. Lena steht wenige Meter rechts von dir zwischen Farnen, den Bogen gespannt und einen zweiten Pfeil auf dich gerichtet.
+
+### Anwesende Figuren
+- **DU (07)**, steht starr am Baum
+- **KOMPASS**, erstarrt, Blick zu Lena
+- **LENA (03)**, Bogen gespannt; ihr Name wird erst in Folge 4 genannt
+- Der **Wächter** ist irgendwo hinter dir im Wald zurückgeblieben
+
+### Gegenstände (Inventar)
+| Gegenstand | Zustand |
+|---|---|
+| roter Rucksack | auf dem Rücken |
+| Wasserflasche | voll (in Folge 3 nicht getrunken) |
+| Nussriegel | **keiner** (Hunger!) |
+| Feuerzeug (grün) | im Rucksack |
+| Seil | im Rucksack, unbenutzt |
+| Handy | kaputt, Akku fast leer |
+| Armband „07“ | links |
+| Fangeisen mit LUMEN-Logo | **zurückgelassen** am Fluss (der Wächter hat es) |
+| Armbänder 04, 05, 06 (aufgeschnitten) | liegen auf dem Baumstumpf im Lager (noch nicht eingesteckt) |
+
+### Verletzungen und Zustand
+- **DU:** **linker Unterarm** tief aufgerissen (Stacheldraht), verbunden mit einem cremefarbenen Stoffstreifen vom Hoodie-Saum und einer weißen Kordel, **blutet durch** (`bandage: true, bandageBlood: 0.7`). Hoodie: **Saum links eingerissen** (`torn: true`), **eine Kordel fehlt** (die linke der Figur, `cord: false`). Hungrig, erschöpft. Schmutz 0,6, Bart 0,22.
+- **KOMPASS:** humpelt weiter vorne links (bis Folge 5).
+
+### Bekannte Geheimnisse (was DU weißt)
+- LUMEN hat **maskierte Wächter** im Wald. Sie kontrollieren die Fallen und rennen nie.
+- Es gab mindestens drei andere Nummern (04, 05, 06). Ihre Armbänder wurden aufgeschnitten, sie selbst sind verschwunden.
+- Eine Frau mit Bogen kennt deine Nummer und behauptet, sie habe dich **begraben**.
+
+### Offene Fragen
+- Wer ist die Frau? Woher kennt sie dich? Warum hält sie dich für tot?
+- Was ist mit 04, 05 und 06 passiert?
+- Kann man die Armbänder also doch abnehmen (aufschneiden)?
+- Verfolgt der Wächter dich noch?
+
+### Letzter Cliffhanger
+Pfeil im Baum neben deinem Kopf. Lena: „Beweg dich nicht, Sieben. Du bist tot. Ich hab dich begraben.“ Endkarte „BIST DU WIRKLICH TOT?“
+
+### So MUSS Folge 4 beginnen
+- **Unmittelbar danach** (Tag 2, ~09:16, gleiche Lichtung): Lena hält den Bogen gespannt. Sie sieht den Verband, das Armband 07 und Kompass. Ihr eigenes Armband ist mit Klebeband umwickelt (`band: true` mit Klebeband-Farbe, die Nummer ist NICHT zu sehen).
+- Laut Plan „Das Grab“: Lena nennt ihren Namen und führt dich zu einem Grab mit der Aufschrift „07“. Darin liegt kein Körper, sondern ein roter Rucksack wie deiner und ein Foto (du mit einem Mädchen mit verwischtem Gesicht). Cliffhanger: Sirene, Lautsprecher „Phase zwei beginnt in zehn Minuten.“
+- Lena spricht immer mit ihrer festen Stimme (siehe `serienbibel.md`), Untertitel hellblau.
+- Hunger bleibt ein Thema; vielleicht gibt Lena dir etwas zu essen (Trockenfleisch).
+- Der Arm muss weiter verbunden sein; Lena könnte den Verband neu machen (dann sauberer, Kontinuität anpassen).
+
+---
+
 ## STAND NACH FOLGE 2 – „Der Fluss“ (fertig produziert: `folge_02/grenzwald_folge_02.mp4`, 92,2 s)
 
 ### Was ist passiert?
