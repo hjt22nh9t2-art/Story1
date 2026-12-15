@@ -45,7 +45,7 @@
 
 ### KOMPASS – der Hund (ab Folge 2)
 Referenz: `kompass.png`. Code: `lib/kompass.js`.
-Grau-weißer Wolfsmischling mit einem geknickten Ohr (links) und blauem Halstuch. Er humpelt ab Folge 2 vorne links (Falle) bis Folge 5. Er ist treu, warnt mit Knurren und findet Spuren.
+Grau-weißer Wolfsmischling mit einem geknickten Ohr (links) und blauem Halstuch. Er humpelt ab Folge 2 vorne links (Falle) bis Folge 5, ab Folge 6 läuft er wieder normal. Er ist treu, warnt mit Knurren und findet Spuren.
 
 ### LENA – „Nummer 03“ (ab Folge 3)
 Referenz: `lena.png` (Ansichten, Gesichter, Farben, Klebeband-Armband). Code: `LENA` in `lib/hero.js`.

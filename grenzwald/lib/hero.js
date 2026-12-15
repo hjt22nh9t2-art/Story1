@@ -63,7 +63,7 @@ export function drawHead(ctx, o = {}) {
   ctx.save();
   if (o.tilt) ctx.rotate(o.tilt);
   if (C.kind === 'guard') { guardHead(ctx, C, view, turn, lw, o); ctx.restore(); return; }
-  if (view === 'side') { sideHead(ctx, C, e, o, lw); ctx.restore(); return; }
+  if (view === 'side') { sideHead(ctx, C, e, o, lw); if (o.cloth) clothSide(ctx, lw); ctx.restore(); return; }
   const tx = turn * 26;
   if (C.kind === 'mia' && view !== 'back') { // Zöpfe seitlich hinter dem Kopf
     for (const sg of [-1, 1]) { blob(ctx, [[sg * 92, 10], [sg * 138, 60], [sg * 150, 140], [sg * 132, 200], [sg * 112, 150], [sg * 100, 80]]); fillStroke(ctx, C.hair, lw);
@@ -94,6 +94,7 @@ export function drawHead(ctx, o = {}) {
   // Schweiß / Tränen
   if (o.sweat) { const sy = -30 + ((o.t || 0) * 60 % 50); ctx.save(); ctx.translate(86, sy); blob(ctx, [[0, -22], [11, 4], [0, 14], [-11, 4]]); fillStroke(ctx, '#bfe8ff', 3.5); ctx.restore(); }
   if (o.tears) { ctx.fillStyle = 'rgba(160,220,255,0.85)'; for (const s of [-1, 1]) { const ty = 30 + ((o.t || 0) * 40 % 40); ellipse(ctx, s * 44 + tx, ty, 7, 11); ctx.fill(); } }
+  if (o.cloth) clothFront(ctx, tx, lw);
   ctx.restore();
 }
 
@@ -421,3 +422,19 @@ export function walkPose(ph, amp = 1) {
 }
 // automatisches Blinzeln: alle ~3 s, 0.12 s lang
 export function blinkAt(t, seed = 0) { const p = (t + seed * 1.37) % 3.3; return p < 0.12 ? 1 : 0; }
+
+// Tuch vor Mund und Nase (ab Folge 5, nasses graublaues Tuch gegen den Nebel)
+const CLOTH = '#9fb4c4', CLOTHSH = '#7d93a5';
+function clothFront(ctx, tx, lw) {
+  const d = tx * 0.7;
+  ctx.beginPath(); ctx.moveTo(-96, 12); ctx.lineTo(-118, 4); ctx.moveTo(96, 12); ctx.lineTo(118, 4); ctx.lineWidth = lw * 1.6; ctx.strokeStyle = LINE; ctx.stroke(); ctx.lineWidth = lw * 0.9; ctx.strokeStyle = CLOTH; ctx.stroke();
+  blob(ctx, [[-98 + d * 0.3, 16], [-40 + d, 6], [0 + d, 2], [40 + d, 6], [98 + d * 0.3, 16], [90 + d * 0.3, 72], [48 + d, 110], [0 + d, 120], [-48 + d, 110], [-90 + d * 0.3, 72]]); fillStroke(ctx, CLOTH, lw);
+  ctx.strokeStyle = CLOTHSH; ctx.lineWidth = lw * 0.8; ctx.lineCap = 'round';
+  for (const [x0, y0, x1, y1] of [[-60, 40, -30, 96], [10, 34, 14, 104], [60, 40, 40, 92]]) { ctx.beginPath(); ctx.moveTo(x0 + d, y0); ctx.quadraticCurveTo((x0 + x1) / 2 + d + 8, (y0 + y1) / 2, x1 + d, y1); ctx.stroke(); }
+  ctx.fillStyle = 'rgba(70,95,115,0.35)'; ellipse(ctx, 20 + d, 78, 30, 16); ctx.fill();
+}
+function clothSide(ctx, lw) {
+  ctx.beginPath(); ctx.moveTo(4, 24); ctx.lineTo(-92, 14); ctx.lineWidth = lw * 1.6; ctx.strokeStyle = LINE; ctx.stroke(); ctx.lineWidth = lw * 0.9; ctx.strokeStyle = CLOTH; ctx.stroke();
+  blob(ctx, [[0, 24], [60, 18], [102, 22], [104, 64], [78, 104], [30, 116], [-6, 96], [-14, 56]]); fillStroke(ctx, CLOTH, lw);
+  ctx.strokeStyle = CLOTHSH; ctx.lineWidth = lw * 0.8; ctx.beginPath(); ctx.moveTo(40, 40); ctx.quadraticCurveTo(52, 70, 44, 100); ctx.stroke();
+}

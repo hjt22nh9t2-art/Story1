@@ -582,3 +582,59 @@ export function speaker(ctx, x, y, s, t, o = {}) {
   if (on) { const a = Math.sin(t * 9) * 0.5 + 0.5; glow(ctx, 0, -105, 320, `rgba(255,40,30,${0.5 * a * on})`); ctx.save(); ctx.globalAlpha = 0.25 * on; ctx.fillStyle = '#ff5a40'; ctx.beginPath(); ctx.moveTo(0, -105); const ang = t * 6; ctx.arc(0, -105, 900, ang - 0.25, ang + 0.25); ctx.closePath(); ctx.fill(); ctx.restore(); }
   ctx.restore();
 }
+
+// ------------------------------------------------------------------ ab Folge 5
+// Nebelwand: weiße, quellende Wand. y = Unterkante, h = Höhe, a = Deckkraft
+export function fogWall(ctx, t, x0, x1, y, h, a = 1, o = {}) {
+  if (a <= 0 || h <= 0) return;
+  ctx.save(); ctx.globalAlpha = a;
+  const g = ctx.createLinearGradient(0, y - h, 0, y); g.addColorStop(0, 'rgba(240,244,242,0.0)'); g.addColorStop(0.25, 'rgba(240,244,242,0.92)'); g.addColorStop(1, 'rgba(244,247,245,1)');
+  ctx.fillStyle = g; ctx.fillRect(x0, y - h, x1 - x0, h + (o.below ?? 3000));
+  const n = Math.ceil((x1 - x0) / 220) + 2;
+  for (let i = 0; i < n; i++) { // quellende Oberkante
+    const x = x0 + i * 220 + Math.sin(t * 0.7 + i * 1.9) * 40, r = 150 + hash(i + (o.seed || 0)) * 120 + Math.sin(t * 0.9 + i) * 20;
+    const yy = y - h * 0.82 + Math.sin(t * 0.5 + i * 2.7) * 30;
+    const rg = ctx.createRadialGradient(x, yy, 0, x, yy, r); rg.addColorStop(0, 'rgba(250,252,251,0.95)'); rg.addColorStop(0.7, 'rgba(240,244,242,0.6)'); rg.addColorStop(1, 'rgba(240,244,242,0)');
+    ctx.fillStyle = rg; ctx.fillRect(x - r, yy - r, 2 * r, 2 * r);
+  }
+  ctx.restore();
+}
+// Vollbild-Nebel (Weißschleier mit Schwaden)
+export function whiteout(ctx, t, a = 1, B = BIG) {
+  if (a <= 0) return;
+  ctx.save(); ctx.globalAlpha = a * 0.85; ctx.fillStyle = '#eef2f0'; ctx.fillRect(B.x0, B.y0, B.x1 - B.x0, B.y1 - B.y0); ctx.restore();
+  fogBand(ctx, t * 3, 0, 900, a * 0.6, B); fogBand(ctx, t * -2 + 300, -900, 700, a * 0.5, B); fogBand(ctx, t * 2.5 + 900, 900, 700, a * 0.5, B);
+}
+// Hochsitz: vier Beine, Leiter vorn, Kanzel mit Dach. gy = Boden, Ursprung Mitte unten
+export function hochsitz(ctx, x, gy, s = 1, o = {}) {
+  ctx.save(); ctx.translate(x, gy); ctx.scale(s, s);
+  const wood = '#8a6440', woodSh = '#6b4a30', wood2 = '#9c7550';
+  for (const [x0, x1] of [[-230, -170], [230, 170]]) tube(ctx, [[x0, 0], [x1, -900]], 34, woodSh, 6);
+  tube(ctx, [[-200, -300], [200, -520]], 22, woodSh, 5); tube(ctx, [[200, -300], [-200, -520]], 22, woodSh, 5);
+  // Kanzel
+  ctx.beginPath(); ctx.rect(-230, -1060, 460, 170); fillStroke(ctx, wood, 6);
+  ctx.strokeStyle = LINE; ctx.lineWidth = 4; for (let i = 1; i < 4; i++) { ctx.beginPath(); ctx.moveTo(-230, -1060 + i * 42); ctx.lineTo(230, -1060 + i * 42); ctx.stroke(); }
+  ctx.beginPath(); ctx.rect(-200, -1260, 400, 160); ctx.fillStyle = 'rgba(20,16,12,0.85)'; ctx.fill(); // Öffnung
+  for (const px of [-230, 220]) { ctx.beginPath(); ctx.rect(px, -1270, 14, 220); fillStroke(ctx, woodSh, 5); }
+  ctx.beginPath(); ctx.moveTo(-290, -1250); ctx.lineTo(0, -1380); ctx.lineTo(290, -1250); ctx.lineTo(270, -1230); ctx.lineTo(0, -1340); ctx.lineTo(-270, -1230); ctx.closePath(); fillStroke(ctx, '#5c5a52', 6);
+  if (o.inside) o.inside(ctx); // Figuren in der Kanzel (vor der dunklen Öffnung, hinter der Brüstung)
+  ctx.beginPath(); ctx.rect(-230, -1060, 460, 170); fillStroke(ctx, wood, 6);
+  ctx.strokeStyle = LINE; ctx.lineWidth = 4; for (let i = 1; i < 4; i++) { ctx.beginPath(); ctx.moveTo(-230, -1060 + i * 42); ctx.lineTo(230, -1060 + i * 42); ctx.stroke(); }
+  // Leiter
+  if (o.ladder !== false) { for (const lx of [-80, 80]) tube(ctx, [[lx * 1.4, 40], [lx, -900]], 20, wood2, 5);
+    for (let i = 0; i < 11; i++) { const yy = -i * 86 - 20, k = i / 11; ctx.beginPath(); ctx.moveTo(-80 * (1.4 - 0.4 * k), yy); ctx.lineTo(80 * (1.4 - 0.4 * k), yy); ctx.lineWidth = 22; ctx.strokeStyle = LINE; ctx.stroke(); ctx.lineWidth = 12; ctx.strokeStyle = wood2; ctx.stroke(); } }
+  ctx.restore();
+}
+// Kleiner lila Handschuh mit gelb gesticktem Namen
+export function glove(ctx, x, y, s, rot = 0, o = {}) {
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);
+  const col = '#7b4fa0', sh = '#5e3a7e';
+  blob(ctx, [[-90, 120], [-100, 20], [-96, -60], [-70, -150], [-46, -70], [-36, -180], [-10, -190], [4, -80], [16, -200], [44, -196], [50, -76], [70, -170], [96, -160], [94, -50], [130, -60], [150, -30], [100, 50], [92, 120]]); fillStroke(ctx, col, 6);
+  ctx.beginPath(); ctx.roundRect(-100, 90, 200, 70, 14); fillStroke(ctx, sh, 6);
+  ctx.strokeStyle = 'rgba(40,20,60,0.5)'; ctx.lineWidth = 4; for (let i = 0; i < 9; i++) { ctx.beginPath(); ctx.moveTo(-90 + i * 22, 96); ctx.lineTo(-90 + i * 22, 154); ctx.stroke(); }
+  if (o.name !== false) { ctx.font = '700 86px Caveat'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineWidth = 8; ctx.strokeStyle = '#3a2350'; ctx.strokeText('MIA', 0, 10); ctx.fillStyle = '#ffd21f'; ctx.fillText('MIA', 0, 10); }
+  if (o.wet) { ctx.fillStyle = 'rgba(30,10,40,0.25)'; ellipse(ctx, 40, -40, 50, 70, 0.3); ctx.fill(); }
+  ctx.restore();
+}
+// Wassertropfen (t = Fallphase 0..1)
+export function drop(ctx, x, y, s = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); blob(ctx, [[0, -26], [12, 2], [0, 16], [-12, 2]]); fillStroke(ctx, '#cfe6f2', 3); ctx.restore(); }

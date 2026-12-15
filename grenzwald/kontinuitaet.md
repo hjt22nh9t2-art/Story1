@@ -5,6 +5,69 @@
 
 ---
 
+## STAND NACH FOLGE 5 – „Der Nebel“ (fertig produziert: `folge_05/grenzwald_folge_05.mp4`, 88,3 s)
+
+### Was ist passiert?
+1. Tag 2, ~10:06: Am aufgegrabenen Grab steckst du das **Foto** in die Bauchtasche deines Hoodies. Der **zweite rote Rucksack bleibt am Grab liegen** (noch nicht durchsucht).
+2. Im **Westen** wächst zwischen den Bäumen eine weiße **Nebelwand** und rollt lautlos heran (Phase zwei). Lena: **„Der Nebel. Wer ihn atmet, vergisst.“**
+3. Du begreifst: Deshalb fehlen dir drei Tage (Geheimnis G2 aufgedeckt: Der Nebel löscht Erinnerungen).
+4. Lena: **„Lauf! Zum Hochsitz!“** Ihr rennt nach Osten zu einem alten **Hochsitz** (vier Beine, Leiter, Kanzel mit Dach). Lena klettert zuerst, du folgst.
+5. **Kompass kann nicht klettern** und jault unten. Du willst zurück, Lena hält dich am Arm fest: **„Er ist ein Hund. Er riecht den Weg raus. Tuch vor den Mund!“**
+6. Lena gibt dir ein **feuchtes, graublaues Tuch**; ihr bindet beide Tücher vor Mund und Nase (Lena hatte sie dabei, sie kennt den Nebel).
+7. ~10:16: Der Nebel verschluckt Bäume, Boden und **Kompass**. Er steigt bis an die Kanzel. Ihr haltet die Luft an. Ein Bellen, weit weg, dann Stille.
+8. ~10:36: Der Nebel zieht weiter, der Wald tropft. Unten sitzt **Kompass**, wedelt und hat einen **kleinen lila Strickhandschuh** im Maul. Darauf mit gelbem Faden gestickt: **„MIA“**.
+9. Die Erinnerung kommt zurück: ihr Lachen, ihre Zöpfe. **Mia ist deine kleine Schwester**, und sie ist hier im Wald (Geheimnis G3 aufgedeckt). Auf dem Foto in deiner Erinnerung ist ihr Gesicht wieder zu sehen; das echte Foto bleibt verwischt.
+
+### Ort am Ende der Folge
+Hochsitz auf einer kleinen Lichtung, ca. 5 Minuten östlich vom Birken-Grab, Tag 2, ca. 10:38. Nasser, tropfender Wald, Restnebel am Boden. Du und Lena steht in der Kanzel, Kompass sitzt unten an der Leiter. In der Ferne steigt dünner Rauch über den Bäumen auf (→ Hütte, Folge 6).
+
+### Anwesende Figuren
+- **DU (07)**, in der Kanzel, den Handschuh in der rechten Hand, entschlossen
+- **LENA (03)**, in der Kanzel, Bogen in der rechten Hand, besorgt; sie fragt noch nicht nach Mia
+- **KOMPASS**, unten am Hochsitz, nass, wedelt; war **im Nebel** (ob er etwas vergessen hat, ist offen)
+- **MIA (01)**, nur in deiner Erinnerung
+
+### Gegenstände (Inventar)
+| Gegenstand | Zustand |
+|---|---|
+| roter Rucksack (deiner) | auf dem Rücken |
+| zweiter roter Rucksack | **liegt am Birken-Grab**, Inhalt unbekannt |
+| Foto (du + Mia, ihr Gesicht verwischt) | in der Bauchtasche des Hoodies |
+| **Handschuh „MIA“** (lila, Strick, gelbe Stickerei, nass) | in deiner Hand |
+| **Tuch** (graublau, feucht, von Lena) | um deinen Hals (runtergezogen); Lena hat ihr eigenes |
+| Wasserflasche | voll |
+| Feuerzeug (grün), Seil | im Rucksack |
+| Handy | kaputt |
+| Armband „07“ | links, darüber der Verband |
+
+### Verletzungen und Zustand
+- **DU:** linker Unterarm verbunden (Hoodie-Stoff + Kordel), stark durchgeblutet und erdig (`bandage: true, bandageBlood: 0.8`). Saum eingerissen (`torn: true`), eine Kordel fehlt (`cord: false`). Schmutz 0,65, Bart 0,25. Nass vom Nebel. Hast den Nebel NICHT eingeatmet.
+- **KOMPASS:** nass; ist zum Hochsitz zurückgelaufen und hat dabei kaum noch gehumpelt → **ab Folge 6 humpelt er nicht mehr** (laut Bibel).
+- **LENA:** unverletzt, Klebeband-Armband, Bogen und Köcher.
+
+### Bekannte Geheimnisse (was DU weißt)
+- Der **Nebel löscht Erinnerungen**. LUMEN setzt ihn in „Phasen“ ein (Phase zwei = Nebel). Deshalb fehlen dir drei Tage.
+- Lena kennt den Nebel und hat Tücher dabei – sie war schon öfter darin oder davor.
+- **Mia, deine kleine Schwester, ist im Wald.** Kompass hat irgendwo ihren Handschuh gefunden.
+
+### Offene Fragen
+- Wo hat Kompass den Handschuh gefunden? Führt er euch zu Mia? (Folge 6: Kompass führt euch zu einer Hütte)
+- Hat Kompass durch den Nebel etwas vergessen?
+- Warum ist Mia hier, und seit wann?
+- Was ist im zweiten Rucksack am Grab?
+
+### Letzter Cliffhanger
+Kompass bringt den Handschuh „MIA“. Erinnerung: Mia ist deine kleine Schwester, sie ist in diesem Wald. Endkarte „WO IST MIA?“ / „HAT KOMPASS AUCH VERGESSEN?“, Rauch in der Ferne.
+
+### So MUSS Folge 6 beginnen
+- **Unmittelbar danach** (Tag 2, ~10:39, am Hochsitz): Du kletterst hinunter, Kompass begrüßt dich (er erkennt dich, also hat er nicht vergessen – oder du entscheidest es bewusst anders und hältst es hier fest).
+- Lena fragt: „Wer ist Mia?“ – du erzählst von deiner Schwester.
+- Plan „Die Hütte“: Erinnerungsfetzen (Mia verschwand vor einem Jahr; der gelbe Hoodie war ihr Geschenk). Kompass führt euch dem Rauch nach zu einer Hütte. Bruno, der Förster (ca. 65, grauer Schnurrbart, Hut, rot-schwarz kariertes Hemd, Hosenträger, Petroleumlaterne), gibt euch Suppe und versorgt deinen Arm (→ neuer, sauberer Verband, Kontinuität anpassen!). Er behauptet, keine Mia zu kennen. Cliffhanger: Plan an der Wand, „01: MIA“ rot eingekreist, „07: Bruder – WIEDER DA“.
+- Bruno braucht ein Figurenblatt (`bruno.png`) und eine feste Stimme (älterer deutscher Mann) – beides in der Serienbibel festhalten.
+- Handschuh und Foto bleiben bei dir; das Tuch kann als Halstuch weiter getragen werden.
+
+---
+
 ## STAND NACH FOLGE 4 – „Das Grab“ (fertig produziert: `folge_04/grenzwald_folge_04.mp4`, 85,4 s)
 
 ### Was ist passiert?
