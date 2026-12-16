@@ -29,7 +29,7 @@ async function openPage() {
   const page = await browser.newPage({ viewport: { width: 400, height: 600 } });
   page.on('console', (m) => { if (m.type() === 'error' || m.type() === 'warning') console.log('[page]', m.text()); });
   page.on('pageerror', (e) => console.log('[pageerror]', e.message));
-  await page.goto(`http://localhost:${port}/player.html?ep=${ep}`);
+  await page.goto(`http://localhost:${port}/player.html?ep=${ep}${opt('q', '')}`);
   page.setDefaultTimeout(600000);
   await page.waitForFunction(() => window.ready || window.initError, null, { timeout: 120000 });
   const err = await page.evaluate(() => window.initError); if (err) throw new Error(err);
@@ -41,6 +41,13 @@ if (opt('photo', null)) {
   const data = await page.evaluate(() => window.mod.photoPNG());
   fs.writeFileSync(opt('photo'), Buffer.from(data.split(',')[1], 'base64'));
   console.log('foto ->', opt('photo')); await browser.close(); server.close(); process.exit(0);
+}
+
+if (opt('sheet', null)) {
+  const page = await openPage();
+  const data = await page.evaluate(() => window.mod.renderSheet());
+  fs.writeFileSync(opt('sheet'), Buffer.from(data.split(',')[1], 'base64'));
+  console.log('sheet ->', opt('sheet')); await browser.close(); server.close(); process.exit(0);
 }
 
 if (opt('cover', null)) {

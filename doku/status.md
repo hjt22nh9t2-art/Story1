@@ -1,5 +1,15 @@
 # Status – MACHT & FALL
 
+## Folge 1 (2D-Fassung): Napoleon – fertig produziert und geprüft
+- Datei: `folge_01_2d/folge_01_2d.mp4` (1080×1920, 30 fps, H.264, AAC, 123,5 s). Komplett 2D-Cartoon (Cut-out-Rig, Cel-Shading), ohne 3D.
+- Begleitdateien: Cover `folge_01_2d/cover.png`, Character-Sheet `folge_01_2d/character_sheet.png`, Stil `folge_01_2d/stilbibel_2d.md`. Skript und Quellen wie in der 3D-Fassung (`folge_01/skript.md`).
+- Bauen: `node render.mjs folge_01_2d --workers 3` (ca. 3 min), danach `python3 folge_01_2d/mix.py` und `bash folge_01_2d/export.sh`.
+- Qualitätskontrolle:
+  - Kontaktabzüge mit 1 Bild/s durchgesehen. Gefunden und behoben wurden: Bildausschnitt Brienne, Pin Korsika, Zoom auf der Russland-Karte, Pins im Atlantik, Bildausschnitt Gesetzbuch.
+  - Helligkeitsscan aller 3.705 Bilder: keine einzelnen Ausreißer-Bilder, keine Schwarzbilder.
+  - Stimme liegt bei 0,353 s (Soll 0,35 s).
+  - Lautheit −13,8 LUFS, Peak −1,4 dBFS.
+
 ## Folge 1: Napoleon – fertig produziert und geprüft
 - Datei: `folge_01/folge_01.mp4` (1080×1920, 30 fps, H.264 CRF 18, AAC 192 kbit/s, 123,5 s)
 - Cover: `folge_01/cover.png`, Caption: `folge_01/beschreibung.txt`, Skript mit Quellen: `folge_01/skript.md`
