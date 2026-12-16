@@ -6,3 +6,10 @@ __pycache__/
 serie/teil_*/roh/video_stumm.mp4
 serie/teil_*/roh/master.wav
 serie/teil_*/roh/final.mp4
+doku/node_modules/
+doku/*/roh/seg/
+doku/*/roh/stills/
+doku/*/roh/*.log
+doku/*/roh/*.wav
+doku/*/roh/video_stumm.mp4
+doku/test/

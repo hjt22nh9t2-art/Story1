@@ -1,0 +1,1 @@
+{"name":"macht-und-fall","private":true,"type":"module","dependencies":{"@fontsource/anton":"^5.3.0","@fontsource/montserrat":"^5.3.0","@fontsource/oswald":"^5.2.0","three":"0.170.0","world-atlas":"^2.0.2","topojson-client":"^3.1.0","d3-geo":"^3.1.1"}}
