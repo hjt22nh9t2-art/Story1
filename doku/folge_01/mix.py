@@ -218,7 +218,8 @@ v = v.astype(np.float32) / 32768.0
 if v.ndim > 1: v = v.mean(axis=1)
 if sr0 != SR: v = signal.resample_poly(v, SR, sr0).astype(np.float32)
 v = hp(v, 75)
-voice = np.zeros(N, np.float32); s0 = secs(0.0); voice[s0:s0 + len(v)] = v[: N - s0]
+START = json.load(open(os.path.join(HERE, 'timing.json')))['start']
+voice = np.zeros(N, np.float32); s0 = secs(START); voice[s0:s0 + len(v)] = v[: N - s0]
 # sanfte Kompression
 env = np.sqrt(signal.lfilter([0.003], [1, -0.997], voice ** 2)) + 1e-5
 voice *= np.clip((env / 0.08) ** -0.3, 0.6, 2.2)

@@ -1,6 +1,6 @@
 # Status – MACHT & FALL
 
-## Folge 1: Napoleon – fertig produziert
+## Folge 1: Napoleon – fertig produziert und geprüft
 - Datei: `folge_01/folge_01.mp4` (1080×1920, 30 fps, H.264 CRF 18, AAC 192 kbit/s, 123,5 s)
 - Cover: `folge_01/cover.png`, Caption: `folge_01/beschreibung.txt`, Skript mit Quellen: `folge_01/skript.md`
 
@@ -23,3 +23,9 @@ Vorschau im Browser: `player.html?ep=folge_01` (statisch ausliefern, z. B. `npx 
 
 ## Nächste Folge
 Neuen Ordner `folge_02/` anlegen, `episode.js` und `stimme.py` aus Folge 1 als Vorlage nehmen. Die Sets in `assets/sets.js` und die Karte in `assets/map.js` lassen sich wiederverwenden.
+
+## Qualitätskontrolle Folge 1 (Endfassung)
+- Kontaktabzug alle 2 s geprüft und Helligkeit Bild für Bild gemessen: ein fehlerhaftes Bild bei 116,0 s (3D-Objekt mit Skalierung 0) gefunden, behoben und neu gerendert.
+- Synchronität: Die Stimme liegt im Endmix bei 0,353 s, Soll 0,35 s (per Kreuzkorrelation gemessen). Die Untertitel kommen aus den Wort-Zeitstempeln derselben Aufnahme.
+- Lautheit: −13,8 LUFS integriert, True Peak ca. −1,2 dBTP. Die Musik liegt im Schnitt etwa 17 dB unter der Stimme.
+- Technik: 1080×1920, 30 fps, 3.705 Bilder, 123,5 s, H.264 und AAC.

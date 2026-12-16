@@ -398,9 +398,9 @@ const shots = [
       return { exposure: 0.85, bloom: 0.6, bloomTh: 0.8, warm: 0.5 };
     }, over(t) { drawStat(E.ctx, t, { a: 110.45, b: 113.05, value: '3 – 6 MIO.', label: 'Tote in den Napoleonischen Kriegen', source: 'Schätzungen für 1803 – 1815', y: 600, color: '#f2f2f2' }); } },
   { a: 113.1, b: END, place: 'MYTHOS · GRÖSSE', run(t, l) {
-      const s = S.stud; only(s.scene, P.napG); const n = P.napG; props.ruler.visible = true; props.hline.visible = l > 2.9;
+      const s = S.stud; only(s.scene, P.napG); const n = P.napG; props.ruler.visible = true; props.hline.visible = l > 2.93;
       n.setHat(null); n.root.position.set(0.05, 0, -0.35); idle(n, t); handInVest(n); n.expr(l > 1.2 ? 'smile' : 'frown', l > 1.2 ? 0.3 : -0.6); n.look(l > 1.2 ? -0.5 : 0, 0);
-      props.hline.scale.x = smooth(2.9, 3.4, l);
+      props.hline.scale.x = Math.max(0.01, smooth(2.9, 3.4, l));
       const k = easeInOut(l / 6.5);
       placeCamera(E.camera, v3(lerp(0.2, -0.1, k), 1.25, lerp(4.6, 4.0, k)), v3(-0.25, 1.05, -0.4), 40, t, 0.25);
       return { exposure: 1.05, flash: Math.max(0, 1 - l / 0.2) * 0.4 };

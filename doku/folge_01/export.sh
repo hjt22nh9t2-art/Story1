@@ -11,4 +11,4 @@ ffmpeg -y -hide_banner -loglevel error -i roh/video_stumm.mp4 -i roh/master.wav 
   -map 0:v -map 1:a -vf "noise=c0s=2:c0f=t,format=yuv420p" \
   -c:v libx264 -preset slow -crf 18 -profile:v high -r 30 \
   -c:a aac -b:a 192k -ar 48000 -movflags +faststart -t $D folge_01.mp4
-ffmpeg -hide_banner -i folge_01.mp4 -af ebur128=peak=true -f null - 2>&1 | grep -E "I:|Peak:" || true
+ffmpeg -hide_banner -nostats -i folge_01.mp4 -af ebur128=peak=true -f null - 2>&1 | grep -A12 Summary | grep -E "I:|Peak:" || true

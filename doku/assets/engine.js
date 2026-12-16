@@ -84,7 +84,7 @@ export function createEngine() {
 export function rrect(ctx, x, y, w, h, r) { ctx.beginPath(); ctx.roundRect(x, y, w, h, r); }
 const ease = (x) => 1 - Math.pow(1 - Math.min(1, Math.max(0, x)), 3);
 const back = (x) => { x = Math.min(1, Math.max(0, x)); const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
-function inOut(t, a, b, fi = 0.25, fo = 0.2) { if (t < a || t > b) return 0; return Math.min(1, (t - a) / fi, (b - t) / fo); }
+function inOut(t, a, b, fi = 0.25, fo = 0.2) { if (t < a || t > b) return 0; const k = Math.min(1, (t - a) / fi, (b - t) / fo); return k < 0.003 ? 0 : k; }
 
 // ---------------- Untertitel (max. 3 Wörter, aktives Wort hervorgehoben, Schlüsselwörter gold)
 export function buildChunks(words, maxWords = 3, maxChars = 17) {
