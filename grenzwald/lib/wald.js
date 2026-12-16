@@ -638,3 +638,23 @@ export function glove(ctx, x, y, s, rot = 0, o = {}) {
 }
 // Wassertropfen (t = Fallphase 0..1)
 export function drop(ctx, x, y, s = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); blob(ctx, [[0, -26], [12, 2], [0, 16], [-12, 2]]); fillStroke(ctx, '#cfe6f2', 3); ctx.restore(); }
+// LUMEN-Tor im Zaun (Finale Folge 5). Ursprung Mitte unten. o.open 0..1 (Flügel fährt nach rechts), o.ok = Leser grün
+export function gate(ctx, x, gy, s = 1, o = {}) {
+  ctx.save(); ctx.translate(x, gy); ctx.scale(s, s);
+  const op = o.open || 0, Wg = 640, Hg = 1150;
+  if (op > 0) { const g = ctx.createLinearGradient(0, -Hg, 0, 0); g.addColorStop(0, 'rgba(255,240,190,0.9)'); g.addColorStop(1, 'rgba(255,230,160,0.6)'); ctx.fillStyle = g; ctx.fillRect(-Wg / 2, -Hg, Wg * op, Hg); }
+  ctx.save(); ctx.translate(Wg * op, 0);
+  ctx.beginPath(); ctx.rect(-Wg / 2, -Hg, Wg, Hg); ctx.fillStyle = 'rgba(60,66,70,0.25)'; ctx.fill(); ctx.lineWidth = 22; ctx.strokeStyle = LINE; ctx.stroke(); ctx.lineWidth = 12; ctx.strokeStyle = '#7d848a'; ctx.stroke();
+  ctx.save(); ctx.beginPath(); ctx.rect(-Wg / 2, -Hg, Wg, Hg); ctx.clip(); ctx.strokeStyle = 'rgba(40,44,48,0.65)'; ctx.lineWidth = 3;
+  for (let i = -20; i < 20; i++) { ctx.beginPath(); ctx.moveTo(-Wg / 2 + i * 60, 0); ctx.lineTo(-Wg / 2 + i * 60 + Hg, -Hg); ctx.moveTo(-Wg / 2 + i * 60, -Hg); ctx.lineTo(-Wg / 2 + i * 60 + Hg, 0); ctx.stroke(); } ctx.restore();
+  tube(ctx, [[-Wg / 2, -Hg / 2], [Wg / 2, -Hg / 2]], 18, '#7d848a', 5);
+  ctx.beginPath(); ctx.roundRect(-150, -Hg * 0.78, 300, 150, 12); fillStroke(ctx, '#f1f0ea', 6); lumenLogo(ctx, -80, -Hg * 0.78 + 75, 46, { lw: 4 });
+  ctx.fillStyle = LINE; ctx.font = '400 54px Anton'; ctx.textAlign = 'left'; ctx.textBaseline = 'middle'; ctx.fillText('LUMEN', -20, -Hg * 0.78 + 75);
+  ctx.restore();
+  for (const px of [-Wg / 2 - 40, Wg / 2 + 40]) { ctx.beginPath(); ctx.rect(px - 34, -Hg - 120, 68, Hg + 120); fillStroke(ctx, '#5e6468', 6); }
+  for (let i = 0; i < 4; i++) { ctx.beginPath(); ctx.moveTo(-Wg / 2 - 40, -Hg - 120 + i * 26); ctx.lineTo(Wg / 2 + 40, -Hg - 120 + i * 26); ctx.lineWidth = 3; ctx.strokeStyle = '#3a3e42'; ctx.stroke(); }
+  // Kartenleser am linken Pfosten
+  ctx.beginPath(); ctx.roundRect(-Wg / 2 - 80, -620, 80, 130, 12); fillStroke(ctx, '#2e3134', 6);
+  const lc = o.ok ? '#3ad16a' : '#ff3a2a'; ellipse(ctx, -Wg / 2 - 40, -585, 16, 16); fillStroke(ctx, lc, 4); glow(ctx, -Wg / 2 - 40, -585, 90, o.ok ? 'rgba(60,220,110,0.5)' : 'rgba(255,50,40,0.45)');
+  ctx.restore();
+}

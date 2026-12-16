@@ -316,7 +316,7 @@ export function drawFigure(ctx, o = {}) {
       ctx.beginPath(); ctx.moveTo(e1[0] + dx * 0.44 - 18, e1[1] + dy * 0.44); ctx.lineTo(e1[0] + dx * 0.44 + 18, e1[1] + dy * 0.44); ctx.lineWidth = 5; ctx.strokeStyle = '#ffffff'; ctx.stroke(); }
     if (isLeft && o.wound && !o.bandage) { ctx.strokeStyle = '#b3262a'; ctx.lineWidth = 6; ctx.lineCap = 'round'; for (let k = 0; k < 3; k++) { ctx.beginPath(); ctx.moveTo(e1[0] + dx * (0.3 + k * 0.1) - 16, e1[1] + dy * (0.3 + k * 0.1) - 6); ctx.lineTo(e1[0] + dx * (0.36 + k * 0.1) + 16, e1[1] + dy * (0.36 + k * 0.1) + 6); ctx.stroke(); } }
     if (isLeft && o.band) { tube(ctx, [[hnd[0] - dx / L * 20, hnd[1] - dy / L * 20], [hnd[0] - dx / L * 4, hnd[1] - dy / L * 4]], 52, o.bandCol || C.tape || BAND.col, lw); if (o.bandGlow) { ctx.save(); ctx.globalAlpha = o.bandGlow; tube(ctx, [[hnd[0] - dx / L * 20, hnd[1] - dy / L * 20], [hnd[0] - dx / L * 4, hnd[1] - dy / L * 4]], 52, '#ffe9a0', 0); ctx.restore(); } }
-    ellipse(ctx, hnd[0] + dx / L * 6, hnd[1] + dy / L * 6, 22, 22); fillStroke(ctx, C.skin, lw);
+    ellipse(ctx, hnd[0] + dx / L * 6, hnd[1] + dy / L * 6, 22, 22); fillStroke(ctx, (isLeft && o.gloveL) || C.skin, lw);
     if (o.holding && o.holding[s > 0 ? 'R' : 'L']) { ctx.save(); ctx.translate(hnd[0] + dx / L * 8, hnd[1] + dy / L * 8); o.holding[s > 0 ? 'R' : 'L'](ctx, Math.atan2(dy, dx)); ctx.restore(); }
     return hnd;
   };
@@ -359,7 +359,7 @@ export function drawFigure(ctx, o = {}) {
   if (!C.old && view !== 'back') { blob(ctx, [[-72, shY + 14], [-60, shY - 22], [0, shY - 6], [60, shY - 22], [72, shY + 14], [0, shY + 34]]); fillStroke(ctx, C.topSh, lw); }
   const hd = o.head || {};
   ctx.save(); ctx.translate((sideV ? 14 : 0) + (hd.dx || 0), shY - 108 + (hd.dy || 0)); ctx.scale(0.98, 0.98);
-  drawHead(ctx, Object.assign({ char: C, view, lw: lw / 0.98 }, hd));
+  drawHead(ctx, Object.assign({ char: o.headChar || C, view, lw: lw / 0.98 }, hd)); // headChar: anderer Kopf auf dem Körper (Mia im Wächter-Overall)
   ctx.restore();
   if (view === 'back' && !C.old) { blob(ctx, [[-66, shY + 10], [-56, shY - 14], [0, shY - 4], [56, shY - 14], [66, shY + 10], [0, shY + 22]]); fillStroke(ctx, C.topSh, lw); }
   if (o.pack && view === 'back') packBody(ctx, 0, shY + 40, 1, lw);

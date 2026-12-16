@@ -36,16 +36,16 @@ export function floorClose(ctx, seed = 1, B = { x0: -1400, y0: -1800, x1: 1400, 
 // Hand + Ärmel (Nahaufnahme), Arm kommt von unten (rot dreht). o.band: Armband, o.flip, o.open (gespreizte Finger)
 export function hand(ctx, x, y, s, o = {}) {
   ctx.save(); ctx.translate(x, y); ctx.rotate(o.rot || 0); ctx.scale(s * (o.flip ? -1 : 1), s);
-  tube(ctx, [[0, 520], [0, 120]], 150, HERO.top, 6); tube(ctx, [[0, 140], [0, 95]], 148, HERO.topSh, 6);
+  tube(ctx, [[0, 520], [0, 120]], 150, o.sleeve || HERO.top, 6); tube(ctx, [[0, 140], [0, 95]], 148, o.sleeveSh || HERO.topSh, 6);
   if (o.wound) { ctx.strokeStyle = '#b3262a'; ctx.lineCap = 'round'; for (let k = 0; k < 3; k++) { const L = clamp(o.wound * 3 - k); if (L <= 0) continue; ctx.lineWidth = 12 - k * 2; ctx.beginPath(); ctx.moveTo(-60, 190 + k * 34); ctx.lineTo(-60 + 120 * L, 170 + k * 34); ctx.stroke(); }
     ctx.fillStyle = '#1c1812'; if (o.wound > 0.3) { blob(ctx, [[-70, 200], [-20, 186], [40, 176], [70, 184], [20, 204], [-40, 214]]); ctx.globalAlpha = 0.35; ctx.fill(); ctx.globalAlpha = 1; } }
   if (o.bandage) { ctx.beginPath(); ctx.rect(-78, 150, 156, 130); fillStroke(ctx, '#efe2b0', 6);
     if (o.bandageBlood) { ctx.fillStyle = `rgba(165,28,30,${0.85 * clamp(o.bandageBlood)})`; ellipse(ctx, -6, 214, 20 + 30 * o.bandageBlood, 14 + 22 * o.bandageBlood, 0.2); ctx.fill(); }
     ctx.beginPath(); ctx.moveTo(-82, 200); ctx.lineTo(82, 236); ctx.moveTo(-82, 236); ctx.lineTo(82, 200); ctx.lineWidth = 12; ctx.strokeStyle = LINE; ctx.stroke(); ctx.lineWidth = 7; ctx.strokeStyle = '#ffffff'; ctx.stroke(); }
   if (o.band) { ctx.beginPath(); ctx.roundRect(-62, 40, 124, 56, 14); fillStroke(ctx, BAND.col, 6); }
-  blob(ctx, [[-66, 70], [-74, -10], [-58, -80], [-14, -104], [44, -94], [70, -40], [66, 70]]); fillStroke(ctx, HERO.skin, 6);
-  ctx.strokeStyle = HERO.skinSh; ctx.lineWidth = 5; for (let i = 0; i < 3; i++) { ctx.beginPath(); ctx.moveTo(-44 + i * 30, -80); ctx.lineTo(-42 + i * 30, -46); ctx.stroke(); }
-  blob(ctx, [[60, 10], [100, -40], [118, -90], [96, -100], [70, -60], [50, -20]]); fillStroke(ctx, HERO.skin, 6);
+  blob(ctx, [[-66, 70], [-74, -10], [-58, -80], [-14, -104], [44, -94], [70, -40], [66, 70]]); fillStroke(ctx, o.skin || HERO.skin, 6);
+  ctx.strokeStyle = o.skinSh || HERO.skinSh; ctx.lineWidth = 5; for (let i = 0; i < 3; i++) { ctx.beginPath(); ctx.moveTo(-44 + i * 30, -80); ctx.lineTo(-42 + i * 30, -46); ctx.stroke(); }
+  blob(ctx, [[60, 10], [100, -40], [118, -90], [96, -100], [70, -60], [50, -20]]); fillStroke(ctx, o.skin || HERO.skin, 6);
   ctx.restore();
 }
 export function glitch(ctx, T, a) {

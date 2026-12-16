@@ -2,27 +2,31 @@
  "offset": 0.15,
  "pausen": [
   [
-   4.75,
+   4.3,
    0.3
   ],
   [
-   14.75,
+   8.55,
    3.6
   ],
   [
-   19.55,
-   1.9
-  ],
-  [
-   31.75,
+   15.4,
    4.4
   ],
   [
-   49.75,
-   1.2
+   18.5,
+   1.0
   ],
   [
-   61.7,
+   32.9,
+   0.5
+  ],
+  [
+   53.85,
+   2.7
+  ],
+  [
+   68.55,
    0.6
   ]
  ],
@@ -35,45 +39,44 @@
    "flag": 3
   },
   {
-   "datei": "roh/lena2_take.wav",
-   "woerter": "roh/asr_lena2.json",
+   "datei": "roh/lena3_take.wav",
+   "woerter": "roh/asr_lena3.json",
    "pause": 2,
-   "verzug": 0.15,
+   "verzug": 0.2,
    "flag": 3
   },
   {
-   "datei": "roh/lena3_take.wav",
-   "woerter": "roh/asr_lena3.json",
-   "pause": 3,
-   "verzug": 0.25,
+   "datei": "roh/mia1_take.wav",
+   "woerter": "roh/asr_mia1.json",
+   "pause": 5,
+   "verzug": 0.3,
    "flag": 3
   }
  ],
- "abspann": 5.5,
+ "abspann": 5.0,
  "ersetzen": {
-  "dass": "das",
-  "kann,": "kann.",
+  "alles,": "alles.",
   "Wand,": "Wand:",
-  "zu,": "zu.",
   "weiß": "weißt",
-  "zurück,": "zurück.",
-  "aber": "Aber",
-  "Bäume,": "Bäume.",
-  "Boden": "Boden.",
-  "und": "Und",
-  "tropft": "tropft.",
-  "steigt": "steigt.",
-  "an,": "an.",
-  "weg,": "weg.",
+  "Kompass,": "Kompass.",
   "Maul": "Maul:",
   "Darauf": "Darauf,",
   "gelben": "gelbem",
   "Faden": "Faden:",
+  "Mia.": "MIA.",
   "da,": "da.",
-  "Lachen,": "Lachen.",
   "Mia,": "Mia.",
-  "Schwester,": "Schwester.",
-  "hier": "hier.",
-  "Mia.": "MIA."
+  "hier,": "hier.",
+  "los,": "los.",
+  "Wächter,": "Wächter.",
+  "Hand": "Hand:",
+  "ab,": "ab.",
+  "Zöpfe,": "Zöpfe.",
+  "dir": "ihr",
+  "weint": "weint.",
+  "und": "Und",
+  "Sonne,": "Sonne.",
+  "Straße,": "Straße.",
+  "eins,": "eins:"
  }
 }

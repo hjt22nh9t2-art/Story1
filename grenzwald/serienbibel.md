@@ -7,6 +7,8 @@
 **Titel:** GRENZWALD
 **Untertitel / Hook-Satz:** „Du bist Nummer 7.“
 **Genre:** Survival-Mystery-Abenteuer. Spannung, Geheimnisse, Gefahr und Gefühl, aber kein Blut und kein Horror-Gore.
+**Umfang:** Die Serie umfasst **5 Folgen** und endet mit dem Finale in Folge 5 („Der Wächter“). Ursprünglich waren 20 Folgen geplant (siehe `episodenplan.md`).
+
 **Erzählweise:** Konsequent in der 2. Person („Du …“) und im Präsens. Kurze Sätze und klare Bilder. Jede Folge dauert 75–90 s (nie unter 60 s).
 
 **Grundidee:** Du wachst in einem riesigen, eingezäunten Wald auf. An deinem Handgelenk sitzt ein oranges Armband mit der Nummer 07, das sich nicht öffnen lässt. Dein Handy ist kaputt, und drei Tage fehlen in deinem Gedächtnis. Der Wald ist das geheime Versuchsgelände von **Projekt LUMEN**. Zwölf Menschen mit Nummern wurden hier ausgesetzt. Drohnen mit rotem Auge beobachten sie. Ein weißer Nebel löscht Erinnerungen, und maskierte Wächter kontrollieren alles.
@@ -25,12 +27,13 @@
 - **Kamera:** Wechsel aus Nahaufnahme (Gesicht, Hände, Gegenstände), Halbtotale, Totale und Rückansicht. Langsame Fahrten, harte Schnitte bei Schreckmomenten.
 - **Untertitel:** Montserrat 900, Großbuchstaben, weiß mit schwarzer Kontur, Schlüsselwörter gelb (`#ffd21f`). Drohnen- und LUMEN-Stimmen rot (`#ff6b5b`), andere Figuren hellblau. Max. 3 Wörter pro Einblendung, y ≈ 1400 px.
 - **Kopfzeile:** „GRENZWALD · FOLGE X“ (0–3 s). Danach oben eine dezente Pille mit Ort und Uhrzeit, z. B. „TAG 1 · 06:12“.
-- **Abspann:** „FOLGE X+1 KOMMT“ + Frage an die Zuschauer + „Folgen, um nichts zu verpassen“.
+- **Abspann:** „FOLGE X+1 KOMMT“ (im Finale: „GRENZWALD · ENDE“) + Frage an die Zuschauer + „Folgen, um nichts zu verpassen“.
 
 ## 3. Stimme (nie wechseln)
 - **Erzähler:** Speko `audio.synthesize` → Cartesia `sonic-3.5`, Stimme **„Sebastian – Orator“** (Voice-ID `b7187e84-fe22-4344-ba4a-bc013fcb533e`), `speed 0.9`, `language de`. Der ganze Erzähltext wird in EINEM Take erzeugt.
 - **Drohnen / LUMEN-Lautsprecher:** Soniox „Daniel“ (`tts-rt-v1`), im Mix verfremdet (Bandpass, Ringmodulation, Hall). Untertitel rot.
 - **Lena** (ab Folge 3, fest, nie wechseln): Speko `audio.synthesize` → Cartesia `sonic-3.5`, Stimme **„Alina“** (Voice-ID `38aabb6a-f52b-4fb0-a3d1-988518f4dc06`), `speed 0.85`, `language de`. Eigene Takes pro Szene, im Mix natürlich mit leichtem Waldhall. Untertitel hellblau.
+- **Mia** (nur Folge 5): Speko `audio.synthesize` → Soniox, Stimme **„Nina“**, Modell `tts-rt-v1`. Untertitel hellblau. Im Mix mit sanftem Hall.
 - Wortzeiten kommen aus Speko `audio.transcribe` (`word_timestamps`). Die Schnitte stehen in `folge_XX/schnitt.json`, gebaut wird mit `werkzeug/timing.py`.
 
 ## 4. Figuren (Referenz: `charaktere.png`)
@@ -56,13 +59,13 @@ Ca. 65, grauer Schnurrbart, Hut mit Krempe, rot-schwarz kariertes Hemd, Hosentr�
 
 ### DIE WÄCHTER
 Referenz: `waechter.png`. Code: `GUARD` in `lib/hero.js`, Leuchtstab `glowStick` in `lib/wald.js`.
-Graue Overalls, glatte weiße Masken ohne Gesicht, Leuchtstäbe. Man sieht nie ein Gesicht (außer bei der Enthüllung in Folge 19).
+Graue Overalls, glatte weiße Masken ohne Gesicht, Leuchtstäbe. Man sieht nie ein Gesicht (außer bei der Enthüllung im Finale: der kleine Wächter am Tor ist Mia).
 
 ### DIE DROHNEN
 Schwarze Quadrokopter mit EINEM roten Auge und dem LUMEN-Logo. Sie summen und scannen mit einem roten Lichtkegel.
 
-### MIA – „Nummer 01“ (Fotos ab Folge 4, live ab Folge 19)
-Deine Schwester, 17, rotbraune Zöpfe (gelbe Haargummis), gelbes Haarband, grüne Augen, lila Jacke. Referenz: `mia.png`. Auf dem Foto aus dem Grab (Folge 4) ist ihr Gesicht weggerieben. Der gelbe Hoodie ist ein Geschenk von ihr (Enthüllung Folge 6).
+### MIA – „Nummer 01“ (Foto in Folge 4, live im Finale Folge 5)
+Deine Schwester, 17, rotbraune Zöpfe (gelbe Haargummis), gelbes Haarband, grüne Augen, lila Jacke. Referenz: `mia.png`. Auf dem Foto aus dem Grab (Folge 4) ist ihr Gesicht weggerieben. Im Finale (Folge 5) steht sie als kleiner Wächter (grauer Overall, Maske, ein lila Handschuh links) am Zauntor, ohne Erinnerung. Der Handschuh „MIA“ weckt sie: „Großer… Bruder?“
 
 ### Weitere Nummern
 02 (unbekannt), 04–06 (Armbänder im verlassenen Lager, Folge 3), **08 Tobi** (16, nervös, Brille, blaue Mütze, ab Folge 12), **11 Frau Okafor** (Krankenschwester, ruhig, ab Folge 12), 09/10/12 offen für Staffel 2.
@@ -75,16 +78,17 @@ Deine Schwester, 17, rotbraune Zöpfe (gelbe Haargummis), gelbes Haarband, grün
 - **Countdown auf dem Armband** (ab Folge 16)
 
 ## 6. Geheimnisse und wann sie aufgedeckt werden
+> Die Serie endet mit Folge 5. Aufgedeckt wurden G2, G3, G4 und G8. G1, G5, G6, G7 und G9 bleiben ungelöst (geplant für Folgen, die nicht produziert werden).
 | # | Geheimnis | angedeutet | aufgedeckt |
 |---|---|---|---|
 | G1 | Du warst schon einmal hier, die Baum-Nachricht stammt von dir. | F1 | F9 (Video auf dem Handy) |
 | G2 | Der Nebel löscht Erinnerungen. Daher fehlen dir 3 Tage. | F4 | F5 |
-| G3 | Mia, deine Schwester, ist im Wald. | F4 (Foto) | F5/F6 |
-| G4 | Du bist FREIWILLIG gekommen, um Mia zu suchen. | F6 | F9 |
+| G3 | Mia, deine Schwester, ist im Wald. | F4 (Foto) | F5 (Finale) |
+| G4 | Du bist FREIWILLIG gekommen, um Mia zu suchen. | F5 | F5 (Finale) |
 | G5 | Lena war Wächterin (Kommandantin Haller), bis der Nebel ihr Gedächtnis nahm. | F7 | F11 |
 | G6 | Bruno ist Dr. Bruno Voss, Gründer von LUMEN. | F6 | F14 |
 | G7 | Du hast schon 3 „Resets“ hinter dir. Du kommst immer wieder. | F12 | F18 |
-| G8 | Die Anführerin der Wächter ist Mia, ohne Erinnerung. | F17 | F19 |
+| G8 | Ein Wächter ist Mia, ohne Erinnerung. | F5 | F5 (Finale) |
 | G9 | LUMEN will den Nebel als „Vergessen auf Knopfdruck“ verkaufen. | F10 | F17 |
 
 ## 7. Kontinuitäts-Regeln

@@ -1,5 +1,5 @@
 """Tonmischung GRENZWALD Folge 5 – Erzähler + Musik + Atmosphären + Geräusche.
-Aufruf: python3 folge_03/mix.py  ->  folge_03/roh/mix.wav
+Aufruf: python3 folge_05/mix.py  ->  folge_05/roh/mix.wav  (FINALE)
 """
 import json, sys, os
 import numpy as np
@@ -67,72 +67,92 @@ voice = comp(voice, -19)
 b, a = signal.iirpeak(3000 / (SR / 2), 1.2); voice = voice + 0.18 * signal.lfilter(b, a, voice)
 put(sfx.reverb(voice, 0.5, 0.06, seed=21, damp=6000), 0)
 
-# Nebenstimme: Lena (natürlich, Waldhall, leicht von rechts)
+# Nebenstimmen: Lena (Waldhall, leicht rechts), Mia (sanfter Hall, leicht links)
 for nb in TIM['neben']:
     dv = comp(sfx.hp(load(nb['datei']), 100), -19)
-    put(sfx.reverb(dv, 0.7, 0.12, seed=31, damp=5000), nb['start'], 0, p=0.12)
+    if 'mia' in nb['datei']:
+        put(sfx.reverb(dv, 1.1, 0.16, seed=33, damp=4500), nb['start'], 0.5, p=-0.1)
+    else:
+        put(sfx.reverb(dv, 0.7, 0.12, seed=31, damp=5000), nb['start'], 0, p=0.12)
     voice[secs(nb['start']):secs(nb['start']) + len(dv)] += dv[: max(0, N - secs(nb['start']))]  # fürs Ducking
 
 # ---------------------------------------------------------------- Atmosphären
-sir = WS.siren(3.2, seed=501)
-region(sir * sfx.smooth_env(len(sir), [(0, 1.0), (1.5, 0.8), (3.2, 0.0)])[:, None], 0, 3.2, -26, fade=0.05)
-region(WS.forest_amb(45.0, seed=502, birds=0.1), 2.6, 44.9, -38, fade=0.6)
-fogw = sfx.lp(sfx.wind(32.0, seed=503, gust=0.3), 700)
-region(fogw, 9.0, 41.0, -36, fade=2.0)
-region(sfx.lp(sfx.wind(17.0, seed=504, gust=0.2), 400), 44.7, 61.6, -30, fade=0.6)   # dumpfe Nebelstille
-region(sfx.drone(17.0, root=43.65, seed=505, dark=1.0), 44.7, 61.6, -36, fade=1.0)
-region(WS.forest_amb(22.0, seed=506, birds=0.4), 61.3, 82.95, -36, fade=1.2)
-region(WS.forest_amb(6.0, seed=507, birds=0.1), 82.95, D, -40, fade=0.4)
+sir = WS.siren(3.0, seed=601)
+region(sir * sfx.smooth_env(len(sir), [(0, 0.9), (1.4, 0.6), (3.0, 0.0)])[:, None], 0, 3.0, -28, fade=0.05)
+region(WS.forest_amb(26.0, seed=602, birds=0.15), 1.2, 25.0, -38, fade=0.6)
+region(sfx.lp(sfx.wind(22.0, seed=603, gust=0.4), 700), 4.6, 26.0, -34, fade=2.0)       # Nebelwand
+region(sfx.lp(sfx.wind(5.0, seed=604, gust=0.1), 300), 23.9, 28.4, -32, fade=0.4)       # Whiteout: dumpfe Stille
+region(WS.forest_amb(18.0, seed=605, birds=0.25), 28.0, 45.9, -38, fade=1.0)
+region(WS.forest_amb(30.0, seed=606, birds=0.1), 45.6, 75.3, -38, fade=0.6)             # Zaun
+region(sfx.lp(sfx.wind(30.0, seed=607, gust=0.2), 900), 45.6, 75.3, -38, fade=1.0)
+region(WS.stick_hum(9.0, seed=608), 48.8, 57.6, -40, fade=0.8)                           # Wächterstab
+region(WS.forest_amb(16.0, seed=609, birds=0.8), 74.9, D, -34, fade=1.2)                # draußen
+region(sfx.wind(16.0, seed=610, gust=0.3), 74.9, D, -40, fade=1.5)
 
 # ---------------------------------------------------------------- Geräusche
-put(S.hit(), 0.25, -22)
-for k in range(3): put(WS.click(500 + k, 2600), 0.6 + k * 0.85, -26)
-put(sfx.sting(2.6, seed=51), 2.6, -26); put(sfx.heartbeat(92, 2.6), 2.7, -24)
-put(sfx.fabric(0.8, 81), 5.6, -26)
-put(sfx.reverse_whoosh(1.6, 82), 9.8, -30)
-put(sfx.sub_hit(2.0, 46), 11.45, -20); put(S.hit(), 11.45, -26)
-put(S.hit(), 15.53, -30)
-put(WS.glitch(0.5, 83), 20.2, -26); put(sfx.sub_hit(1.4, 50), 20.2, -26)
-put(sfx.sting(2.0, seed=52), 22.85, -26)
-put(sfx.whoosh_riser(0.6), 23.2, -30)
-for k in range(12): put(sfx.footstep('gras', 140 + k), 25.6 + k * 0.2, -24, p=0.15 * (-1) ** k)
-region(WS.pant(2.4, 510, 7.0), 25.55, 27.95, -30)
-for k in range(8): put(sfx.lp(sfx.footstep('wood', 150 + k), 1200) * 2.0, 28.3 + k * 0.42, -26, p=0.1)
-put(sfx.creak(1.0, seed=84, pitch=1.2, rough=0.6), 30.9, -26); put(sfx.creak(0.8, seed=85, pitch=1.0, rough=0.7), 31.4, -30)
-put(WS.whine(1.4, 511, 1050, 1.0), 32.3, -20, p=-0.1); put(WS.whine(0.8, 512, 950, 1.0), 33.7, -24, p=-0.1)
-put(sfx.fabric(0.5, 86), 36.1, -22); put(S.hit(), 36.1, -28)
-put(sfx.drip(87), 42.9, -26); put(sfx.drip(88), 43.4, -28); put(sfx.fabric(0.6, 89), 42.3, -28)
-put(sfx.whoosh_riser(1.6, 90), 43.3, -24)
-put(sfx.sub_hit(2.4, 42), 44.75, -18); put(S.hit(), 44.75, -24)
-put(sfx.reverse_whoosh(1.0, 91), 48.2, -32)
-put(sfx.heartbeat(110, 4.0), 52.0, -22)
-put(sfx.lp(WS.bark(513, 480), 900) * 1.5, 57.25, -26, p=0.4); put(sfx.reverb(sfx.lp(WS.bark(514, 470), 700), 2.0, 0.7, seed=9), 57.7, -32, p=0.5)
-put(sfx.wind(2.0, seed=515, gust=0.8), 61.2, -32)
-for k in range(10): put(sfx.drip(520 + k), 63.5 + k * 0.32 + 0.1 * (k % 3), -24 - (k % 3) * 2, p=((k * 37) % 7 - 3) / 6)
-region(WS.pant(2.8, 516, 4.5), 64.6, 67.4, -32)
-put(WS.whine(0.4, 517, 1200, 0.0), 66.6, -30)
-put(S.hit(), 67.45, -28)
-put(sfx.sting(2.6, seed=53), 72.45, -22); put(sfx.glass_tone(3.5, 1180, 54), 72.45, -32)
-put(sfx.whoosh_riser(1.8, 92), 74.2, -26)
-put(sfx.glass_tone(4.0, 880, 55), 76.0, -30); put(S.pop(56, 600), 76.0, -32)
-put(S.hit(), 80.75, -28)
-put(S.hit(), 82.95, -22); put(sfx.sub_hit(2.0, 46), 82.95, -22)
+put(S.hit(), 0.2, -22)
+for k in range(2): put(WS.click(700 + k, 2600), 0.55 + k * 0.5, -26)
+put(sfx.sting(2.4, seed=61), 1.55, -26)
+put(sfx.reverse_whoosh(1.4, 62), 3.5, -28)
+put(sfx.sub_hit(2.2, 44), 4.85, -22); put(sfx.drone(4.0, root=43.65, seed=63, dark=1.0), 4.85, -32)
+put(sfx.whoosh_riser(1.2, 64), 7.0, -28)
+put(WS.glitch(0.5, 65), 12.75, -24); put(sfx.sub_hit(1.4, 50), 12.75, -26)
+put(S.hit(), 14.25, -26)
+for k in range(9): put(sfx.footstep('gras', 160 + k), 16.4 + k * 0.18, -24, p=0.15 * (-1) ** k)
+region(WS.pant(1.6, 611, 7.0), 16.35, 17.95, -30)
+for k in range(5): put(sfx.creak(0.35, seed=170 + k, pitch=1.3, rough=0.6), 17.2 + k * 0.17, -32)
+put(WS.whine(1.2, 612, 1000, 1.0), 18.2, -22, p=-0.1)
+put(sfx.reverse_whoosh(1.6, 66), 22.6, -26)
+put(sfx.sub_hit(2.6, 40), 23.95, -18); put(S.hit(), 23.95, -24)
+put(WS.whine(0.6, 613, 1150, 1.0), 25.0, -30)
+put(sfx.heartbeat(70, 2.2), 25.9, -26)
+for k in range(5): put(sfx.drip(620 + k), 28.6 + k * 0.4, -26 - (k % 2) * 3, p=((k * 37) % 7 - 3) / 6)
+put(WS.whine(0.7, 614, 1250, 0.0), 30.5, -28)
+put(sfx.fabric(0.5, 67), 32.0, -24)
+put(sfx.sting(2.6, seed=68), 37.05, -22); put(sfx.glass_tone(3.5, 1180, 69), 37.05, -30)
+put(sfx.whoosh_riser(1.0, 70), 36.8, -30)
+put(sfx.glass_tone(5.0, 880, 71), 38.0, -32); put(sfx.glass_tone(4.0, 1320, 72), 41.5, -34)
+put(sfx.page_turn(73, 0.6), 43.3, -30)
+put(WS.bark(615, 520), 45.85, -26, p=-0.1)
+for k in range(14): put(sfx.footstep('gras', 180 + k), 46.0 + k * 0.19, -25, p=0.15 * (-1) ** k)
+region(WS.pant(2.6, 616, 6.5), 46.0, 48.6, -32)
+put(sfx.sub_hit(1.8, 48), 48.85, -24); put(WS.metal(617, 300, 1.4, 0.3), 48.9, -36)
+put(S.hit(), 50.75, -30)
+put(sfx.fabric(0.5, 74), 54.2, -26)
+put(sfx.heartbeat(96, 3.0), 55.0, -24)
+put(sfx.whoosh_riser(0.8, 75), 57.2, -28); put(sfx.fabric(0.7, 76), 57.85, -24); put(S.hit(), 58.0, -24)
+put(sfx.sub_hit(2.0, 46), 58.55, -24)
+put(sfx.fabric(0.5, 77), 62.4, -26)
+put(sfx.glass_tone(4.5, 990, 78), 63.9, -30)
+put(S.pop(79, 700), 66.65, -34)
+put(WS.click(720, 1800), 69.4, -22); put(WS.click(721, 2400), 69.6, -24)
+put(sfx.glass_tone(0.8, 1760, 80), 69.65, -30)                                            # Leser: grün
+put(sfx.latch(81), 70.4, -22); put(WS.metal(618, 260, 1.8, 0.6), 70.5, -28)
+region(sfx.bp(sfx.noise(1.6, 82), 200, 1200), 70.6, 72.0, -34, fade=0.2, buf=mix)        # Torschlitten
+put(WS.tear(0.4, 619), 72.85, -22); put(WS.click(722, 3000), 72.85, -24)
+for k in range(10): put(sfx.footstep('gras', 200 + k), 73.95 + k * 0.28, -28, p=0.1 * (-1) ** k)
+put(sfx.whoosh_riser(1.4, 83), 75.8, -28)
+put(sfx.glass_tone(4.0, 880, 84), 77.15, -30)
+put(S.hit(), 80.25, -24); put(sfx.sub_hit(2.0, 46), 80.25, -24)
+put(S.hit(), 85.3, -22); put(sfx.glass_tone(4.5, 1180, 85), 85.3, -30)
 
 # ---------------------------------------------------------------- Musik
 SECTIONS = [
-    (0.0, 5.35, 'dark', ['Dm']),
-    (5.35, 15.5, 'suspense', ['Dm']),
-    (15.5, 25.55, 'dark', ['Dm']),
-    (25.55, 44.7, 'epic', ['Dm', 'Bb', 'C', 'A']),
-    (44.7, 61.3, 'dark', ['Dm']),
-    (61.3, 73.95, 'night', ['Dm', 'Bb', 'Gm', 'A']),
-    (73.95, 82.95, 'emotional', ['Dm', 'Bb', 'F', 'A']),
-    (82.95, D, 'suspense', ['Dm']),
+    (0.0, 9.1, 'dark', ['Dm']),
+    (9.1, 23.95, 'suspense', ['Dm']),
+    (23.95, 30.3, 'dark', ['Dm']),
+    (30.3, 37.8, 'night', ['Dm', 'Bb', 'Gm', 'A']),
+    (37.8, 45.8, 'emotional', ['Dm', 'Bb', 'F', 'A']),
+    (45.8, 57.1, 'epic', ['Dm', 'Bb', 'C', 'A']),
+    (57.1, 64.1, 'suspense', ['Dm']),
+    (64.1, 75.1, 'emotional', ['F', 'C', 'Dm', 'Bb']),
+    (75.1, D, 'epic', ['F', 'C', 'Dm', 'Bb']),
 ]
 st = S.music(D + 3, SECTIONS)
 musik = sum(st[k][:N] * g for k, g in [('pad', 0.55), ('pluck', 0.42), ('bass', 0.55), ('perc', 0.5), ('drone', 0.6)])
-curve = sfx.smooth_env(N, [(0, 0.6), (5.2, 0.7), (15.4, 0.7), (25.4, 0.8), (25.7, 1.0), (44.5, 1.0), (44.75, 0.2), (55.0, 0.3), (59.0, 0.05), (61.2, 0.05), (62.0, 0.55),
-                           (72.3, 0.6), (72.45, 0.3), (73.9, 0.6), (74.2, 1.0), (82.8, 1.0), (83.0, 0.8), (D - 0.5, 0.6), (D, 0)])
+curve = sfx.smooth_env(N, [(0, 0.6), (9.0, 0.7), (23.8, 0.8), (24.0, 0.15), (28.2, 0.15), (30.3, 0.55), (37.0, 0.6), (37.8, 0.8),
+                           (45.7, 0.8), (45.9, 1.0), (56.9, 0.9), (57.2, 0.4), (63.9, 0.3), (64.3, 0.75), (74.9, 0.8),
+                           (75.2, 1.0), (85.1, 1.0), (85.4, 0.85), (D - 0.5, 0.7), (D, 0)])
 musik = musik * curve[:, None]
 sp = musik[np.abs(musik[:, 0]) > 1e-4]
 musik *= 10 ** ((-35.5 - sfx.rms_db(sp)) / 20)

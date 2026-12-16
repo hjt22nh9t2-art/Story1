@@ -5,7 +5,54 @@
 
 ---
 
-## STAND NACH FOLGE 5 – „Der Nebel“ (fertig produziert: `folge_05/grenzwald_folge_05.mp4`, 88,3 s)
+## STAND NACH FOLGE 5 – FINALE „Der Wächter“ (Serie abgeschlossen · `folge_05/grenzwald_folge_05.mp4`, 90,3 s)
+
+> **GRENZWALD endet mit Folge 5.** Es folgen keine weiteren Folgen. Die Folgen 6–20 aus `episodenplan.md` werden nicht produziert.
+
+### Was ist passiert?
+1. Tag 2, ~10:07: Countdown „Phase zwei“. Am Grab steckst du das Foto ein; der **zweite rote Rucksack bleibt am Grab liegen** (nie durchsucht).
+2. Im Westen rollt eine weiße **Nebelwand** heran. Lena: **„Der Nebel. Wer ihn atmet, vergisst.“** Du begreifst, warum dir drei Tage fehlen.
+3. Flucht auf einen **Hochsitz**. Kompass bleibt unten. Lena: **„Er ist ein Hund. Er riecht den Weg raus. Tuch vor den Mund!“** Tücher vor Mund und Nase.
+4. ~10:16: Der Nebel verschluckt alles, auch Kompass. ~10:36 zieht er weiter. Kompass sitzt unten, im Maul ein **lila Handschuh „MIA“**.
+5. Die Erinnerung kommt zurück: **Mia ist deine kleine Schwester. Du bist freiwillig hier, ihretwegen.**
+6. ~11:24: Kompass führt euch zum **Zaun** mit einem Tor (LUMEN-Schild, Kartenleser). Davor steht ein **kleiner Wächter mit einem lila Handschuh** an der linken Hand.
+7. Du hebst das Foto. Der Wächter zögert und nimmt die Maske ab: **Mia**, rote Zöpfe, leere Augen. Sie erkennt dich nicht.
+8. Du legst ihr den Handschuh „MIA“ in die Hand. Mia: **„Großer… Bruder?“** Sie weint und lacht.
+9. Mia hält ihr **Abzeichen** an den Leser, das Licht wird grün, das **Tor öffnet sich**.
+10. **Lena schneidet die Armbänder auf** (deins „07“ und ihr eigenes).
+11. ~11:31: Du, Mia, Lena und Kompass geht hinaus. Der Nebel bleibt hinter dem Zaun. Draußen: Sonne, Felder, eine Straße. **Freiheit.**
+12. Schlusssatz: „Du warst Nummer sieben. Jetzt bist du nur noch eins: ihr Bruder.“ Endkarte „GRENZWALD · ENDE“.
+
+### Endzustand der Figuren
+- **DU (ehemals 07):** frei, Armband aufgeschnitten, Arm verbunden, Hand in Hand mit Mia
+- **MIA (ehemals 01):** frei, im grauen Wächter-Overall ohne Maske, lila Handschuh links; ihre Erinnerung kehrt zurück (erkennt dich)
+- **LENA (ehemals 03):** frei, Armband aufgeschnitten, Bogen und Köcher
+- **KOMPASS:** frei, läuft mit; hat im Nebel nichts vergessen (er hat den Weg und Mias Handschuh gefunden)
+
+### Gegenstände am Ende
+| Gegenstand | Zustand |
+|---|---|
+| Handschuh „MIA“ | bei Mia |
+| Foto (du + Mia) | bei dir |
+| Armbänder 07 und 03 | aufgeschnitten, im Wald zurückgelassen |
+| Mias Wächter-Maske und -Abzeichen | Maske am Zaun gelassen, Abzeichen hat das Tor geöffnet |
+| zweiter roter Rucksack | liegt weiter am Birken-Grab |
+| Tücher | um den Hals |
+
+### Bewusst offen gelassen (Serie ist beendet)
+- Wer genau hinter **LUMEN** steckt und warum der Nebel eingesetzt wird
+- **Bruno, der Förster**, tritt nicht mehr auf
+- Was im **zweiten Rucksack** am Grab war
+- Lenas Vergangenheit und ihr Klebeband-Armband
+- Die anderen Nummern (02, 04–06, 08–12)
+
+### Falls die Serie je fortgesetzt wird
+Eine Fortsetzung müsste **draußen auf der Straße** beginnen, direkt nach dem Durchgang durchs Tor (Tag 2, ~11:32). Mias Erinnerung ist nur teilweise zurück; LUMEN weiß, dass Nummer 01, 03 und 07 fehlen.
+
+---
+
+## ALTER STAND NACH FOLGE 5 (erste Fassung „Der Nebel“, ersetzt durch das Finale; nur als Verlauf)
+
 
 ### Was ist passiert?
 1. Tag 2, ~10:06: Am aufgegrabenen Grab steckst du das **Foto** in die Bauchtasche deines Hoodies. Der **zweite rote Rucksack bleibt am Grab liegen** (noch nicht durchsucht).

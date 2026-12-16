@@ -1,12 +1,12 @@
 # GRENZWALD – „Du bist Nummer 7“
 
-Eine fortlaufende Survival-Mystery-Serie für TikTok, YouTube Shorts und Reels. Sie ist ein 2D-Cartoon, wird in der Du-Perspektive erzählt und ist im Format 9:16 (1080×1920) gerendert. Jede Folge dauert 75–90 s.
+Eine fortlaufende Survival-Mystery-Serie für TikTok, YouTube Shorts und Reels. Sie ist ein 2D-Cartoon, wird in der Du-Perspektive erzählt und ist im Format 9:16 (1080×1920) gerendert. Jede Folge dauert 75–90 s. **Die Serie ist abgeschlossen: 5 Folgen, Folge 5 ist das Finale.**
 
 | Datei | Inhalt |
 |---|---|
 | `serienbibel.md` | Name, Grundidee, Figuren, Look, Stimme, Geheimnisse, Regeln |
-| `episodenplan.md` | Staffel 1: 20 Folgen mit Cliffhangern |
-| `kontinuitaet.md` | **aktueller Stand** nach der letzten Folge und wie die nächste beginnen muss |
+| `episodenplan.md` | ursprünglicher Plan (20 Folgen); produziert wurden 1–5 |
+| `kontinuitaet.md` | Endstand nach dem Finale und Verlauf aller Folgen |
 | `charaktere.png` | Referenzblatt Hauptfigur (Ansichten, Gesichter, Farben) |
 | `kompass.png` | Referenzblatt Kompass, der Hund (ab Folge 2) |
 | `lena.png`, `waechter.png` | Referenzblätter Lena (03) und Wächter (ab Folge 3) |
@@ -19,11 +19,11 @@ Eine fortlaufende Survival-Mystery-Serie für TikTok, YouTube Shorts und Reels. 
 | `folge_02/grenzwald_folge_02.mp4` | **fertige Folge 2 „Der Fluss“** (92,2 s), dazu cover.png, beschreibung.txt, skript.md, prompts.md |
 | `folge_03/grenzwald_folge_03.mp4` | **fertige Folge 3 „Nummer 3“** (92,0 s), dazu cover.png, beschreibung.txt, skript.md, prompts.md |
 | `folge_04/grenzwald_folge_04.mp4` | **fertige Folge 4 „Das Grab“** (85,4 s), dazu cover.png, beschreibung.txt, skript.md, prompts.md |
-| `folge_05/grenzwald_folge_05.mp4` | **fertige Folge 5 „Der Nebel“** (88,3 s), dazu cover.png, beschreibung.txt, skript.md, prompts.md |
+| `folge_05/grenzwald_folge_05.mp4` | **fertige Folge 5 „Der Wächter“ – FINALE** (90,3 s), dazu cover.png, beschreibung.txt, skript.md, prompts.md |
 
 ## Technik
 - **Bild:** Alles wird im Code gezeichnet (Canvas 2D in Headless-Chromium). Figuren entstehen aus *einem* Skelett und *einem* Kopf-Generator (`lib/hero.js`), deshalb sieht die Figur in jeder Szene gleich aus. Der Hund steht in `lib/kompass.js`, gemeinsame Szenen-Bausteine in `lib/helfer.js`. Kulissen und Requisiten liegen in `lib/wald.js` und `lib/env.js`, Look und Untertitel in `lib/core.js`.
-- **Stimme:** Speko MCP → Cartesia „Sebastian – Orator“ (Erzähler, immer dieselbe), Lena: Cartesia „Alina“. Wortzeiten kommen von Speko `audio.transcribe`.
+- **Stimme:** Speko MCP → Cartesia „Sebastian – Orator“ (Erzähler, immer dieselbe), Lena: Cartesia „Alina“, Mia: Soniox „Nina“. Wortzeiten kommen von Speko `audio.transcribe`.
 - **Ton:** Musik und Geräusche sind prozedural (`lib/sound/*.py`), es gibt keine Fremd-Samples.
 
 ## Ablauf „Produziere Episode N“
