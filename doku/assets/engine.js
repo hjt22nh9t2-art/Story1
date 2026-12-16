@@ -225,7 +225,7 @@ export function drawNameTitle(ctx, t, { a, b, first, last, sub, y = 430 }) {
 }
 
 // ---------------- Zeitleiste (unten über dem Untertitel): Jahre mit Marker
-export function drawTimeline(ctx, t, { a, b, years, hi, y = 1560 }) {
+export function drawTimeline(ctx, t, { a, b, years, hi, y = 1560, fmt = String }) {
   const k = inOut(t, a, b, 0.3, 0.25); if (!k) return;
   ctx.save(); ctx.globalAlpha = k * 0.95; const x0 = SAFE.left + 40, x1 = W - SAFE.right - 40;
   ctx.strokeStyle = 'rgba(255,255,255,0.75)'; ctx.lineWidth = 5; ctx.beginPath(); ctx.moveTo(x0, y); ctx.lineTo(x1, y); ctx.stroke();
@@ -237,13 +237,13 @@ export function drawTimeline(ctx, t, { a, b, years, hi, y = 1560 }) {
     const on = yr <= y0 + (hi - y0) * p + 0.01;
     ctx.beginPath(); ctx.arc(X(yr), y, yr === hi ? 13 : 8, 0, Math.PI * 2); ctx.fillStyle = on ? C.gold : '#fff'; ctx.fill(); ctx.lineWidth = 3; ctx.strokeStyle = C.stroke; ctx.stroke();
     const ly = years.indexOf(yr) % 2 ? y + 40 : y - 36;
-    ctx.lineWidth = 6; ctx.strokeStyle = C.stroke; ctx.strokeText(String(yr), X(yr), ly); ctx.fillStyle = yr === hi ? C.gold : '#fff'; ctx.fillText(String(yr), X(yr), ly);
+    ctx.lineWidth = 6; ctx.strokeStyle = C.stroke; ctx.strokeText(fmt(yr), X(yr), ly); ctx.fillStyle = yr === hi ? C.gold : '#fff'; ctx.fillText(fmt(yr), X(yr), ly);
   }
   ctx.restore();
 }
 
 // ---------------- Endtafel
-export function drawEndCard(ctx, t, { a }) {
+export function drawEndCard(ctx, t, { a, next = 'FOLGE 2' }) {
   if (t < a) return; const k = ease((t - a) / 0.4);
   ctx.save(); ctx.globalAlpha = k; const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#1a2746'); g.addColorStop(1, '#0a0f1c');
   ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
@@ -257,6 +257,6 @@ export function drawEndCard(ctx, t, { a }) {
   ctx.font = '600 42px Montserrat'; ctx.fillStyle = '#b8c4de'; ctx.fillText('Schreib’s in die Kommentare', CX, 1065);
   const k2 = ease((t - a - 0.6) / 0.4);
   ctx.globalAlpha = k * k2; rrect(ctx, CX - 250, 1170, 500, 96, 48); ctx.fillStyle = C.gold; ctx.fill();
-  ctx.font = '700 46px Oswald'; ctx.fillStyle = C.navy; ctx.fillText('FOLGEN FÜR FOLGE 2', CX, 1219);
+  ctx.font = '700 46px Oswald'; ctx.fillStyle = C.navy; ctx.fillText('FOLGEN FÜR ' + next, CX, 1219);
   ctx.restore();
 }

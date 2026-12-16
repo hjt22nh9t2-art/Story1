@@ -83,12 +83,13 @@ export function drawChar(ctx, c) {
   const hipY = -(B.thigh * (1 - (p.sitDown || 0)) + B.shin + 12) + p.bob * 0.6;
   // Schatten am Boden
   ctx.save(); ctx.globalAlpha *= 0.22; ctx.fillStyle = '#1a1020'; ctx.beginPath(); ctx.ellipse(6, 4, 70 * B.body, 13, 0, 0, Math.PI * 2); ctx.fill(); ctx.restore();
-  const longRobe = c.outfit === 'robe' || c.outfit === 'cassock' || c.outfit === 'dress' || c.outfit === 'toga';
+  const longRobe = c.outfit === 'robe' || c.outfit === 'cassock' || c.outfit === 'dress' || c.outfit === 'toga' || c.outfit === 'romanToga' || c.outfit === 'gown';
   const hipL = [-B.hipX * (1 - turn * 0.3), hipY], hipR = [B.hipX * (1 - turn * 0.3), hipY];
   const side = turn > 0.3;
   // Beine
   const drawLegs = (which) => { if (!longRobe) for (const w of which) leg(ctx, c, w === 'L' ? hipL : hipR, w === 'L' ? p.legL : p.legR, w, turn); };
   if (c.outfit === 'robe') robeBack(ctx, c, hipY, turn);
+  if (c.cloak) cloakBack(ctx, c, hipY, turn);
   if (side) { drawLegs(['R']); tails(ctx, c, hipY, turn); drawLegs(['L']); }
   else { tails(ctx, c, hipY, turn); drawLegs(['L', 'R']); }
   // Rumpf (mit Neigung um die Hüfte)
@@ -109,7 +110,7 @@ export function drawChar(ctx, c) {
 function leg(ctx, c, hip, [a, k], w, turn) {
   const B = c.B; ctx.save(); ctx.translate(hip[0], hip[1]); ctx.rotate(-a + (w === 'L' ? 0.02 : -0.02));
   const bootTop = c.outfit === 'general' || c.outfit === 'greycoat' || c.outfit === 'officer' ? 0.25 : 1.0;
-  const pantsC = c.pants, bootC = c.boots;
+  const bare = ['tunic', 'legionary', 'pirate'].includes(c.outfit); const pantsC = bare ? c.skin : c.pants, bootC = c.boots;
   // Oberschenkel
   cel(ctx, limb(B.thigh, 21 * B.body, 17 * B.body), pantsC, { lw: 5, off: 7 });
   ctx.translate(0, B.thigh); ctx.rotate(k);
@@ -119,7 +120,8 @@ function leg(ctx, c, hip, [a, k], w, turn) {
     // Stiefelstulpe
     cel(ctx, rr(-19 * B.body, -6, 38 * B.body, 22, 8), mix(bootC, '#4a3a3a', 0.25), { lw: 4, off: 4 });
   } else {
-    cel(ctx, limb(B.shin, 16 * B.body, 12 * B.body), c.stockings || pantsC, { lw: 5, off: 6 });
+    cel(ctx, limb(B.shin, 16 * B.body, 12 * B.body), bare ? c.skin : c.stockings || pantsC, { lw: 5, off: 6 });
+    if (bare && c.sandals !== false) for (const yy of [B.shin - 8, B.shin - 30, B.shin - 52]) line(ctx, [-15 * B.body, yy, 13 * B.body, yy - 6], { lw: 4, color: tc('#6a4228') });
   }
   ctx.translate(0, B.shin); ctx.rotate(-k * 0.5 + a * 0.4);
   // Fuß zeigt nach vorn (+x) – frontal leicht nach außen
@@ -170,10 +172,10 @@ function torso(ctx, c, hipY, turn) {
   const sx = B.shX * bw * (1 - turn * 0.22) + 8, wx = 40 * bw * (1 - turn * 0.2), cx = turn * 10;
   const o = c.outfit;
   ctx.save();
-  if (o === 'robe' || o === 'cassock' || o === 'dress' || o === 'toga') {
+  if (o === 'robe' || o === 'cassock' || o === 'dress' || o === 'toga' || o === 'romanToga' || o === 'gown') {
     // langes Gewand bis zum Boden
-    const col = o === 'robe' ? '#f2ecdc' : o === 'cassock' ? '#f3f1ea' : o === 'toga' ? '#b92a2f' : c.coat;
-    const hem = 4, bot = o === 'robe' ? 105 : o === 'dress' ? 95 : 80;
+    const col = o === 'robe' ? '#f2ecdc' : o === 'cassock' ? '#f3f1ea' : o === 'toga' ? '#b92a2f' : o === 'romanToga' ? (c.coat || '#f3eee2') : c.coat;
+    const hem = 4, bot = o === 'robe' ? 105 : o === 'dress' || o === 'gown' ? 95 : o === 'romanToga' ? 92 : 80;
     const path = P((q) => { q.moveTo(cx - sx + 6, top + 6); q.quadraticCurveTo(cx - sx - 6, top + 40, cx - wx - 4, hipY - 30); q.quadraticCurveTo(cx - bot - 6, -60 + p.sway, cx - bot + p.sway, hem); q.lineTo(cx + bot + p.sway, hem); q.quadraticCurveTo(cx + bot + 6, -60 + p.sway, cx + wx + 4, hipY - 30); q.quadraticCurveTo(cx + sx + 6, top + 40, cx + sx - 6, top + 6); q.quadraticCurveTo(cx, top - 6, cx - sx + 6, top + 6); q.closePath(); });
     cel(ctx, path, col, { lw: 5, off: 12 });
     // Falten
@@ -193,10 +195,26 @@ function torso(ctx, c, hipY, turn) {
       line(ctx, [cx, top + 50, cx, top + 120], { lw: 6, color: tc('#e2b24a') }); line(ctx, [cx - 14, top + 72, cx + 14, top + 72], { lw: 6, color: tc('#e2b24a') });
       for (let y = top + 100; y < -30; y += 34) { ctx.fillStyle = tc('#c9c3b5'); ctx.beginPath(); ctx.arc(cx, y + 30, 3.5, 0, 7); ctx.fill(); }
     }
+    if (o === 'romanToga') {
+      // Saum (Purpurstreifen bei Amtsträgern) + Faltenbausch (Umbo) über die Brust zur Schulter
+      if (c.stripe) { ctx.save(); ctx.clip(path); line(ctx, [cx - bot - 20, -10, cx + bot + 20, -10], { lw: 14, color: tc(c.stripe) }); ctx.restore(); }
+      const drape = P((q) => { q.moveTo(cx - sx - 4, top + 4); q.quadraticCurveTo(cx - sx + 30, top - 8, cx - sx + 46, top + 6); q.quadraticCurveTo(cx + 10, hipY - 60, cx + wx + 14, hipY + 10); q.quadraticCurveTo(cx + wx + 10, hipY + 40, cx + wx - 10, hipY + 44); q.quadraticCurveTo(cx - 20, hipY - 20, cx - sx - 4, top + 34); q.closePath(); });
+      cel(ctx, drape, light(c.coat || '#f3eee2', 0.15), { lw: 4.5, off: 7 });
+      for (const k of [0.3, 0.55, 0.8]) curve(ctx, cx - sx + 10 + k * 20, top + 20 + k * 30, cx - 10 + k * 60, hipY - 80 + k * 60, cx + wx * k, hipY + k * 30, { lw: 2.6, color: rgba(INK, 0.35) });
+      if (c.stripe) line(ctx, [cx - sx + 40, top + 8, cx + wx + 8, hipY + 30], { lw: 6, color: tc(c.stripe) });
+    }
+    if (o === 'gown') {
+      // ägyptisches Kleid mit breitem Schmuckkragen
+      cel(ctx, rr(cx - wx - 2, hipY - 40, (wx + 2) * 2, 14, 5), '#e2b24a', { lw: 3, off: 2 });
+      const col2 = P((q) => { q.moveTo(cx - sx - 2, top + 8); q.quadraticCurveTo(cx, top + 92, cx + sx + 2, top + 8); q.quadraticCurveTo(cx, top + 30, cx - sx - 2, top + 8); q.closePath(); });
+      cel(ctx, col2, '#e2b24a', { lw: 4, off: 4, hi: 0.3 });
+      ctx.save(); ctx.clip(col2); for (let i = 0; i < 3; i++) { ctx.strokeStyle = tc(['#2f6fb0', '#c4202e', '#2a9a7a'][i]); ctx.lineWidth = 7; ctx.beginPath(); ctx.ellipse(cx, top - 10, sx - 10 - i * 14, 70 - i * 16, 0, 0.15, Math.PI - 0.15); ctx.stroke(); } ctx.restore();
+    }
     if (o === 'toga') { line(ctx, [cx - sx + 4, top + 16, cx + wx, hipY + 20], { lw: 16, color: tc('#f1ebde') }); }
     if (o === 'dress') { cel(ctx, rr(cx - wx - 2, hipY - 40, (wx + 2) * 2, 18, 6), c.coat2 || '#f1e6d0', { lw: 3, off: 3 }); cel(ctx, P((q) => { q.moveTo(cx - sx * 0.7, top + 4); q.quadraticCurveTo(cx, top + 52, cx + sx * 0.7, top + 4); q.closePath(); }), '#f4ead8', { lw: 3, off: 3 }); }
     ctx.restore(); return;
   }
+  if (o === 'tunic' || o === 'legionary' || o === 'gaul' || o === 'pirate') { shortGarment(ctx, c, top, hipY, sx, wx, cx, bw); ctx.restore(); return; }
   const coatLen = o === 'greycoat' ? 40 : o === 'cadet' ? 18 : 26;
   // Grundform Rock
   const coat = P((q) => {
@@ -259,20 +277,54 @@ function torso(ctx, c, hipY, turn) {
   ctx.restore();
 }
 
+function shortGarment(ctx, c, top, hipY, sx, wx, cx, bw) {
+  const o = c.outfit, p = c.pose; const hem = hipY + (o === 'gaul' ? 34 : 46);
+  const body = P((q) => { q.moveTo(cx - sx + 8, top + 4); q.quadraticCurveTo(cx - sx - 8, top + 30, cx - sx + 2, top + 60); q.quadraticCurveTo(cx - wx - 6, hipY - 40, cx - wx - 18 + p.sway, hem); q.lineTo(cx + wx + 18 + p.sway, hem); q.quadraticCurveTo(cx + wx + 6, hipY - 40, cx + sx - 2, top + 60); q.quadraticCurveTo(cx + sx + 8, top + 30, cx + sx - 8, top + 4); q.quadraticCurveTo(cx, top - 8, cx - sx + 8, top + 4); q.closePath(); });
+  cel(ctx, body, c.coat, { lw: 5, off: 10 });
+  ctx.save(); ctx.clip(body);
+  if (o === 'gaul') { ctx.strokeStyle = rgba(c.coat2 || '#2a5a3a', 0.55); ctx.lineWidth = 6; for (let x = cx - 120; x < cx + 120; x += 26) { ctx.beginPath(); ctx.moveTo(x, top - 20); ctx.lineTo(x, hem + 10); ctx.stroke(); } for (let y = top; y < hem; y += 26) { ctx.beginPath(); ctx.moveTo(cx - 120, y); ctx.lineTo(cx + 120, y); ctx.stroke(); } }
+  for (const f of [-0.5, 0.1, 0.6]) curve(ctx, cx + f * wx, hipY - 10, cx + f * wx * 1.1 + p.sway, hipY + 20, cx + f * wx * 1.2 + p.sway, hem, { lw: 2.6, color: rgba(INK, 0.3) });
+  if (o === 'legionary') {
+    // Schienenpanzer (Lorica): Bänder um den Rumpf
+    const mc = '#a9afb8';
+    for (let i = 0; i < 6; i++) { const y = top + 26 + i * 22; cel(ctx, rr(cx - sx - 10, y, (sx + 10) * 2, 24, 4), mc, { lw: 3.5, off: 3, hi: 0.25 }); }
+    cel(ctx, rr(cx - sx - 10, top - 4, (sx + 10) * 2, 34, 8), mc, { lw: 4, off: 4, hi: 0.3 });
+    // Pteryges (Lederstreifen)
+    for (let i = -3; i <= 3; i++) cel(ctx, rr(cx + i * 15 - 6, hipY - 4, 12, 44, 3), '#7a4a2a', { lw: 3, off: 2 });
+  }
+  ctx.restore();
+  // Gürtel
+  cel(ctx, rr(cx - wx - 10, hipY - 30, (wx + 10) * 2, 16, 5), o === 'legionary' ? '#6a4228' : c.belt || '#6a4a2e', { lw: 3.5, off: 2 });
+  if (o === 'legionary') { cel(ctx, ell(cx, hipY - 22, 9, 8), '#e2b24a', { lw: 3, off: 2 }); cel(ctx, P((q) => { q.moveTo(cx - 32, top - 6); q.quadraticCurveTo(cx, top + 18, cx + 32, top - 6); q.quadraticCurveTo(cx, top + 2, cx - 32, top - 6); q.closePath(); }), '#c4202e', { lw: 3.5, off: 2 }); }
+  else { // Halsausschnitt
+    cel(ctx, P((q) => { q.moveTo(cx - 26, top - 4); q.quadraticCurveTo(cx, top + 24, cx + 26, top - 4); q.quadraticCurveTo(cx, top + 4, cx - 26, top - 4); q.closePath(); }), c.skin, { lw: 3.5, off: 2 });
+  }
+  if (c.clavi) for (const sg of [-1, 1]) line(ctx, [cx + sg * 22, top + 4, cx + sg * 26, hem - 6], { lw: 7, color: tc(c.clavi) });
+}
+function cloakBack(ctx, c, hipY, turn) {
+  const B = c.B, p = c.pose, sw = p.sway * 2; const top = hipY - B.torso + 10; const len = c.cloakLen || 0.75;
+  const yb = lerp(top, 0, len);
+  const path = P((q) => { q.moveTo(-60, top); q.quadraticCurveTo(-120 + sw, (top + yb) / 2, -130 + sw * 2, yb); q.lineTo(110 + sw * 2, yb); q.quadraticCurveTo(110 + sw, (top + yb) / 2, 60, top); q.closePath(); });
+  cel(ctx, path, c.cloak, { lw: 5, off: 12 });
+}
+
 // ---- Arm (side: 'L' nahe/links, 'R' fern/rechts)
 function arm(ctx, c, side, hipY, turn, far) {
   const B = c.B, p = c.pose, bw = B.body; const top = hipY - B.torso; const sgn = side === 'L' ? -1 : 1;
   const sx = (B.shX * bw * (1 - turn * 0.22)) * sgn + turn * 10 - (far ? turn * 26 : 0);
   const [a, e] = side === 'L' ? p.armL : p.armR; const hand = side === 'L' ? p.handL : p.handR; const hold = side === 'L' ? p.holdL : p.holdR;
-  const sleeve = c.outfit === 'robe' ? '#f2ecdc' : c.outfit === 'cassock' ? '#f3f1ea' : c.outfit === 'sansculotte' ? '#efe6d4' : c.outfit === 'toga' ? '#b92a2f' : c.coat;
+  const shortSl = ['tunic','legionary','romanToga','gaul','pirate'].includes(c.outfit) || c.outfit === 'gown';
+  const sleeve = c.outfit === 'robe' ? '#f2ecdc' : c.outfit === 'cassock' ? '#f3f1ea' : c.outfit === 'sansculotte' ? '#efe6d4' : c.outfit === 'toga' ? '#b92a2f' : c.outfit === 'romanToga' ? (c.tunic || '#efe8da') : c.outfit === 'gown' ? c.skin : c.coat;
   const cuff = c.outfit === 'robe' ? '#e2b24a' : c.outfit === 'cassock' ? '#f3f1ea' : c.outfit === 'sansculotte' ? '#efe6d4' : c.outfit === 'greycoat' ? c.coat : c.outfit === 'dress' ? '#f4ead8' : c.coat2;
   ctx.save(); ctx.translate(sx, top + 22); ctx.rotate(a);
   if (far) ctx.globalAlpha *= 1;
   const ru = B.upper * (p.reach || 1), rf = B.fore * (p.reach || 1);
-  cel(ctx, limb(ru, 17 * bw, 14 * bw), sleeve, { lw: 5, off: 7 });
+  if (shortSl) { cel(ctx, limb(ru, 16 * bw, 14 * bw), c.skin, { lw: 5, off: 7 }); if (c.outfit !== 'gown') cel(ctx, limb(ru * 0.42, 21 * bw, 19 * bw), c.outfit === 'legionary' ? '#9aa3ad' : c.coat, { lw: 4.5, off: 5 }); }
+  else cel(ctx, limb(ru, 17 * bw, 14 * bw), sleeve, { lw: 5, off: 7 });
   ctx.translate(0, ru); ctx.rotate(e);
-  cel(ctx, limb(rf, 14 * bw, 12.5 * bw), sleeve, { lw: 5, off: 6 });
-  if (hand !== 'hidden') cel(ctx, rr(-15 * bw, rf - 16, 30 * bw, 18, 6), cuff, { lw: 4, off: 3 });
+  cel(ctx, limb(rf, 14 * bw, 12.5 * bw), shortSl ? c.skin : sleeve, { lw: 5, off: 6 });
+  if (hand !== 'hidden' && !shortSl) cel(ctx, rr(-15 * bw, rf - 16, 30 * bw, 18, 6), cuff, { lw: 4, off: 3 });
+  if (c.bracelet && hand !== 'hidden') cel(ctx, rr(-14 * bw, rf - 14, 28 * bw, 9, 4), '#e2b24a', { lw: 3, off: 2 });
   ctx.translate(0, rf + 6);
   { const m = ctx.getTransform(); (c.hands || (c.hands = {}))[side] = [m.e, m.f, Math.hypot(m.a, m.b)]; }
   if (hand !== 'hidden' && hand !== 'flat') drawHand(ctx, c, hand, B.hand, sgn);
@@ -320,7 +372,8 @@ function head(ctx, c, turnBody) {
   if (c.age > 0) { ctx.save(); ctx.globalAlpha *= c.age; curve(ctx, fx - 40, 44, fx - 30, 58, fx - 22, 66, { lw: 3, color: rgba(INK, 0.5) }); curve(ctx, fx + 40, 44, fx + 30, 58, fx + 22, 66, { lw: 3, color: rgba(INK, 0.5) }); line(ctx, [fx - 20, -44, fx + 20, -44], { lw: 2.5, color: rgba(INK, 0.35) }); ctx.restore(); }
   eyes(ctx, c, fx, turn);
   nose(ctx, c, fx, turn);
-  if (c.mustache) { cel(ctx, P((q) => { q.moveTo(fx - 4, 42); q.quadraticCurveTo(fx - 30, 34, fx - 38, 50); q.quadraticCurveTo(fx - 20, 48, fx, 48); q.quadraticCurveTo(fx + 20, 48, fx + 36, 50); q.quadraticCurveTo(fx + 28, 34, fx + 4, 42); q.closePath(); }), c.hair, { lw: 3, off: 3 }); }
+  if (c.mustache === 'big') { cel(ctx, P((q) => { q.moveTo(fx, 40); q.quadraticCurveTo(fx - 40, 30, fx - 56, 80); q.quadraticCurveTo(fx - 30, 58, fx, 50); q.quadraticCurveTo(fx + 30, 58, fx + 56, 80); q.quadraticCurveTo(fx + 40, 30, fx, 40); q.closePath(); }), c.hair, { lw: 3.5, off: 3 }); }
+  else if (c.mustache) { cel(ctx, P((q) => { q.moveTo(fx - 4, 42); q.quadraticCurveTo(fx - 30, 34, fx - 38, 50); q.quadraticCurveTo(fx - 20, 48, fx, 48); q.quadraticCurveTo(fx + 20, 48, fx + 36, 50); q.quadraticCurveTo(fx + 28, 34, fx + 4, 42); q.closePath(); }), c.hair, { lw: 3, off: 3 }); }
   mouth(ctx, c, fx + turn * 4, turn);
   hairFront(ctx, c, turn, fx);
   if (p.tears > 0) { ctx.save(); ctx.globalAlpha *= p.tears; ctx.fillStyle = '#9fd3ff'; ctx.beginPath(); ctx.ellipse(fx - 30, 30 + (p.tears * 30), 5, 8, 0, 0, 7); ctx.fill(); ctx.restore(); }
@@ -409,6 +462,8 @@ function hairBack(ctx, c, turn) {
   if (s === 'bun') { cel(ctx, ell(-58 + turn * 20, -70, 34, 30), col, { lw: 5, off: 5 }); cel(ctx, blob([-82, -20, -70, -84, 0, -100, 70, -84, 82, -20, 60, 10, -60, 10]), col, { lw: 5, off: 7 }); }
   if (s === 'wig') { for (const sx of [-1, 1]) { cel(ctx, ell(sx * 78, 8, 18, 14), col, { lw: 4, off: 3 }); cel(ctx, ell(sx * 80, 32, 17, 13), col, { lw: 4, off: 3 }); } cel(ctx, rr(-14, 60, 28, 40, 10), col, { lw: 4, off: 3 }); cel(ctx, ell(0, 70, 16, 10), '#1d1b22', { lw: 3, off: 2 }); }
   if (s === 'grey') cel(ctx, blob([-80, -10, -76, -60, 76, -60, 80, -10, 70, 40, -70, 40]), col, { lw: 5, off: 5 });
+  if (s === 'cleo') cel(ctx, P((q) => { q.moveTo(-92, 70); q.lineTo(-96, -30); q.quadraticCurveTo(-90, -104, 0, -110); q.quadraticCurveTo(90, -104, 96, -30); q.lineTo(92, 70); q.closePath(); }), col, { lw: 5, off: 8 });
+  if (s === 'gaul') cel(ctx, blob([-88, -40, -60, -100, 0, -108, 60, -100, 88, -40, 98, 40, 84, 110, 40, 80, -40, 80, -84, 110, -98, 40]), col, { lw: 5, off: 8 });
 }
 function hairFront(ctx, c, turn, fx) {
   const s = c.hairStyle, col = c.hair;
@@ -430,6 +485,16 @@ function hairFront(ctx, c, turn, fx) {
     return;
   }
   if (s === 'wig') { cel(ctx, blob([-80, -10, -84, -70, 0, -98, 84, -70, 80, -10, 50, -50, -50, -50]), col, { lw: 5, off: 6 }); return; }
+  if (s === 'caesar' || s === 'roman') {
+    // kurz, nach vorn gekämmt (Caesar: hohe Stirn, dünne Strähnen)
+    const hl = s === 'caesar' ? -62 : -46;
+    const cap = P((q) => { q.moveTo(-82, -4); q.quadraticCurveTo(-90, -90, 0, -100); q.quadraticCurveTo(90, -90, 82, -4); q.quadraticCurveTo(76, -40, 58, hl + 6); for (let i = 0; i <= 6; i++) { const x = 50 - i * 18 + fx * 0.5; q.lineTo(x - 4, hl + (i % 2 ? 8 : 0)); } q.quadraticCurveTo(-74, -40, -82, -4); q.closePath(); });
+    cel(ctx, cap, col, { lw: 5, off: 6, hi: 0.15 });
+    for (let i = 0; i < 5; i++) line(ctx, [-40 + i * 20 + fx * 0.3, -88, -44 + i * 20 + fx * 0.5, hl + 4], { lw: 2.2, color: rgba(INK, 0.3) });
+    return;
+  }
+  if (s === 'cleo') { cel(ctx, P((q) => { q.moveTo(-86, 0); q.quadraticCurveTo(-90, -96, 0, -104); q.quadraticCurveTo(90, -96, 86, 0); q.lineTo(70, -30); q.lineTo(70 + fx * 0.2, -40); q.lineTo(-70 + fx * 0.2, -40); q.lineTo(-70, -30); q.closePath(); }), col, { lw: 5, off: 6, hi: 0.2 }); return; }
+  if (s === 'gaul') { cel(ctx, P((q) => { q.moveTo(-86, 0); q.quadraticCurveTo(-92, -96, 0, -106); q.quadraticCurveTo(92, -96, 86, 0); q.quadraticCurveTo(60, -50, 20 + fx, -56); q.quadraticCurveTo(-30 + fx, -56, -70, -36); q.closePath(); }), col, { lw: 5, off: 7, hi: 0.15 }); return; }
   if (s === 'bun') { cel(ctx, P((q) => { q.moveTo(-82, -6); q.quadraticCurveTo(-86, -90, 0, -98); q.quadraticCurveTo(86, -90, 82, -6); q.quadraticCurveTo(60, -66, 0 + fx, -64); q.quadraticCurveTo(-60, -66, -82, -6); q.closePath(); }), col, { lw: 5, off: 6, hi: 0.15 }); return; }
   if (s === 'grey') return;
 }
@@ -480,6 +545,27 @@ export function hat(ctx, c, kind, turn, fx = 0) {
     ctx.translate(fx * 0.3, -88); cel(ctx, rr(-56, -50, 112, 58, 14), '#b92a2f', { lw: 5, off: 5 }); cel(ctx, rr(-60, -4, 120, 14, 5), '#1d1b22', { lw: 3, off: 2 });
   } else if (kind === 'tophat') {
     ctx.translate(fx * 0.3, -86); cel(ctx, poly([-50, 6, 50, 6, 56, -110, -56, -110]), '#1d1b22', { lw: 5, off: 6 }); cel(ctx, rr(-90, 0, 180, 16, 8), '#1d1b22', { lw: 4, off: 2 });
+  } else if (kind === 'galea') {
+    // Legionärshelm mit Wangenklappen und rotem Busch
+    ctx.translate(fx * 0.3, -60);
+    cel(ctx, P((q) => { q.moveTo(-88, 20); q.quadraticCurveTo(-96, -96, 0, -104); q.quadraticCurveTo(96, -96, 88, 20); q.quadraticCurveTo(0, -6, -88, 20); q.closePath(); }), c.helm || '#b9bcc4', { lw: 5, off: 8, hi: 0.35 });
+    cel(ctx, rr(-100, 8, 200, 16, 6), dark(c.helm || '#b9bcc4', 0.15), { lw: 4, off: 2 });
+    for (const sx of turn > 0.3 ? [-1] : [-1, 1]) cel(ctx, P((q) => { const x0 = sx * 80 + (sx < 0 ? turn * 18 : 0); q.moveTo(x0, 10); q.lineTo(x0 + sx * 10, 80); q.quadraticCurveTo(x0 - sx * 10, 104, x0 - sx * 22, 80); q.lineTo(x0 - sx * 24, 14); q.closePath(); }), c.helm || '#b9bcc4', { lw: 4, off: 3, hi: 0.3 });
+    if (c.crest !== false) { cel(ctx, P((q) => { q.moveTo(-66, -92); q.quadraticCurveTo(-40, -200, 0, -196); q.quadraticCurveTo(40, -200, 66, -92); q.quadraticCurveTo(0, -128, -66, -92); q.closePath(); }), c.crestCol || '#c4202e', { lw: 4.5, off: 5 }); for (let i = -4; i <= 4; i++) line(ctx, [i * 12, -120, i * 14, -180 + Math.abs(i) * 8], { lw: 2.2, color: rgba(INK, 0.3) }); }
+  } else if (kind === 'bandana') {
+    ctx.translate(fx * 0.3, -70); cel(ctx, P((q) => { q.moveTo(-86, 20); q.quadraticCurveTo(-90, -70, 0, -78); q.quadraticCurveTo(90, -70, 86, 20); q.quadraticCurveTo(0, -4, -86, 20); q.closePath(); }), c.band || '#b8302e', { lw: 5, off: 6 });
+    cel(ctx, P((q) => { q.moveTo(-84, 0); q.lineTo(-130, 30); q.lineTo(-112, 52); q.lineTo(-80, 16); q.closePath(); }), c.band || '#b8302e', { lw: 4, off: 3 });
+    for (let i = 0; i < 6; i++) { ctx.fillStyle = 'rgba(255,255,255,0.6)'; ctx.beginPath(); ctx.arc(-60 + i * 24, -30 - (i % 2) * 14, 5, 0, 7); ctx.fill(); }
+  } else if (kind === 'diadem') {
+    // Goldreif mit Uräusschlange (Kleopatra)
+    ctx.translate(fx * 0.3, -44); cel(ctx, P((q) => { q.ellipse(0, 0, 92, 22, 0, Math.PI * 1.02, Math.PI * 1.98); q.ellipse(0, -10, 92, 22, 0, Math.PI * 1.98, Math.PI * 1.02, true); q.closePath(); }), '#e8b84a', { lw: 4, off: 3, hi: 0.4 });
+    ctx.translate(fx * 0.35, -26); cel(ctx, P((q) => { q.moveTo(-8, 10); q.quadraticCurveTo(-16, -20, 0, -34); q.quadraticCurveTo(16, -20, 8, 10); q.closePath(); }), '#e8b84a', { lw: 3.5, off: 2, hi: 0.4 }); cel(ctx, ell(0, -10, 6, 6), '#2f6fb0', { lw: 2.5, off: 1 });
+  } else if (kind === 'veil') {
+    // Toga über den Kopf gezogen (Opfer-/Priesterhaltung)
+    ctx.translate(fx * 0.2, -40); cel(ctx, P((q) => { q.moveTo(-104, 150); q.quadraticCurveTo(-120, -80, 0, -78); q.quadraticCurveTo(120, -80, 104, 150); q.quadraticCurveTo(90, 40, 80, -10); q.quadraticCurveTo(0, -60, -80, -10); q.quadraticCurveTo(-90, 40, -104, 150); q.closePath(); }), c.coat || '#f3eee2', { lw: 5, off: 6 });
+  } else if (kind === 'gaulHelm') {
+    ctx.translate(fx * 0.3, -70); cel(ctx, P((q) => { q.moveTo(-84, 14); q.quadraticCurveTo(-88, -86, 0, -94); q.quadraticCurveTo(88, -86, 84, 14); q.quadraticCurveTo(0, -4, -84, 14); q.closePath(); }), '#c9923a', { lw: 5, off: 7, hi: 0.35 });
+    cel(ctx, rr(-90, 2, 180, 16, 6), '#a8762a', { lw: 4, off: 2 }); cel(ctx, ell(0, -96, 14, 14), '#c9923a', { lw: 4, off: 2, hi: 0.4 });
   } else if (kind === 'cap') {
     ctx.translate(fx * 0.3, -80); cel(ctx, P((q) => { q.ellipse(0, 10, 82, 50, 0, Math.PI, 0); q.closePath(); }), '#5a4a3a', { lw: 5, off: 4 }); cel(ctx, ell(fx * 0.5 + 30, 10, 60, 12), '#4a3a2c', { lw: 4, off: 2 });
   }

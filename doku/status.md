@@ -1,5 +1,16 @@
 # Status – MACHT & FALL
 
+## Folge 2 (2D): Caesar – fertig produziert und geprüft
+- **Datei:** `folge_02/folge_02.mp4` (1080×1920, 30 fps, H.264 und AAC, 120,5 s).
+- **Begleitdateien:** Cover, Character-Sheet, Skript mit Quellen (`skript.md`), Titel und Captions (`veroeffentlichung.md`).
+- **Neue Bausteine:** Das Figuren-Rig kann jetzt antike Kostüme: Toga mit Purpursaum, Tunika, Legionär mit Schienenpanzer und Helm, Gallier, ägyptisches Gewand, Umhang. Dazu kommen die Frisuren `caesar`, `roman`, `cleo` und `gaul`. Neue Kulissen in `assets2d/bg2.js`: Tempel, Säule, Feldzeichen, Galeere, Palme, Leuchtturm, Amtsstuhl, Fluss, Palisade, Würfel, Schriftrolle. Die Besetzung steht in `assets2d/cast2.js`.
+- **Bauen:** `node render.mjs folge_02 --workers 3` (ca. 2,5 min), dann `python3 folge_02/mix.py` und `bash folge_02/export.sh`.
+- **Qualitätskontrolle:**
+  - Kontaktabzüge (1 Bild/s) zweimal durchgesehen; Bildausschnitte, Pins und Texte korrigiert.
+  - Helligkeitsscan aller 3.615 Bilder: keine Fehlbilder.
+  - Stimme liegt bei 0,353 s (Soll 0,35 s).
+  - Lautheit −13,8 LUFS, Peak −1,8 dBFS (wie Folge 1).
+
 ## Folge 1 (2D-Fassung): Napoleon – fertig produziert und geprüft
 - Datei: `folge_01_2d/folge_01_2d.mp4` (1080×1920, 30 fps, H.264, AAC, 123,5 s). Komplett 2D-Cartoon (Cut-out-Rig, Cel-Shading), ohne 3D.
 - Begleitdateien: Cover `folge_01_2d/cover.png`, Character-Sheet `folge_01_2d/character_sheet.png`, Stil `folge_01_2d/stilbibel_2d.md`. Skript und Quellen wie in der 3D-Fassung (`folge_01/skript.md`).

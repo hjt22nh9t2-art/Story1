@@ -49,14 +49,15 @@ function drawMap(ctx, cam, t, o = {}, path, empire, waves) {
   ctx.strokeStyle = 'rgba(150,104,60,0.28)'; ctx.lineWidth = 22 * px; ctx.stroke(path); // Innenkante
   if (o.empire > 0) { ctx.globalAlpha = clamp(o.empire); ctx.fillStyle = 'rgba(60,105,225,0.55)'; ctx.fill(empire); ctx.strokeStyle = 'rgba(30,60,150,0.9)'; ctx.lineWidth = 5 * px; ctx.setLineDash([16 * px, 10 * px]); ctx.stroke(empire); ctx.setLineDash([]); ctx.globalAlpha = 1; }
   if (o.highlight) for (const h of o.highlight) { const [x, y] = xy(h.lon, h.lat); const k = clamp(h.k ?? 1); ctx.fillStyle = rgba(h.color || '#e8463a', 0.35 * k); ctx.beginPath(); ctx.arc(x, y, h.r * K * k, 0, 7); ctx.fill(); }
+  for (const rg of o.regions || []) { const k = clamp(rg.k ?? 1); if (k <= 0) continue; const pp = new Path2D(); rg.pts.forEach(([lo, la], i) => { const [x, y] = xy(lo, la); if (i === 0) pp.moveTo(x, y); else pp.lineTo(x, y); }); pp.closePath(); ctx.globalAlpha = k; ctx.fillStyle = rgba(rg.color || '#c4202e', rg.alpha ?? 0.45); ctx.fill(pp); ctx.strokeStyle = rgba(rg.color || '#c4202e', 0.95); ctx.lineWidth = 5 * px; ctx.setLineDash([16 * px, 10 * px]); ctx.stroke(pp); ctx.setLineDash([]); ctx.globalAlpha = 1; }
   ctx.restore();
   ctx.strokeStyle = INK; ctx.lineWidth = 3.5 * px; ctx.stroke(path);
   // Namen
   if (o.labels !== false) {
     ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
     const lab = (n, lo, la, s, col, a) => { const [x, y] = xy(lo, la); ctx.save(); ctx.translate(x, y); ctx.scale(px, px); ctx.font = `600 ${Math.round(34 * s)}px Oswald`; ctx.fillStyle = rgba(col, a); if (ctx.letterSpacing !== undefined) ctx.letterSpacing = '6px'; ctx.fillText(n, 0, 0); ctx.restore(); };
-    for (const [n, lo, la, s] of SEAS) lab(n, lo, la, s, '#14405e', 0.55);
-    for (const [n, lo, la, s] of LANDS) lab(n, lo, la, s, '#7a5432', 0.55);
+    for (const [n, lo, la, s] of o.seas || SEAS) lab(n, lo, la, s, '#14405e', 0.55);
+    for (const [n, lo, la, s] of o.lands || LANDS) lab(n, lo, la, s, '#7a5432', 0.55);
   }
   // Pfeile
   for (const a of o.arrows || []) arrow(ctx, a, t, px);
