@@ -1,5 +1,6 @@
 """Tonmischung Folge 2 „Caesar“: Sprecher + prozedurale Musik + Atmos + Effekte.
 Aufruf: python3 folge_02/mix.py  ->  folge_01/roh/mix.wav
+Ohne Möwen und ohne synthetische Menschenmenge/Gemurmel (überarbeitet nach Zuschauer-Feedback).
 """
 import json, os, sys
 import numpy as np
@@ -155,15 +156,6 @@ w = sfx.wind(D, seed=11); wv = sfx.waves(D, seed=12)
 fx += set_rms(wv, -37) * mask([(19.45, 27.1), (68.25, 71.1)])
 fx += set_rms(lp(wv, 700), -40) * mask([(56.1, 59.35)])  # Fluss
 fx += set_rms(lp(w, 900), -40) * mask([(15.5, 19.45), (43.5, 49.3), (84.1, 88.5)])
-for i, t in enumerate([20.2, 22.4, 24.8, 69.0]): put(fx, sfx.gull(i), t, -24, 0.4 * (-1) ** i)
-# Menge / Jubel
-crowd = mu.crowd(D, 7)
-exc = smooth_env(N, [(0, 1.2), (2.3, 1.0), (27.1, 1.0), (30, 1.3), (37.9, 1.0), (49.3, 1.2), (100.7, 0.8), (102.5, 1.4)])
-fx += stereo(set_rms(crowd, -33) * exc, 0.6, 2) * mask([(0, 2.35), (27.1, 31.2), (37.9, 39.75), (49.3, 52.65), (100.7, 104.4)])
-# Senat: Murmeln
-mur = lp(mu.crowd(D, 9), 1100)
-fx += S(set_rms(mur, -40)) * mask([(2.35, 5.85), (34.6, 37.9), (52.65, 54.15), (78.75, 84.1), (88.5, 92.1), (108.25, 113.35)])
-fx += S(set_rms(mur, -36)) * mask([(52.65, 54.15), (82.0, 84.1)])
 # Feuer / Fackeln / Kerze
 fire = mu.fire(D, 4)
 fx += stereo(set_rms(fire, -42), 0.5, 3) * mask([(15.5, 19.45), (31.2, 34.6), (54.15, 56.1), (113.35, 116.9)])

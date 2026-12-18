@@ -208,7 +208,7 @@ function torso(ctx, c, hipY, turn) {
       cel(ctx, rr(cx - wx - 2, hipY - 40, (wx + 2) * 2, 14, 5), '#e2b24a', { lw: 3, off: 2 });
       const col2 = P((q) => { q.moveTo(cx - sx - 2, top + 8); q.quadraticCurveTo(cx, top + 92, cx + sx + 2, top + 8); q.quadraticCurveTo(cx, top + 30, cx - sx - 2, top + 8); q.closePath(); });
       cel(ctx, col2, '#e2b24a', { lw: 4, off: 4, hi: 0.3 });
-      ctx.save(); ctx.clip(col2); for (let i = 0; i < 3; i++) { ctx.strokeStyle = tc(['#2f6fb0', '#c4202e', '#2a9a7a'][i]); ctx.lineWidth = 7; ctx.beginPath(); ctx.ellipse(cx, top - 10, sx - 10 - i * 14, 70 - i * 16, 0, 0.15, Math.PI - 0.15); ctx.stroke(); } ctx.restore();
+      ctx.save(); ctx.clip(col2); for (let i = 0; i < 3; i++) { ctx.strokeStyle = tc(['#2f6fb0', '#c4202e', '#2a9a7a'][i]); ctx.lineWidth = 7; ctx.beginPath(); ctx.ellipse(cx, top - 10, Math.max(4, sx - 10 - i * 14), Math.max(4, 70 - i * 16), 0, 0.15, Math.PI - 0.15); ctx.stroke(); } ctx.restore();
     }
     if (o === 'toga') { line(ctx, [cx - sx + 4, top + 16, cx + wx, hipY + 20], { lw: 16, color: tc('#f1ebde') }); }
     if (o === 'dress') { cel(ctx, rr(cx - wx - 2, hipY - 40, (wx + 2) * 2, 18, 6), c.coat2 || '#f1e6d0', { lw: 3, off: 3 }); cel(ctx, P((q) => { q.moveTo(cx - sx * 0.7, top + 4); q.quadraticCurveTo(cx, top + 52, cx + sx * 0.7, top + 4); q.closePath(); }), '#f4ead8', { lw: 3, off: 3 }); }
@@ -372,6 +372,7 @@ function head(ctx, c, turnBody) {
   if (c.age > 0) { ctx.save(); ctx.globalAlpha *= c.age; curve(ctx, fx - 40, 44, fx - 30, 58, fx - 22, 66, { lw: 3, color: rgba(INK, 0.5) }); curve(ctx, fx + 40, 44, fx + 30, 58, fx + 22, 66, { lw: 3, color: rgba(INK, 0.5) }); line(ctx, [fx - 20, -44, fx + 20, -44], { lw: 2.5, color: rgba(INK, 0.35) }); ctx.restore(); }
   eyes(ctx, c, fx, turn);
   nose(ctx, c, fx, turn);
+  if (c.beard) { const bw = hw * 0.93; cel(ctx, P((q) => { q.moveTo(-bw + fx * 0.2, 6); q.quadraticCurveTo(-bw * 0.9 + fx * 0.3, 100, fx * 0.9, 108); q.quadraticCurveTo(bw * 0.9 + fx * 0.5, 100, bw + fx * 0.4, 6); q.quadraticCurveTo(bw * 0.7 + fx * 0.5, 58, fx + 30, 46); q.quadraticCurveTo(fx, 40, fx - 30, 46); q.quadraticCurveTo(-bw * 0.7 + fx * 0.3, 58, -bw + fx * 0.2, 6); q.closePath(); }), c.beardCol || c.hair, { lw: 3.5, off: 4 }); }
   if (c.mustache === 'big') { cel(ctx, P((q) => { q.moveTo(fx, 40); q.quadraticCurveTo(fx - 40, 30, fx - 56, 80); q.quadraticCurveTo(fx - 30, 58, fx, 50); q.quadraticCurveTo(fx + 30, 58, fx + 56, 80); q.quadraticCurveTo(fx + 40, 30, fx, 40); q.closePath(); }), c.hair, { lw: 3.5, off: 3 }); }
   else if (c.mustache) { cel(ctx, P((q) => { q.moveTo(fx - 4, 42); q.quadraticCurveTo(fx - 30, 34, fx - 38, 50); q.quadraticCurveTo(fx - 20, 48, fx, 48); q.quadraticCurveTo(fx + 20, 48, fx + 36, 50); q.quadraticCurveTo(fx + 28, 34, fx + 4, 42); q.closePath(); }), c.hair, { lw: 3, off: 3 }); }
   mouth(ctx, c, fx + turn * 4, turn);
@@ -560,6 +561,15 @@ export function hat(ctx, c, kind, turn, fx = 0) {
     // Goldreif mit Uräusschlange (Kleopatra)
     ctx.translate(fx * 0.3, -44); cel(ctx, P((q) => { q.ellipse(0, 0, 92, 22, 0, Math.PI * 1.02, Math.PI * 1.98); q.ellipse(0, -10, 92, 22, 0, Math.PI * 1.98, Math.PI * 1.02, true); q.closePath(); }), '#e8b84a', { lw: 4, off: 3, hi: 0.4 });
     ctx.translate(fx * 0.35, -26); cel(ctx, P((q) => { q.moveTo(-8, 10); q.quadraticCurveTo(-16, -20, 0, -34); q.quadraticCurveTo(16, -20, 8, 10); q.closePath(); }), '#e8b84a', { lw: 3.5, off: 2, hi: 0.4 }); cel(ctx, ell(0, -10, 6, 6), '#2f6fb0', { lw: 2.5, off: 1 });
+  } else if (kind === 'nemes') {
+    // Pharaonen-Kopftuch, gestreift, mit Uräus
+    ctx.translate(fx * 0.25, -60); const A = c.nemesA || '#e2b24a', Bc = c.nemesB || '#2a4f9a';
+    for (const sx of turn > 0.3 ? [-1] : [-1, 1]) cel(ctx, P((q) => { q.moveTo(sx * 70, 10); q.lineTo(sx * 112, 190); q.lineTo(sx * 70, 196); q.lineTo(sx * 58, 40); q.closePath(); }), A, { lw: 4.5, off: 4 });
+    const cap = P((q) => { q.moveTo(-96, 60); q.quadraticCurveTo(-104, -70, 0, -84); q.quadraticCurveTo(104, -70, 96, 60); q.lineTo(80, 64); q.quadraticCurveTo(74, 6, 0, 4); q.quadraticCurveTo(-74, 6, -80, 64); q.closePath(); });
+    cel(ctx, cap, A, { lw: 5, off: 7, hi: 0.3 });
+    ctx.save(); ctx.clip(cap); ctx.strokeStyle = tc(Bc); ctx.lineWidth = 9; for (let y = -80; y < 70; y += 22) { ctx.beginPath(); ctx.moveTo(-120, y); ctx.quadraticCurveTo(0, y - 30, 120, y); ctx.stroke(); } ctx.restore();
+    cel(ctx, rr(-82, -4, 164, 16, 6), A, { lw: 4, off: 2 });
+    ctx.translate(fx * 0.3, -6); cel(ctx, P((q) => { q.moveTo(-8, 10); q.quadraticCurveTo(-16, -20, 0, -34); q.quadraticCurveTo(16, -20, 8, 10); q.closePath(); }), '#e8b84a', { lw: 3.5, off: 2, hi: 0.4 });
   } else if (kind === 'veil') {
     // Toga über den Kopf gezogen (Opfer-/Priesterhaltung)
     ctx.translate(fx * 0.2, -40); cel(ctx, P((q) => { q.moveTo(-104, 150); q.quadraticCurveTo(-120, -80, 0, -78); q.quadraticCurveTo(120, -80, 104, 150); q.quadraticCurveTo(90, 40, 80, -10); q.quadraticCurveTo(0, -60, -80, -10); q.quadraticCurveTo(-90, 40, -104, 150); q.closePath(); }), c.coat || '#f3eee2', { lw: 5, off: 6 });

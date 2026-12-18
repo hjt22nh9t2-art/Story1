@@ -1,5 +1,18 @@
 # Status – MACHT & FALL
 
+## Folge 3 (2D): Kleopatra – fertig produziert und geprüft
+- **Datei:** `folge_03/folge_03.mp4` (1080×1920, 30 fps, H.264 und AAC, 103,2 s).
+- **Begleitdateien:** Cover, Character-Sheet, Skript mit Quellen (`skript.md`), Titel und Captions (`veroeffentlichung.md`).
+- **Neue Bausteine:**
+  - Das Rig kann jetzt Bärte (`beard`) und das Pharaonen-Kopftuch (`hat: 'nemes'`).
+  - Die Besetzung steht in `assets2d/cast3.js`.
+  - Ägyptische Kulissen (Palast mit Lotussäulen, Thron, Pyramiden, Hafen) liegen in `folge_03/episode.js`.
+- **Ton:** keine Möwen, keine Menschenmenge und kein Gemurmel (siehe Stilbibel).
+- **Bauen:** `node render.mjs folge_03 --workers 3`, dann `python3 folge_03/mix.py` und `bash folge_03/export.sh`.
+
+## Ton-Überarbeitung Folge 1 (2D) und Folge 2
+Beide Folgen wurden ohne Möwen und ohne synthetische Menge oder Gemurmel neu gemischt und exportiert. Das Bild ist unverändert.
+
 ## Folge 2 (2D): Caesar – fertig produziert und geprüft
 - **Datei:** `folge_02/folge_02.mp4` (1080×1920, 30 fps, H.264 und AAC, 120,5 s).
 - **Begleitdateien:** Cover, Character-Sheet, Skript mit Quellen (`skript.md`), Titel und Captions (`veroeffentlichung.md`).

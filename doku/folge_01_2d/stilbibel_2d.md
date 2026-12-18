@@ -25,3 +25,4 @@ Die erste Serie im Repo („Der Leuchtturm von Nebelsand“, `serie/`) ist in 3D
 ## Ton
 - **Sprecherstimme:** dieselbe Stimme für die ganze Serie, Cartesia „Sebastian – Orator“.
 - **Musik und SFX:** prozedural erzeugt, ohne Lizenzrechte (`assets/music.py`, `assets/sfx.py`).
+- **Tabu (Zuschauerwunsch nach Folge 2):** keine Vogel- oder Möwengeräusche (`sfx.gull`) und keine synthetische Menschenmenge oder Gemurmel (`mu.crowd`), auch nicht leise im Hintergrund. Jubel und Volksmengen werden nur im Bild gezeigt.

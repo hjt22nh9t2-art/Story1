@@ -1,5 +1,6 @@
 """Tonmischung Folge 1 „Napoleon“: Sprecher + prozedurale Musik + Atmos + Effekte.
 Aufruf: python3 folge_01/mix.py  ->  folge_01/roh/mix.wav
+Ohne Möwen und ohne synthetische Menschenmenge/Gemurmel (überarbeitet nach Zuschauer-Feedback).
 """
 import json, os, sys
 import numpy as np
@@ -166,14 +167,7 @@ fx += set_rms(wv, -38) * mask([(3.0, 7.05), (14.65, 17.65), (90.6, 92.52)])
 fx += set_rms(lp(w, 900), -42) * mask([(3.0, 7.05), (31.55, 39.25), (61.85, 68.13)])
 fx += set_rms(lp(w, 1400), -34) * mask([(80.9, 85.3)])
 fx += set_rms(lp(w, 500), -40) * mask([(96.44, 101.15), (104.55, 108.37)])
-for i, t in enumerate([3.6, 5.4, 15.2, 16.8]): put(fx, sfx.gull(i), t, -24, 0.4 * (-1) ** i)
-# Hall-Atmosphäre Kathedrale
-crowdC = mu.crowd(D, 3); fx += S(set_rms(lp(crowdC, 900), -46)) * mask([(0, 3.0), (45.25, 52.75)])
-# Paris-Menge
-exc = smooth_env(N, [(24.75, 0.6), (26.0, 1.0), (27.85, 1.4), (29.6, 1.0)])
-fx += stereo(set_rms(mu.crowd(D, 7), -33) * exc, 0.6, 2) * mask([(24.75, 29.65)])
-# Saal: Murmeln + Schritte der Grenadiere
-fx += S(set_rms(lp(mu.crowd(D, 9), 1200), -42)) * mask([(41.4, 45.25)])
+# Saal: Schritte der Grenadiere
 for i, t in enumerate(np.arange(41.5, 43.4, 0.42)): put(fx, mu.boot(i), t, -20, 0.2 * (-1) ** i)
 # Schritte Brienne (Kies)
 for i, t in enumerate(np.arange(17.8, 21.1, 0.27)): put(fx, mu.snow_step(100 + i), t, -26, 0.15 * (-1) ** i)
