@@ -1,0 +1,79 @@
+{
+ "portrait": {
+  "datei": "taylor_2009_portrait.jpg",
+  "modus": "full",
+  "fokus": [
+   0.38,
+   0.33
+  ],
+  "jahr": 2009,
+  "nachweis": "sachab (Flickr) / CC BY 2.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Phil_Taylor_(4237057320).jpg",
+  "flickr": "https://flickr.com/photos/43574048@N00/4237057320",
+  "beschreibung": "Phil Taylor auf der Bühne der Ladbrokes World Darts Championship (PDC-WM), Aufnahme 2009 (Datum laut Commons: 28.06.2009)"
+ },
+ "bristow": {
+  "datei": "bristow_1985.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.25
+  ],
+  "jahr": 1985,
+  "archiv": true,
+  "nachweis": "Nicola, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Eric_Bristow_1985.jpg",
+  "beschreibung": "Eric Bristow bei den Winmau World Masters, 06.12.1985"
+ },
+ "oche": {
+  "datei": "taylor_wm_oche_2009.jpg",
+  "modus": "full",
+  "fokus": [
+   0.45,
+   0.55
+  ],
+  "jahr": 2009,
+  "nachweis": "sachab (Flickr) / CC BY 2.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Phil_Taylor_and_Adrian_Lewis_at_the_oche_(4236279571).jpg",
+  "flickr": "https://flickr.com/photos/43574048@N00/4236279571",
+  "beschreibung": "Phil Taylor und Adrian Lewis am Oche, Ladbrokes World Darts Championship, Aufnahme 2009"
+ },
+ "heute": {
+  "datei": "taylor_2026_september.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.3
+  ],
+  "jahr": 2026,
+  "nachweis": "Oche180 (YouTube) / CC BY 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Phil_Taylor_2026_2.png",
+  "video": "https://www.youtube.com/watch?v=n_DZIrwvH30",
+  "beschreibung": "Phil Taylor im September 2026 (Standbild aus YouTube-Video, CC BY 4.0)"
+ },
+ "littler": {
+  "datei": "littler_berlin_2026.jpg",
+  "modus": "full",
+  "fokus": [
+   0.78,
+   0.3
+  ],
+  "jahr": 2026,
+  "nachweis": "Sandro Halank, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:2026-03-26_Premier_League_Darts_%E2%80%93_Night_8_%E2%80%93_Berlin_2026_by_Sandro_Halank%E2%80%93082.jpg",
+  "beschreibung": "Luke Littler beim Wurf, Premier League Darts, Uber Arena Berlin, 26.03.2026"
+ },
+ "london": {
+  "datei": "taylor_2026_april.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.3
+  ],
+  "jahr": 2026,
+  "nachweis": "Oche180 (YouTube) / CC BY 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Phil_Taylor_2026.png",
+  "video": "https://www.youtube.com/watch?v=OtfuRVitxOo",
+  "beschreibung": "Phil Taylor im Podcast „Double Tops“, April 2026 (Standbild aus YouTube-Video, CC BY 4.0)"
+ }
+}

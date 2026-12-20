@@ -1,0 +1,791 @@
+{
+"synthesis_id": "979bde12-feca-44ec-9b37-83a8a098da53",
+"stimme": "Cartesia sonic-3.5 (Speko), Voice b7187e84-fe22-4344-ba4a-bc013fcb533e",
+"words": [
+{
+"text": "16",
+"start_ms": 100,
+"end_ms": 400
+},
+{
+"text": "Weltmeistertitel,",
+"start_ms": 400,
+"end_ms": 2000
+},
+{
+"text": "mehr",
+"start_ms": 2000,
+"end_ms": 2300
+},
+{
+"text": "als",
+"start_ms": 2300,
+"end_ms": 2400
+},
+{
+"text": "jeder",
+"start_ms": 2400,
+"end_ms": 2700
+},
+{
+"text": "andere",
+"start_ms": 2700,
+"end_ms": 3000
+},
+{
+"text": "Darts-Spieler.",
+"start_ms": 3000,
+"end_ms": 4100
+},
+{
+"text": "Doch",
+"start_ms": 4100,
+"end_ms": 4300
+},
+{
+"text": "angefangen",
+"start_ms": 4300,
+"end_ms": 4800
+},
+{
+"text": "hat",
+"start_ms": 4800,
+"end_ms": 5000
+},
+{
+"text": "alles",
+"start_ms": 5000,
+"end_ms": 5700
+},
+{
+"text": "in",
+"start_ms": 5800,
+"end_ms": 5900
+},
+{
+"text": "einer",
+"start_ms": 5900,
+"end_ms": 6100
+},
+{
+"text": "Keramikfabrik.",
+"start_ms": 6100,
+"end_ms": 6700
+},
+{
+"text": "Phil",
+"start_ms": 7700,
+"end_ms": 7900
+},
+{
+"text": "Taylor.",
+"start_ms": 7900,
+"end_ms": 8300
+},
+{
+"text": "Geboren",
+"start_ms": 9100,
+"end_ms": 9500
+},
+{
+"text": "1960",
+"start_ms": 9500,
+"end_ms": 11000
+},
+{
+"text": "in",
+"start_ms": 11000,
+"end_ms": 11100
+},
+{
+"text": "Stoke-on-Trent.",
+"start_ms": 11100,
+"end_ms": 12000
+},
+{
+"text": "Er",
+"start_ms": 12400,
+"end_ms": 12500
+},
+{
+"text": "fertigt",
+"start_ms": 12500,
+"end_ms": 13000
+},
+{
+"text": "Griffe",
+"start_ms": 13000,
+"end_ms": 13300
+},
+{
+"text": "für",
+"start_ms": 13300,
+"end_ms": 13400
+},
+{
+"text": "Toilettenpapierhalter.",
+"start_ms": 13400,
+"end_ms": 14500
+},
+{
+"text": "Dann",
+"start_ms": 15200,
+"end_ms": 15400
+},
+{
+"text": "trifft",
+"start_ms": 15400,
+"end_ms": 15700
+},
+{
+"text": "er",
+"start_ms": 15700,
+"end_ms": 15800
+},
+{
+"text": "Eric",
+"start_ms": 15800,
+"end_ms": 16100
+},
+{
+"text": "Bristow,",
+"start_ms": 16100,
+"end_ms": 16800
+},
+{
+"text": "den",
+"start_ms": 16800,
+"end_ms": 17000
+},
+{
+"text": "Star",
+"start_ms": 17000,
+"end_ms": 17300
+},
+{
+"text": "der",
+"start_ms": 17300,
+"end_ms": 17400
+},
+{
+"text": "Szene.",
+"start_ms": 17400,
+"end_ms": 17900
+},
+{
+"text": "Bristow",
+"start_ms": 18500,
+"end_ms": 18900
+},
+{
+"text": "leiht",
+"start_ms": 18900,
+"end_ms": 19100
+},
+{
+"text": "ihm",
+"start_ms": 19100,
+"end_ms": 19200
+},
+{
+"text": "rund",
+"start_ms": 19200,
+"end_ms": 19500
+},
+{
+"text": "10.000",
+"start_ms": 19500,
+"end_ms": 20200
+},
+{
+"text": "Pfund.",
+"start_ms": 20200,
+"end_ms": 20600
+},
+{
+"text": "Die",
+"start_ms": 21100,
+"end_ms": 21200
+},
+{
+"text": "Bedingung:",
+"start_ms": 21200,
+"end_ms": 21900
+},
+{
+"text": "Er",
+"start_ms": 22100,
+"end_ms": 22200
+},
+{
+"text": "soll",
+"start_ms": 22200,
+"end_ms": 22400
+},
+{
+"text": "seinen",
+"start_ms": 22400,
+"end_ms": 22600
+},
+{
+"text": "Job",
+"start_ms": 22600,
+"end_ms": 22900
+},
+{
+"text": "kündigen.",
+"start_ms": 22900,
+"end_ms": 23700
+},
+{
+"text": "1990.",
+"start_ms": 23700,
+"end_ms": 25700
+},
+{
+"text": "WM-Finale.",
+"start_ms": 25800,
+"end_ms": 26700
+},
+{
+"text": "Taylor",
+"start_ms": 27300,
+"end_ms": 27600
+},
+{
+"text": "gegen",
+"start_ms": 27600,
+"end_ms": 27800
+},
+{
+"text": "seinen",
+"start_ms": 27800,
+"end_ms": 28100
+},
+{
+"text": "eigenen",
+"start_ms": 28100,
+"end_ms": 28400
+},
+{
+"text": "Mentor.",
+"start_ms": 28400,
+"end_ms": 29100
+},
+{
+"text": "Er",
+"start_ms": 29100,
+"end_ms": 29200
+},
+{
+"text": "gewinnt",
+"start_ms": 29200,
+"end_ms": 29600
+},
+{
+"text": "6",
+"start_ms": 29600,
+"end_ms": 29900
+},
+{
+"text": "zu",
+"start_ms": 29900,
+"end_ms": 30000
+},
+{
+"text": "1.",
+"start_ms": 30000,
+"end_ms": 30600
+},
+{
+"text": "1993",
+"start_ms": 30900,
+"end_ms": 32600
+},
+{
+"text": "verlässt",
+"start_ms": 32600,
+"end_ms": 33000
+},
+{
+"text": "er",
+"start_ms": 33000,
+"end_ms": 33000
+},
+{
+"text": "mit",
+"start_ms": 33000,
+"end_ms": 33200
+},
+{
+"text": "15",
+"start_ms": 33200,
+"end_ms": 33700
+},
+{
+"text": "anderen",
+"start_ms": 33700,
+"end_ms": 34100
+},
+{
+"text": "Topspielern",
+"start_ms": 34100,
+"end_ms": 34600
+},
+{
+"text": "den",
+"start_ms": 34600,
+"end_ms": 34800
+},
+{
+"text": "alten",
+"start_ms": 34800,
+"end_ms": 35100
+},
+{
+"text": "Verband",
+"start_ms": 35100,
+"end_ms": 35700
+},
+{
+"text": "und",
+"start_ms": 35800,
+"end_ms": 35900
+},
+{
+"text": "gründet",
+"start_ms": 35900,
+"end_ms": 36300
+},
+{
+"text": "die",
+"start_ms": 36300,
+"end_ms": 36400
+},
+{
+"text": "spätere",
+"start_ms": 36400,
+"end_ms": 36800
+},
+{
+"text": "PDC",
+"start_ms": 36800,
+"end_ms": 37300
+},
+{
+"text": "mit.",
+"start_ms": 37300,
+"end_ms": 37600
+},
+{
+"text": "Acht",
+"start_ms": 38100,
+"end_ms": 38400
+},
+{
+"text": "WM-Titel",
+"start_ms": 38400,
+"end_ms": 38900
+},
+{
+"text": "in",
+"start_ms": 38900,
+"end_ms": 39000
+},
+{
+"text": "Folge.",
+"start_ms": 39000,
+"end_ms": 39500
+},
+{
+"text": "2010",
+"start_ms": 40500,
+"end_ms": 41300
+},
+{
+"text": "wirft",
+"start_ms": 41300,
+"end_ms": 41600
+},
+{
+"text": "er",
+"start_ms": 41600,
+"end_ms": 41700
+},
+{
+"text": "als",
+"start_ms": 41700,
+"end_ms": 41800
+},
+{
+"text": "Erster",
+"start_ms": 41800,
+"end_ms": 42200
+},
+{
+"text": "zweimal",
+"start_ms": 42200,
+"end_ms": 42700
+},
+{
+"text": "ein",
+"start_ms": 42700,
+"end_ms": 42800
+},
+{
+"text": "perfektes",
+"start_ms": 42800,
+"end_ms": 43500
+},
+{
+"text": "Leg",
+"start_ms": 43500,
+"end_ms": 43700
+},
+{
+"text": "in",
+"start_ms": 43700,
+"end_ms": 43800
+},
+{
+"text": "einem",
+"start_ms": 43800,
+"end_ms": 44000
+},
+{
+"text": "einzigen",
+"start_ms": 44000,
+"end_ms": 44400
+},
+{
+"text": "Spiel.",
+"start_ms": 44400,
+"end_ms": 44800
+},
+{
+"text": "Doch",
+"start_ms": 45400,
+"end_ms": 45600
+},
+{
+"text": "es",
+"start_ms": 45600,
+"end_ms": 45600
+},
+{
+"text": "gibt",
+"start_ms": 45600,
+"end_ms": 45800
+},
+{
+"text": "auch",
+"start_ms": 45800,
+"end_ms": 46000
+},
+{
+"text": "Schatten:",
+"start_ms": 46000,
+"end_ms": 46600
+},
+{
+"text": "2001",
+"start_ms": 46700,
+"end_ms": 47600
+},
+{
+"text": "wird",
+"start_ms": 47600,
+"end_ms": 47700
+},
+{
+"text": "er",
+"start_ms": 47700,
+"end_ms": 47800
+},
+{
+"text": "wegen",
+"start_ms": 47800,
+"end_ms": 48000
+},
+{
+"text": "sexueller",
+"start_ms": 48000,
+"end_ms": 48500
+},
+{
+"text": "Übergriffe",
+"start_ms": 48500,
+"end_ms": 49100
+},
+{
+"text": "auf",
+"start_ms": 49100,
+"end_ms": 49200
+},
+{
+"text": "zwei",
+"start_ms": 49200,
+"end_ms": 49500
+},
+{
+"text": "Frauen",
+"start_ms": 49500,
+"end_ms": 49800
+},
+{
+"text": "verurteilt.",
+"start_ms": 49800,
+"end_ms": 50600
+},
+{
+"text": "2018",
+"start_ms": 50900,
+"end_ms": 51800
+},
+{
+"text": "verliert",
+"start_ms": 51800,
+"end_ms": 52200
+},
+{
+"text": "er",
+"start_ms": 52200,
+"end_ms": 52200
+},
+{
+"text": "sein",
+"start_ms": 52200,
+"end_ms": 52400
+},
+{
+"text": "letztes",
+"start_ms": 52400,
+"end_ms": 52800
+},
+{
+"text": "WM-Finale.",
+"start_ms": 52800,
+"end_ms": 53700
+},
+{
+"text": "Im",
+"start_ms": 53800,
+"end_ms": 53900
+},
+{
+"text": "November",
+"start_ms": 53900,
+"end_ms": 54300
+},
+{
+"text": "2026",
+"start_ms": 54300,
+"end_ms": 55600
+},
+{
+"text": "wagt",
+"start_ms": 55600,
+"end_ms": 55800
+},
+{
+"text": "er",
+"start_ms": 55800,
+"end_ms": 55900
+},
+{
+"text": "noch",
+"start_ms": 55900,
+"end_ms": 56100
+},
+{
+"text": "ein",
+"start_ms": 56100,
+"end_ms": 56200
+},
+{
+"text": "Comeback …",
+"start_ms": 56200,
+"end_ms": 57000
+},
+{
+"text": "und",
+"start_ms": 57000,
+"end_ms": 57100
+},
+{
+"text": "verliert",
+"start_ms": 57100,
+"end_ms": 57500
+},
+{
+"text": "alle",
+"start_ms": 57500,
+"end_ms": 57700
+},
+{
+"text": "fünf",
+"start_ms": 57700,
+"end_ms": 58000
+},
+{
+"text": "Spiele.",
+"start_ms": 58000,
+"end_ms": 58800
+},
+{
+"text": "Heute",
+"start_ms": 58900,
+"end_ms": 59200
+},
+{
+"text": "dominiert",
+"start_ms": 59200,
+"end_ms": 59700
+},
+{
+"text": "Luke",
+"start_ms": 59700,
+"end_ms": 60000
+},
+{
+"text": "Littler.",
+"start_ms": 60000,
+"end_ms": 60700
+},
+{
+"text": "Für",
+"start_ms": 60700,
+"end_ms": 60800
+},
+{
+"text": "die",
+"start_ms": 60800,
+"end_ms": 61000
+},
+{
+"text": "einen",
+"start_ms": 61000,
+"end_ms": 61200
+},
+{
+"text": "ist",
+"start_ms": 61200,
+"end_ms": 61400
+},
+{
+"text": "er",
+"start_ms": 61400,
+"end_ms": 61500
+},
+{
+"text": "der",
+"start_ms": 61500,
+"end_ms": 61600
+},
+{
+"text": "neue",
+"start_ms": 61600,
+"end_ms": 61800
+},
+{
+"text": "Taylor …",
+"start_ms": 61800,
+"end_ms": 62600
+},
+{
+"text": "für",
+"start_ms": 62600,
+"end_ms": 62800
+},
+{
+"text": "die",
+"start_ms": 62800,
+"end_ms": 62900
+},
+{
+"text": "anderen",
+"start_ms": 62900,
+"end_ms": 63300
+},
+{
+"text": "bleibt",
+"start_ms": 63300,
+"end_ms": 63600
+},
+{
+"text": "einer",
+"start_ms": 63600,
+"end_ms": 63800
+},
+{
+"text": "unerreicht.",
+"start_ms": 63800,
+"end_ms": 64800
+},
+{
+"text": "Wird",
+"start_ms": 64900,
+"end_ms": 65100
+},
+{
+"text": "ihn",
+"start_ms": 65100,
+"end_ms": 65300
+},
+{
+"text": "jemals",
+"start_ms": 65300,
+"end_ms": 65600
+},
+{
+"text": "jemand",
+"start_ms": 65600,
+"end_ms": 65900
+},
+{
+"text": "übertreffen?",
+"start_ms": 65900,
+"end_ms": 66800
+},
+{
+"text": "Oder",
+"start_ms": 66800,
+"end_ms": 67100
+},
+{
+"text": "bleibt",
+"start_ms": 67100,
+"end_ms": 67400
+},
+{
+"text": "The",
+"start_ms": 67400,
+"end_ms": 67500
+},
+{
+"text": "Power",
+"start_ms": 67500,
+"end_ms": 67800
+},
+{
+"text": "für",
+"start_ms": 67800,
+"end_ms": 68000
+},
+{
+"text": "immer",
+"start_ms": 68000,
+"end_ms": 68200
+},
+{
+"text": "der",
+"start_ms": 68200,
+"end_ms": 68400
+},
+{
+"text": "Größte?",
+"start_ms": 68400,
+"end_ms": 68900
+}
+]
+}

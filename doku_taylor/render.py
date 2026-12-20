@@ -1,0 +1,733 @@
+"""Motion-Graphics-Renderer – Mini-Doku „Phil Taylor“ (1080x1920, 30 fps, max. 65 s).
+
+
+Aufruf:
+  python3 render.py --stills 2,11,30,52,70,83,91,104,110,119   -> roh/stills/*.png
+  python3 render.py --workers 4                                 -> roh/video_stumm.mp4
+"""
+import json, math, os, sys, subprocess, argparse
+from functools import lru_cache
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageOps
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+A = os.path.join(HERE, 'assets')
+W, H, FPS = 1080, 1920, 30
+DUR = 120.0
+FONTS = {
+    'anton': os.path.join(A, 'fonts', 'Anton-Regular.ttf'),
+    'bx': os.path.join(A, 'fonts', 'BarlowCondensed-ExtraBold.ttf'),
+    'bs': os.path.join(A, 'fonts', 'BarlowCondensed-SemiBold.ttf'),
+    'bm': os.path.join(A, 'fonts', 'BarlowCondensed-Medium.ttf'),
+    'mono': os.path.join(A, 'fonts', 'JetBrainsMono%5Bwght%5D.ttf'),
+}
+RED = (226, 20, 26); RED2 = (255, 46, 46); DEEP = (110, 0, 6); BLACK = (10, 5, 6)
+WHITE = (246, 241, 238); GREY = (150, 138, 138); DGREY = (70, 60, 62)
+
+
+# ----------------------------------------------------------------------------- Helfer
+def clamp(x, a=0.0, b=1.0): return max(a, min(b, x))
+def ease_out(x): x = clamp(x); return 1 - (1 - x) ** 3
+def ease_in_out(x): x = clamp(x); return x * x * (3 - 2 * x)
+def back_out(x, s=1.7):
+    x = clamp(x) - 1; return x * x * ((s + 1) * x + s) + 1
+def lerp(a, b, x): return a + (b - a) * x
+def rgba(c, a=255): return (c[0], c[1], c[2], int(clamp(a / 255) * 255))
+
+
+@lru_cache(maxsize=64)
+def font(key, size): return ImageFont.truetype(FONTS[key], int(size))
+
+
+@lru_cache(maxsize=512)
+def text_img(s, key, size, color, tracking=0, stroke=0, stroke_color=None):
+    f = font(key, size)
+    if tracking == 0:
+        l, t, r, b = f.getbbox(s, stroke_width=stroke)
+        im = Image.new('RGBA', (r - l + 4, b - t + 4), (0, 0, 0, 0))
+        ImageDraw.Draw(im).text((-l + 2, -t + 2), s, font=f, fill=color, stroke_width=stroke,
+                                stroke_fill=stroke_color or color)
+        return im
+    parts = [text_img(ch, key, size, color, 0, stroke, stroke_color) for ch in s]
+    adv = [f.getlength(ch) + tracking for ch in s]
+    asc = f.getbbox('ÄHg')[1]
+    tot = int(sum(adv)) + 8
+    hgt = int(f.getbbox('ÄHgy')[3] - asc) + 8
+    im = Image.new('RGBA', (tot, hgt), (0, 0, 0, 0)); x = 2
+    for ch, p, a in zip(s, parts, adv):
+        l, t, _, _ = f.getbbox(ch)
+        if ch.strip(): im.alpha_composite(p, (int(x + l - 2), int(t - asc + 2)))
+        x += a
+    return im
+
+
+def fit_size(lines, key, size, maxw):
+    f = font(key, size)
+    w = max(f.getlength(l) for l in lines)
+    return int(size * min(1.0, maxw / max(w, 1)))
+
+
+def paste_c(dst, im, cx, cy, alpha=1.0, scale=1.0):
+    if alpha <= 0.003: return
+    if scale != 1.0:
+        im = im.resize((max(1, int(im.width * scale)), max(1, int(im.height * scale))), Image.BILINEAR)
+    if alpha < 0.999:
+        im = im.copy(); a = im.getchannel('A').point(lambda v: int(v * alpha)); im.putalpha(a)
+    dst.alpha_composite(im, (int(cx - im.width / 2), int(cy - im.height / 2)))
+
+
+def headline(dst, lines, t, t0, cy, color=WHITE, size=170, key='anton', maxw=930, lh=0.98, stagger=0.09,
+             pop=True, align='c', x=None):
+    """Große Zeilen mit Pop-in (Skalierung + Versatz). t0 = Einblendzeit (oder Liste je Zeile)."""
+    size = fit_size(lines, key, size, maxw)
+    f = font(key, size); step = size * lh
+    y0 = cy - step * (len(lines) - 1) / 2
+    for i, ln in enumerate(lines):
+        ti = (t0[i] if isinstance(t0, (list, tuple)) else t0 + i * stagger)
+        k = (t - ti) / 0.22
+        if k < 0: continue
+        im = text_img(ln, key, size, color)
+        sc = lerp(1.22, 1.0, back_out(k, 1.2)) if pop else 1.0
+        al = clamp(k * 2.5)
+        if align == 'c': paste_c(dst, im, W / 2 if x is None else x, y0 + i * step, al, sc)
+        else:
+            im2 = im if sc == 1 else im.resize((int(im.width * sc), int(im.height * sc)))
+            paste_c(dst, im2, (x or 80) + im2.width / 2, y0 + i * step, al)
+    return size
+
+
+def sub(dst, s, t, t0, cy, color=RED2, size=54, key='bx', tracking=2, maxw=930):
+    k = (t - t0) / 0.25
+    if k < 0: return
+    size = fit_size([s], key, size, maxw - len(s) * tracking)
+    im = text_img(s, key, size, color, tracking)
+    paste_c(dst, im, W / 2 + (1 - ease_out(k)) * 40, cy, clamp(k * 2))
+
+
+def tag(dst, s, t, t0, cx, cy, style='white'):
+    """Kennzeichnung: BELEGT / BERICHT / AUSSAGE / BEWERTUNG …"""
+    k = (t - t0) / 0.25
+    if k < 0: return
+    fg, bg = {'white': (BLACK, WHITE), 'red': (WHITE, RED), 'black': (WHITE, BLACK), 'outline': (WHITE, None)}[style]
+    im = text_img(s, 'bx', min(40, fit_size([s], 'bx', 40, 900 - len(s) * 3)), fg, 3)
+    pw, ph = im.width + 56, im.height + 22
+    box = Image.new('RGBA', (pw, ph), (0, 0, 0, 0)); d = ImageDraw.Draw(box)
+    if bg: d.rectangle((0, 0, pw - 1, ph - 1), fill=bg)
+    else: d.rectangle((1, 1, pw - 2, ph - 2), outline=WHITE, width=3)
+    d.ellipse((16, ph / 2 - 7, 30, ph / 2 + 7), fill=fg if bg else RED2)
+    box.alpha_composite(im, (40, (ph - im.height) // 2))
+    w = int(pw * ease_out(k))
+    if w > 2: paste_c(dst, box.crop((0, 0, w, ph)), cx - pw / 2 + w / 2, cy, 1)
+
+
+def source(dst, s, t, t0, y=1688):
+    k = (t - t0) / 0.4
+    if k < 0: return
+    im = text_img(s, 'bm', 33, (205, 190, 190), 1)
+    paste_c(dst, im, W / 2, y, clamp(k) * 0.9)
+
+
+# ----------------------------------------------------------------------------- Hintergründe
+_YY, _XX = np.mgrid[0:H, 0:W].astype(np.float32)
+
+
+@lru_cache(maxsize=8)
+def radial(kind):
+    cx, cy = W / 2, H * 0.47
+    r = np.sqrt(((_XX - cx) / W) ** 2 + ((_YY - cy) / W) ** 2)
+    if kind == 'bright':
+        g = np.clip(1 - r / 1.05, 0, 1) ** 1.25
+        lo, hi = np.array([40, 0, 2]), np.array([255, 22, 22])
+    elif kind == 'dark':
+        g = np.clip(1 - r / 0.95, 0, 1) ** 2.2
+        lo, hi = np.array([7, 2, 3]), np.array([120, 6, 10])
+    else:  # 'black'
+        g = np.clip(1 - r / 0.85, 0, 1) ** 2.8
+        lo, hi = np.array([4, 2, 2]), np.array([62, 4, 6])
+    img = lo + (hi - lo) * g[..., None]
+    return Image.fromarray(img.astype(np.uint8), 'RGB').convert('RGBA')
+
+
+def bg(kind, t, motif=None, pulse=0.0):
+    base = radial(kind).copy()
+    d = ImageDraw.Draw(base)
+    line = (0, 0, 0, 255) if kind == 'bright' else (0, 0, 0, 255)
+    if motif == 'rings':
+        cx, cy = W / 2, H * 0.47
+        for i in range(9):
+            r = ((t * 70 + i * 160) % 1440)
+            a = int(170 * clamp(1 - r / 1440) * (1 if kind == 'bright' else 0.8))
+            col = (0, 0, 0, a) if kind == 'bright' else (150, 10, 14, a // 2)
+            d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=col, width=4)
+    elif motif == 'stripes':
+        off = (t * 40) % 110
+        for i in range(-24, 30):
+            x = i * 110 + off
+            col = (0, 0, 0, 120) if kind == 'bright' else (130, 8, 12, 70)
+            d.line((x, H + 40, x + H * 0.9, -40), fill=col, width=3)
+    elif motif == 'bands':
+        off = (t * 18) % 96
+        for i in range(-1, 22):
+            y = i * 96 + off
+            d.line((0, y, W, y), fill=(0, 0, 0, 150) if kind == 'bright' else (150, 12, 16, 46), width=3)
+    if pulse > 0:
+        ov = Image.new('RGBA', (W, H), (255, 40, 40, int(60 * pulse)))
+        base.alpha_composite(ov)
+    return base
+
+
+# ----------------------------------------------------------------------------- Bildmaterial
+def duotone(path, size, dark=(6, 2, 3), light=(255, 40, 40), hi=(255, 225, 220)):
+    im = Image.open(path).convert('L')
+    im = ImageOps.fit(im, size, Image.LANCZOS, centering=(0.5, 0.35))
+    im = ImageOps.autocontrast(im, cutoff=1)
+    a = np.asarray(im).astype(np.float32) / 255
+    lo, mid, top = np.array(dark), np.array(light), np.array(hi)
+    out = np.where(a[..., None] < 0.7, lo + (mid - lo) * (a[..., None] / 0.7),
+                   mid + (top - mid) * ((a[..., None] - 0.7) / 0.3))
+    return Image.fromarray(out.astype(np.uint8)).convert('RGBA')
+
+
+
+# ----------------------------------------------------------------------------- Fotos (Originalmaterial)
+# Manifest: assets/fotos/fotos.json  ->  slot: {datei, nachweis, jahr, fokus:[x,y], archiv:bool}
+_FM = os.path.join(A, 'fotos', 'fotos.json')
+FOTOS = json.load(open(_FM)) if os.path.exists(_FM) else {}
+
+
+def has(slot):
+    f = FOTOS.get(slot)
+    return bool(f) and os.path.exists(os.path.join(A, 'fotos', f['datei']))
+
+
+@lru_cache(maxsize=24)
+def foto_full(slot, w=1300, h=2310):
+    """Duotone, formatfüllend (für Ken-Burns), mit Fokuspunkt."""
+    f = FOTOS[slot]; p = os.path.join(A, 'fotos', f['datei'])
+    im = Image.open(p).convert('L')
+    fx, fy = f.get('fokus', [0.5, 0.35])
+    im = ImageOps.fit(im, (w, h), Image.LANCZOS, centering=(fx, fy))
+    im = ImageOps.autocontrast(im, cutoff=1)
+    a = np.asarray(im).astype(np.float32) / 255
+    if f.get('archiv'):  # Archivlook: weicher, kontrastärmer
+        a = 0.08 + a * 0.86
+    lo, mid, top = np.array([5, 2, 3]), np.array([235, 30, 32]), np.array([255, 228, 222])
+    out = np.where(a[..., None] < 0.68, lo + (mid - lo) * (a[..., None] / 0.68) ** 1.15, mid + (top - mid) * ((a[..., None] - 0.68) / 0.32))
+    return Image.fromarray(out.astype(np.uint8)).convert('RGBA')
+
+
+@lru_cache(maxsize=24)
+def foto_card(slot, maxw=900, maxh=1000):
+    """Duotone-Abzug im Originalformat mit weißem Rand (für Querformate)."""
+    f = FOTOS[slot]; im = Image.open(os.path.join(A, 'fotos', f['datei'])).convert('L')
+    im.thumbnail((maxw, maxh), Image.LANCZOS); im = ImageOps.autocontrast(im, cutoff=1)
+    a = np.asarray(im).astype(np.float32) / 255
+    lo, mid, top = np.array([5, 2, 3]), np.array([235, 30, 32]), np.array([255, 228, 222])
+    out = np.where(a[..., None] < 0.68, lo + (mid - lo) * (a[..., None] / 0.68), mid + (top - mid) * ((a[..., None] - 0.68) / 0.32))
+    ph = Image.fromarray(out.astype(np.uint8)).convert('RGBA')
+    b = 18; card = Image.new('RGBA', (ph.width + 2 * b, ph.height + 2 * b), (236, 228, 222, 255)); card.alpha_composite(ph, (b, b))
+    return card
+
+
+@lru_cache(maxsize=24)
+def foto_blur(slot):
+    return foto_full(slot, 540, 960).filter(ImageFilter.GaussianBlur(14)).resize((W + 160, H + 280), Image.BILINEAR)
+
+
+def credit(c, slot, t, t0=0.3, y=1755):
+    if not has(slot): return
+    f = FOTOS[slot]; k = clamp((t - t0) / 0.4)
+    im = text_img('FOTO: ' + f['nachweis'], 'bm', 27, (230, 215, 215), 1)
+    if im.width > 960: im = im.resize((960, int(im.height * 960 / im.width)), Image.LANCZOS)
+    paste_c(c, im, W / 2, y, 0.85 * k)
+
+
+def foto(c, t, slot, d, mode=None, z0=1.0, z1=1.12, pan=(0, -40), dark=0.35, stamp=None, card_y=None):
+    """Foto-Ebene mit Parallax: Hintergrund (Blur, langsam) – Foto (Ken Burns) – Licht/Staub (schnell)."""
+    if not has(slot): return False
+    f = FOTOS[slot]; mode = mode or f.get('modus', 'full'); k = clamp(t / max(d, 0.1))
+    if mode == 'full':
+        im = foto_full(slot); z = lerp(z0, z1, ease_in_out(k))
+        cw, ch = W / z, H / z; cx = (im.width - cw) / 2 + pan[0] * k; cy = (im.height - ch) / 2 + pan[1] * k
+        cx = clamp(cx, 0, im.width - cw); cy = clamp(cy, 0, im.height - ch)
+        fr = im.resize((W, H), Image.BILINEAR, box=(cx, cy, cx + cw, cy + ch))
+        c.alpha_composite(fr)
+    else:  # 'card': Hintergrund weich, Abzug schwebt (Parallax)
+        bgi = foto_blur(slot); ox = -80 + 60 * k; oy = -140 + 90 * k
+        c.alpha_composite(bgi, (int(ox), int(oy)))
+        c.alpha_composite(Image.new('RGBA', (W, H), (0, 0, 0, 120)))
+        card = foto_card(slot); rot = lerp(-3.0, -1.2, ease_out(k))
+        cr = card.rotate(rot, expand=True, resample=Image.BICUBIC)
+        sh = Image.new('RGBA', cr.size, (0, 0, 0, 0)); sh.putalpha(cr.getchannel('A').point(lambda v: int(v * 0.6)))
+        cy0 = card_y or f.get('karte_y', 1180)
+        paste_c(c, sh.filter(ImageFilter.GaussianBlur(18)), W / 2 + 22, cy0 + 30, 1, lerp(z0, z1 * 0.97, k))
+        paste_c(c, cr, W / 2, cy0 - 20 * k + (1 - ease_out(t / 0.5)) * 120, clamp(t * 4), lerp(z0, z1 * 0.97, k))
+    # Lesbarkeit: Verläufe oben/unten
+    g = _grad(dark); c.alpha_composite(g)
+    if f.get('archiv'):
+        a2 = text_img('ARCHIV · ' + str(f.get('jahr', '')), 'mono', 30, (255, 220, 215)); paste_c(c, a2, 120 + a2.width / 2 - 40, 250, 0.8)
+    if stamp: tag(c, stamp, t, 0.2, W / 2, 1640, 'black')
+    credit(c, slot, t)
+    return True
+
+
+@lru_cache(maxsize=4)
+def _grad(dark):
+    y = np.linspace(0, 1, H)[:, None]
+    a = np.clip(np.maximum((0.42 - y) / 0.42, (y - 0.62) / 0.38), 0, 1) ** 1.3 * 235 * (0.6 + dark)
+    a = np.clip(a + 255 * dark * 0.35, 0, 255)
+    g = np.zeros((H, W, 4), np.uint8); g[..., :3] = (6, 2, 3); g[..., 3] = np.broadcast_to(a, (H, W)).astype(np.uint8)
+    return Image.fromarray(g, 'RGBA')
+
+
+def dust(c, t, n=40, seed=1):
+    rng = np.random.default_rng(seed); d = ImageDraw.Draw(c)
+    for i in range(n):
+        x = (rng.random() * W + t * (30 + rng.random() * 60)) % W; y = (rng.random() * H - t * (20 + rng.random() * 50)) % H
+        r = 1 + rng.random() * 2.5; a = int(60 + 120 * rng.random())
+        d.ellipse((x - r, y - r, x + r, y + r), fill=(255, 190, 180, a))
+
+
+# ----------------------------------------------------------------------------- Karte
+@lru_cache(maxsize=1)
+def de_shape():
+    d = json.load(open(os.path.join(A, 'geo', 'bundeslaender.geo.json'))); out = {}
+    for f in d['features']:
+        g = f['geometry']; polys = g['coordinates'] if g['type'] == 'MultiPolygon' else [g['coordinates']]
+        out[f['properties']['name']] = [np.array(p[0]) for p in polys]
+    return out
+
+
+def geo(lon, lat, cx, cy, s, lon0=10.4, lat0=51.2):
+    return cx + (lon - lon0) * s * math.cos(math.radians(51.2)), cy - (lat - lat0) * s
+
+
+DDR = {'Brandenburg', 'Mecklenburg-Vorpommern', 'Sachsen', 'Sachsen-Anhalt', 'Thüringen', 'Berlin'}
+
+
+# ----------------------------------------------------------------------------- Szenen
+T = json.load(open(os.path.join(HERE, 'timing.json')))
+WT = [(w['text'], w['s'], w['e']) for w in T['woerter']]
+def wt(word, after=0.0):
+    for txt, s, e in WT:
+        if s >= after - 0.01 and txt.strip('.,?:„“').lower().startswith(word.lower()): return s
+    raise KeyError(word)
+
+
+
+# ----------------------------------------------------------------------------- Grafik-Bausteine (eigene Motion Graphics)
+BOARD = [20, 1, 18, 4, 13, 6, 10, 15, 2, 17, 3, 19, 7, 16, 8, 11, 14, 9, 12, 5]
+
+
+@lru_cache(maxsize=4)
+def board_img(r=420):
+    """Stilisierte Dartscheibe im Rot-Schwarz-Look (kein Markenlogo)."""
+    s = 2 * r + 40; im = Image.new('RGBA', (s, s), (0, 0, 0, 0)); d = ImageDraw.Draw(im); c = s / 2
+    rings = [(1.0, 'num'), (0.80, 'dbl'), (0.75, 'sgl'), (0.50, 'trb'), (0.45, 'sgl')]
+    d.ellipse((c - r, c - r, c + r, c + r), fill=(14, 8, 9, 255))
+    for frac, kind in rings[1:]:
+        rr = r * frac
+        for i in range(20):
+            a0 = -90 - 9 + i * 18
+            if kind == 'sgl': col = (22, 12, 13, 255) if i % 2 == 0 else (190, 170, 160, 255)
+            else: col = (226, 20, 26, 255) if i % 2 == 0 else (240, 232, 226, 255)
+            d.pieslice((c - rr, c - rr, c + rr, c + rr), a0, a0 + 18, fill=col, outline=(120, 110, 110, 255))
+    for rr, col in ((r * 0.10, (240, 232, 226, 255)), (r * 0.045, (226, 20, 26, 255))):
+        d.ellipse((c - rr, c - rr, c + rr, c + rr), fill=col, outline=(120, 110, 110, 255))
+    f = font('bx', int(r * 0.11))
+    for i, n in enumerate(BOARD):
+        a = math.radians(-90 + i * 18); x, y = c + math.cos(a) * r * 0.9, c + math.sin(a) * r * 0.9
+        l, t_, rr_, b = f.getbbox(str(n)); d.text((x - (rr_ - l) / 2 - l, y - (b - t_) / 2 - t_), str(n), font=f, fill=WHITE)
+    return im
+
+
+def seg_pos(num, ring, r, cx, cy):
+    """Bildschirmposition eines Felds (ring: 'T','D','S','B')."""
+    i = BOARD.index(num); a = math.radians(-90 + i * 18)
+    rr = {'T': 0.475, 'D': 0.775, 'S': 0.62, 'B': 0.0}[ring] * r
+    return cx + math.cos(a) * rr, cy + math.sin(a) * rr
+
+
+def board(c, t, cx, cy, r=420, rot=0.0, alpha=1.0, scale=1.0):
+    im = board_img(r)
+    if rot: im = im.rotate(rot, resample=Image.BICUBIC)
+    paste_c(c, im, cx, cy, alpha, scale)
+
+
+def dart_hit(c, x, y, k, size=1.0):
+    """Einschlag: Pfeil-Silhouette + Ring."""
+    if k <= 0: return
+    d = ImageDraw.Draw(c); kk = ease_out(k)
+    rr = 10 + 50 * (1 - kk)
+    d.ellipse((x - rr, y - rr, x + rr, y + rr), outline=(255, 255, 255, int(255 * (1 - clamp(k - 0.3)))), width=4)
+    L = 110 * size * kk
+    d.line((x, y, x + L * 0.55, y - L), fill=(250, 240, 235, 255), width=int(9 * size))
+    d.polygon([(x + L * 0.55 - 18 * size, y - L - 6), (x + L * 0.55 + 24 * size, y - L - 30 * size), (x + L * 0.55 + 6, y - L + 20 * size)], fill=(226, 20, 26, 255))
+    d.ellipse((x - 7, y - 7, x + 7, y + 7), fill=(255, 255, 255, 255))
+
+
+def kilns(c, t, y=1500, alpha=1.0):
+    """Flaschenöfen (Bottle Kilns) – Silhouetten als Symbol der Keramikstadt Stoke-on-Trent."""
+    lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    for i, (x, s) in enumerate([(170, 1.0), (430, 1.35), (720, 1.1), (960, 0.85)]):
+        h = 430 * s; w = 230 * s; neck = 60 * s
+        pts = [(x - w / 2, y), (x - w / 2 * 0.95, y - h * 0.35), (x - neck, y - h * 0.85), (x - neck * 0.8, y - h),
+               (x + neck * 0.8, y - h), (x + neck, y - h * 0.85), (x + w / 2 * 0.95, y - h * 0.35), (x + w / 2, y)]
+        d.polygon(pts, fill=(12, 4, 5, 255))
+        for j in range(3):  # Rauch
+            ph = (t * 0.35 + j / 3 + i * 0.17) % 1.0
+            rr = 30 * s + ph * 90 * s; yy = y - h - ph * 360
+            d.ellipse((x - rr + ph * 60, yy - rr, x + rr + ph * 60, yy + rr), fill=(60, 10, 12, int(120 * (1 - ph))))
+    d.rectangle((0, y, W, H), fill=(12, 4, 5, 255))
+    lay = lay.filter(ImageFilter.GaussianBlur(1))
+    paste_c(c, lay, W / 2, H / 2, alpha)
+
+
+def scoreboard(c, t, cy, l, r, sl, sr, k):
+    """Anzeigetafel Sätze."""
+    if k <= 0: return
+    bx = Image.new('RGBA', (960, 300), (0, 0, 0, 0)); d = ImageDraw.Draw(bx)
+    d.rectangle((0, 0, 959, 299), fill=(12, 6, 7, 235), outline=RED2, width=5)
+    d.line((480, 30, 480, 270), fill=(90, 40, 40, 255), width=3)
+    bx.alpha_composite(text_img(l, 'bx', 50, WHITE, 3), (40, 30)); bx.alpha_composite(text_img(r, 'bx', 50, (200, 180, 180), 3), (520, 30))
+    for x, v, col in ((240, sl, RED2), (720, sr, WHITE)):
+        im = text_img(str(v), 'anton', 170, col); bx.alpha_composite(im, (int(x - im.width / 2), 95))
+    paste_c(c, bx, W / 2, cy + (1 - ease_out(k)) * 80, clamp(k * 2))
+
+
+def tally(c, t, t0, n, cy, labels, cols=4):
+    """n Kästchen nacheinander füllen (z. B. WM-Titel in Folge)."""
+    bw, bh, gap = 200, 120, 22; x0 = W / 2 - (cols * bw + (cols - 1) * gap) / 2
+    d = ImageDraw.Draw(c)
+    for i in range(n):
+        k = (t - t0 - i * 0.09) / 0.2
+        if k < 0: continue
+        col, row = i % cols, i // cols
+        x = x0 + col * (bw + gap); y = cy + row * (bh + gap)
+        d.rectangle((x, y, x + bw, y + bh), fill=(226, 20, 26, int(235 * clamp(k))), outline=WHITE, width=3)
+        im = text_img(labels[i], 'anton', 64, WHITE); paste_c(c, im, x + bw / 2, y + bh / 2, clamp(k), lerp(1.4, 1, ease_out(k)))
+
+
+# ----------------------------------------------------------------------------- Szenen
+def s_hook1(c, t, d):
+    board(c, t, W / 2, 1360, 420, t * 6, 0.9 * clamp(t * 3), lerp(0.8, 0.95, ease_out(t / 1.5)))
+    c.alpha_composite(_grad(0.15))
+    n = int(clamp(t / 1.2) ** 0.6 * 16) if t > 0.25 else 0
+    big = text_img(str(max(n, 1)) if t > 0.25 else '', 'anton', 420, WHITE) if t > 0.25 else None
+    if big: paste_c(c, big, W / 2, 520, clamp((t - 0.25) * 5), 1.0 + 0.08 * (1 - clamp((t - 1.2) / 0.2)) * (t > 1.15))
+    headline(c, ['WELTMEISTERTITEL'], t, wt('Weltmeistertitel') + 0.05, 790, RED2, 120)
+    sub(c, 'MEHR ALS JEDER ANDERE DARTS-SPIELER', t, wt('mehr') - 0.1, 900, WHITE, 52)
+
+
+def s_hook2(c, t, d):
+    T0 = wt('Doch') - 0.15
+    kilns(c, t, 1560, clamp(t * 2.5))
+    headline(c, ['DOCH ANGEFANGEN', 'HAT ALLES …'], t, [0.05, wt('alles') - T0 - 0.25], 470, WHITE, 150)
+    headline(c, ['IN EINER', 'KERAMIKFABRIK'], t, [wt('einer') - T0 - 0.15, wt('Keramikfabrik') - T0 - 0.15], 820, RED2, 165)
+
+
+def s_title(c, t, d):
+    if not foto(c, t, 'portrait', d + 5.0, z0=1.02, z1=1.06, pan=(0, 20), dark=0.45):
+        board(c, t, W / 2, 1200, 420, t * 6, 0.5)
+    k = ease_out(t / 0.35)
+    for i, a in enumerate([60, 255]):
+        off = (1 - i) * 30 * (1 - k)
+        paste_c(c, text_img('PHIL', 'anton', 270, WHITE if i else RED2), W / 2 - off, 1150, clamp(t * 5) * a / 255)
+        paste_c(c, text_img('TAYLOR', 'anton', 270, WHITE if i else RED2), W / 2 + off, 1410, clamp(t * 5) * a / 255)
+    sub(c, '„THE POWER“', t, 0.3, 1590, WHITE, 64)
+
+
+def s_stoke(c, t, d):
+    T0 = wt('Geboren') - 0.15
+    kilns(c, t + 3, 1700, 0.95)
+    tag(c, 'HERKUNFT', t, 0.0, W / 2, 330, 'red')
+    headline(c, ['GEBOREN 1960'], t, 0.1, 470, WHITE, 150)
+    headline(c, ['STOKE-ON-TRENT'], t, wt('Stoke') - T0 - 0.15, 640, RED2, 140)
+    sub(c, 'ENGLANDS KERAMIK-HAUPTSTADT', t, wt('Stoke') - T0 + 0.3, 760, WHITE, 46)
+    t2 = wt('fertigt') - T0 - 0.15
+    if t > t2:
+        tag(c, 'SEIN JOB', t, t2, W / 2, 940, 'white')
+        headline(c, ['GRIFFE FÜR', 'TOILETTEN-', 'PAPIERHALTER'], t, [t2 + 0.1, wt('Toilettenpapierhalter') - T0 - 0.15, wt('Toilettenpapierhalter') - T0 + 0.05], 1120, WHITE, 120)
+        source(c, 'Lohn laut Biografien: rund 52 Pfund pro Woche', t, t2 + 0.8, 1330)
+
+
+def s_bristow(c, t, d):
+    T0 = wt('Dann') - 0.15
+    if not foto(c, t, 'bristow', d, z0=1.0, z1=1.08, pan=(0, -20), dark=0.72):
+        c.alpha_composite(bg('dark', t, 'rings'))
+    tag(c, 'SEIN MENTOR', t, 0.1, W / 2, 330, 'red')
+    headline(c, ['ERIC BRISTOW'], t, wt('Eric') - T0 - 0.1, 470, WHITE, 165)
+    sub(c, '5-FACHER WELTMEISTER (1980–1986)', t, wt('Star') - T0 - 0.2, 590, WHITE, 50)
+    t2 = wt('leiht') - T0 - 0.2
+    if t > t2:
+        n = int(10000 * ease_out((t - t2 - 0.2) / 0.9)) if t > t2 + 0.2 else 0
+        headline(c, ['DARLEHEN'], t, t2, 780, WHITE, 90)
+        big = text_img(f'~{n:,} £'.replace(',', '.'), 'anton', 200, WHITE); paste_c(c, big, W / 2, 940, clamp((t - t2) * 4))
+        source(c, 'Rund 10.000 Pfund (einzelne Quellen: 9.000)', t, t2 + 0.8, 1070)
+
+
+def s_bedingung(c, t, d):
+    c.alpha_composite(bg('bright', t, 'stripes'))
+    tag(c, 'DIE BEDINGUNG', t, 0.0, W / 2, 620, 'black')
+    headline(c, ['JOB', 'KÜNDIGEN.'], t, [wt('Job') - wt('Die', 17) - 0.15, wt('kündigen') - wt('Die', 17) - 0.15], 900, BLACK, 250)
+    sub(c, 'UND PROFI WERDEN', t, wt('kündigen') - wt('Die', 17) + 0.35, 1150, WHITE, 64)
+
+
+def s_1990(c, t, d):
+    T0 = wt('1990') - 0.1
+    big = text_img('1990', 'anton', 470, RED2); paste_c(c, big, W / 2, 470, clamp(t * 4), lerp(1.2, 1.0, ease_out(t / 0.4)))
+    headline(c, ['WM-FINALE'], t, wt('WM-Finale', 21) - T0 - 0.15, 760, WHITE, 150)
+    sub(c, 'LAKESIDE, FRIMLEY GREEN · JANUAR 1990', t, wt('WM-Finale', 21) - T0 + 0.2, 870, (235, 210, 210), 44, 'bs', 1)
+    t2 = wt('Taylor', 22) - T0 - 0.15
+    if t > t2:
+        tag(c, 'SCHÜLER GEGEN MENTOR', t, t2, W / 2, 1000, 'white')
+    t3 = wt('gewinnt') - T0 - 0.1
+    scoreboard(c, t, 1250, 'TAYLOR', 'BRISTOW', 6 if t > t3 + 0.5 else 0, 1 if t > t3 + 0.5 else 0, (t - t2 - 0.2) / 0.3)
+    if t > t3 + 0.5:
+        sub(c, 'SÄTZE · ERSTER VON 16 WM-TITELN', t, t3 + 0.6, 1460, WHITE, 50)
+
+
+def s_split(c, t, d):
+    T0 = wt('1993') - 0.1
+    c.alpha_composite(bg('black', t, 'bands'))
+    big = text_img('1993', 'anton', 330, RED2); paste_c(c, big, W / 2, 380, clamp(t * 4), lerp(1.2, 1.0, ease_out(t / 0.4)))
+    headline(c, ['DER BRUCH'], t, 0.2, 640, WHITE, 150)
+    # 16 Punkte lösen sich aus dem alten Verband
+    dd = ImageDraw.Draw(c); k = ease_in_out((t - (wt('verlässt') - T0)) / 1.6)
+    rng = np.random.default_rng(16)
+    bx, by = W / 2 - 240, 1080
+    dd.rectangle((bx - 200, by - 200, bx + 200, by + 200), outline=(150, 120, 120, 255), width=4)
+    paste_c(c, text_img('ALTER VERBAND (BDO)', 'bx', 40, (200, 180, 180), 2), bx, by + 250, 1)
+    for i in range(60):
+        x = bx - 170 + (i % 10) * 37; y = by - 170 + (i // 10) * 60
+        dd.ellipse((x - 9, y - 9, x + 9, y + 9), fill=(120, 100, 100, 255))
+    tx, ty = W / 2 + 270, 1080
+    for i in range(16):
+        x0 = bx - 170 + (i % 10) * 37 + 6; y0 = by - 170 + (i // 10 + 5) * 60 - 290
+        x1 = tx - 100 + (i % 4) * 66; y1 = ty - 100 + (i // 4) * 66
+        x = lerp(x0, x1, k); y = lerp(y0, y1, k) - math.sin(k * math.pi) * 120
+        dd.ellipse((x - 13, y - 13, x + 13, y + 13), fill=RED2 + (255,) if i else WHITE + (255,))
+    if k > 0.6:
+        dd.rectangle((tx - 140, ty - 140, tx + 160, ty + 160), outline=RED2 + (int(255 * clamp((k - 0.6) * 3)),), width=5)
+        paste_c(c, text_img('16 SPIELER · WDC', 'bx', 40, WHITE, 2), tx, ty + 210, clamp((k - 0.6) * 3))
+    sub(c, 'TAYLOR = WEISSER PUNKT', t, 1.5, 1390, (220, 200, 200), 38, 'bs', 1)
+    t2 = wt('PDC') - T0 - 0.2
+    headline(c, ['DIE SPÄTERE PDC'], t, t2, 1560, RED2, 130)
+    source(c, 'World Darts Council (1993), ab 1997 Professional Darts Corporation', t, t2 + 0.4, 1690)
+
+
+def s_serie(c, t, d):
+    if not foto(c, t, 'oche', d + 4.4, z0=1.0, z1=1.06, pan=(0, -30), dark=0.78):
+        c.alpha_composite(bg('dark', t, 'rings'))
+    headline(c, ['8 WM-TITEL', 'IN FOLGE'], t, [0.0, 0.25], 520, WHITE, 180)
+    tally(c, t, 0.3, 8, 820, ['95', '96', '97', '98', '99', '00', '01', '02'])
+    sub(c, 'PDC-WELTMEISTER 1995–2002', t, 0.9, 1150, RED2, 50)
+
+
+def s_neun(c, t, d):
+    T0 = wt('2010') - 0.1
+    cx, cy, r = W / 2, 1180, 400
+    board(c, t, cx, cy, r, 0, 1.0, 1.0)
+    c.alpha_composite(Image.new('RGBA', (W, H), (0, 0, 0, 70)))
+    big = text_img('2010', 'anton', 300, WHITE); paste_c(c, big, W / 2, 330, clamp(t * 4))
+    seq = [(20, 'T'), (20, 'T'), (20, 'T'), (20, 'T'), (20, 'T'), (20, 'T'), (20, 'T'), (19, 'T'), (12, 'D')]
+    t0 = wt('zweimal') - T0 - 0.2
+    for i, (n, ring) in enumerate(seq):
+        x, y = seg_pos(n, ring, r, cx, cy); x += (i % 3 - 1) * 14; y += (i // 3 - 1) * 8
+        dart_hit(c, x, y, (t - t0 - i * 0.17) / 0.18, 0.8)
+    if t > t0 + 1.55:
+        headline(c, ['9 DARTS · 501'], t, t0 + 1.55, 560, RED2, 120)
+    headline(c, ['ZWEI PERFEKTE LEGS', 'IN EINEM SPIEL'], t, [wt('perfektes') - T0 - 0.3, wt('einzigen') - T0 - 0.2], 1700, WHITE, 110)
+    tag(c, '24.05.2010 · PREMIER-LEAGUE-FINALE VS. JAMES WADE · ALS ERSTER', t, 1.0, W / 2, 480, 'black')
+
+
+def s_schatten(c, t, d):
+    T0 = wt('Doch', 37) - 0.1
+    c.alpha_composite(Image.new('RGBA', (W, H), (4, 2, 2, 255)))
+    headline(c, ['DOCH ES GIBT', 'AUCH SCHATTEN'], t, [0.0, 0.25], 480, (200, 185, 185), 150)
+    t2 = wt('2001') - T0 - 0.15
+    if t > t2:
+        tag(c, 'BELEGT · GERICHTSURTEIL', t, t2, W / 2, 760, 'white')
+        headline(c, ['2001 VERURTEILT'], t, t2 + 0.1, 920, RED2, 150, pop=False)
+        for i, l in enumerate(['WEGEN SEXUELLER ÜBERGRIFFE', '(„INDECENT ASSAULT“)', 'AUF ZWEI WEIBLICHE FANS']):
+            sub(c, l, t, wt('sexueller') - T0 - 0.1 + i * 0.25, 1070 + i * 70, WHITE, 52)
+        source(c, 'RTÉ Sport, 06.03.2001 · Urteil eines Gerichts in England', t, t2 + 1.2, 1350)
+
+
+def s_2018(c, t, d):
+    T0 = wt('2018') - 0.1
+    c.alpha_composite(bg('dark', t, 'bands'))
+    big = text_img('2018', 'anton', 420, RED2); paste_c(c, big, W / 2, 560, clamp(t * 4), lerp(1.2, 1.0, ease_out(t / 0.4)))
+    headline(c, ['LETZTES', 'WM-FINALE'], t, [wt('letztes') - T0 - 0.2, wt('WM-Finale', 44) - T0 - 0.2], 900, WHITE, 165)
+    scoreboard(c, t, 1300, 'TAYLOR', 'ROB CROSS', 2, 7, (t - 1.0) / 0.3)
+    sub(c, '01.01.2018 · DANACH RÜCKTRITT', t, 1.4, 1510, (235, 210, 210), 46, 'bs', 1)
+
+
+def s_comeback(c, t, d):
+    T0 = wt('Im', 45) - 0.1
+    if not foto(c, t, 'heute', d, z0=1.02, z1=1.1, pan=(0, -30), dark=0.72):
+        c.alpha_composite(bg('dark', t, 'rings'))
+    tag(c, 'NOVEMBER 2026', t, 0.05, W / 2, 330, 'red')
+    headline(c, ['COMEBACK'], t, wt('Comeback') - T0 - 0.2, 480, WHITE, 200)
+    sub(c, 'MIT 66 · MIT ADRIAN LEWIS · PAIRS-TURNIER PORTSMOUTH', t, wt('Comeback') - T0 + 0.2, 610, (235, 210, 210), 38, 'bs', 1)
+    t2 = wt('verliert', 48.5) - T0 - 0.15
+    if t > t2:
+        headline(c, ['0 SIEGE'], t, t2, 1250, WHITE, 210)
+        sub(c, 'IN FÜNF SPIELEN', t, wt('fünf', 49) - T0 - 0.1, 1400, WHITE, 60)
+    source(c, 'Sky Sports, 26.11.2026', t, 1.0, 1690)
+
+
+def s_littler(c, t, d):
+    T0 = wt('Heute') - 0.1
+    if not foto(c, t, 'littler', d, z0=1.02, z1=1.1, pan=(0, -20), dark=0.5):
+        c.alpha_composite(bg('dark', t, 'rings'))
+    tag(c, 'HEUTE', t, 0.0, W / 2, 330, 'red')
+    headline(c, ['LUKE LITTLER'], t, wt('Luke') - T0 - 0.2, 470, WHITE, 170)
+    sub(c, 'WELTMEISTER 2025 UND 2026 · MIT 18', t, wt('Littler') - T0, 590, RED2, 48)
+
+
+def s_meinung(c, t, d):
+    T0 = wt('Für', 52) - 0.1
+    k = ease_out(t / 0.4); dd = ImageDraw.Draw(c)
+    dd.rectangle((0, 0, W, H / 2 - 4), fill=(16, 6, 7, 255)); dd.rectangle((0, H / 2 + 4, W, H), fill=(170, 10, 16, 255))
+    dd.rectangle((0, H / 2 - 4, W * k, H / 2 + 4), fill=WHITE)
+    tag(c, 'MEINUNG · FÜR DIE EINEN', t, 0.05, W / 2, 470, 'white')
+    headline(c, ['DER NEUE', 'TAYLOR'], t, [wt('neue') - T0 - 0.2, wt('Taylor', 53) - T0 - 0.2], 700, WHITE, 190)
+    t2 = wt('anderen', 53.5) - T0 - 0.2
+    tag(c, 'MEINUNG · FÜR DIE ANDEREN', t, t2, W / 2, 1180, 'black')
+    headline(c, ['TAYLOR BLEIBT', 'UNERREICHT'], t, [wt('bleibt', 54) - T0 - 0.2, wt('unerreicht') - T0 - 0.2], 1400, BLACK, 170)
+
+
+def s_q1(c, t, d):
+    if not foto(c, t, 'london', d + 2, z0=1.04, z1=1.12, pan=(0, -30), dark=0.45):
+        board(c, t, W / 2, 1200, 420, t * 6, 0.4)
+    headline(c, ['WIRD IHN JEMALS', 'JEMAND', 'ÜBERTREFFEN?'], t, [0.1, wt('jemand') - wt('Wird', 55) - 0.1, wt('übertreffen') - wt('Wird', 55) - 0.15], 1150, WHITE, 165)
+
+
+def s_q2(c, t, d):
+    T0 = wt('Oder') - 0.1
+    headline(c, ['ODER BLEIBT', '„THE POWER“', 'FÜR IMMER', 'DER GRÖSSTE?'], t,
+             [0.0, wt('The', 57) - T0 - 0.15, wt('immer', 58) - T0 - 0.15, wt('Größte') - T0 - 0.15], 900, BLACK, 185)
+
+
+def s_end(c, t, d):
+    headline(c, ['PHIL TAYLOR'], t, 0.0, 760, WHITE, 160, pop=False)
+    sub(c, '16-FACHER WELTMEISTER · 1990 – 2013', t, 0.05, 870, RED2, 52)
+    for i, l in enumerate(['Quellen & Bildnachweise in der Beschreibung', 'Fotos: Wikimedia Commons (CC-Lizenzen, Urheber im Bild)', 'Sprecherstimme KI-generiert']):
+        paste_c(c, text_img(l, 'bs', 36, (225, 210, 210), 1), W / 2, 1010 + i * 56, clamp((t - 0.15 - i * 0.05) * 4))
+
+
+E = T['dauer_stimme']
+def S(w, after=0.0, pre=0.12): return round(wt(w, after) - pre, 2)
+B = [
+    (0.0, S('Doch'), 'black', 'rings', s_hook1, 0.04),
+    (S('Doch'), S('Phil'), 'black', None, s_hook2, 0.04),
+    (S('Phil'), S('Geboren'), 'black', None, s_title, 0.03),
+    (S('Geboren'), S('Dann'), 'dark', None, s_stoke, 0.03),
+    (S('Dann'), S('Die', 17), 'black', None, s_bristow, 0.03),
+    (S('Die', 17), S('1990'), 'bright', 'stripes', s_bedingung, 0.04),
+    (S('1990'), S('1993'), 'dark', 'rings', s_1990, 0.03),
+    (S('1993'), S('Acht'), 'black', None, s_split, 0.02),
+    (S('Acht'), S('2010'), 'black', None, s_serie, 0.03),
+    (S('2010'), S('Doch', 37), 'black', None, s_neun, 0.03),
+    (S('Doch', 37), S('2018'), 'black', None, s_schatten, 0.0),
+    (S('2018'), S('Im', 45), 'dark', None, s_2018, 0.03),
+    (S('Im', 45), S('Heute'), 'black', None, s_comeback, 0.03),
+    (S('Heute'), S('Für', 52), 'black', None, s_littler, 0.03),
+    (S('Für', 52), S('Wird', 55), 'black', None, s_meinung, 0.03),
+    (S('Wird', 55), S('Oder'), 'black', None, s_q1, 0.03),
+    (S('Oder'), E + 0.4, 'bright', 'stripes', s_q2, 0.05),
+    (E + 0.4, E + 2.6, 'black', None, s_end, 0.0),
+]
+DUR = round(E + 2.6, 2)
+CUTS = [b[0] for b in B[1:]]
+HITS = [wt('Weltmeistertitel'), wt('Keramikfabrik'), wt('Phil') - 0.05, wt('10.000'), wt('kündigen'), wt('6'), wt('PDC'),
+        wt('perfektes'), wt('Comeback'), wt('Littler'), B[-2][0]]
+
+
+# ----------------------------------------------------------------------------- Post
+_scan = np.ones((H, 1, 1), np.float32); _scan[::4] = 0.86; _scan[1::4] = 0.94
+_vig = (1 - 0.55 * np.clip(np.sqrt(((_XX - W / 2) / W) ** 2 * 1.4 + ((_YY - H / 2) / H) ** 2 * 1.1) - 0.2, 0, 1) ** 1.6)[..., None]
+
+
+def post(img, t):
+    a = np.asarray(img.convert('RGB')).astype(np.float32)
+    # Glitch an Schnitten
+    g = max([clamp(1 - (t - c) / 0.16) for c in CUTS if 0 <= t - c < 0.16] + [0])
+    rng = np.random.default_rng(int(t * FPS) + 99)
+    if rng.random() < 0.025: g = max(g, 0.35)  # seltene Mikro-Störung
+    if g > 0:
+        off = int(14 * g + 2)
+        a[..., 0] = np.roll(a[..., 0], off, axis=1); a[..., 2] = np.roll(a[..., 2], -off, axis=1)
+        for _ in range(int(3 + 6 * g)):
+            y = rng.integers(0, H - 60); h = rng.integers(8, 70); s = int(rng.integers(-80, 80) * g)
+            a[y:y + h] = np.roll(a[y:y + h], s, axis=1)
+        a = a * (1 + 0.5 * g)
+    # Lichtreflex: diagonale Bahn alle ~7 s
+    ph = (t % 7.0) / 7.0
+    if ph < 0.35:
+        pos = lerp(-600, W + 1400, ph / 0.35)
+        band = np.exp(-(((_XX[::4, ::4] + _YY[::4, ::4] * 0.45) - pos) / 120) ** 2)
+        band = np.asarray(Image.fromarray((band * 255).astype(np.uint8)).resize((W, H), Image.BILINEAR)).astype(np.float32)[..., None] / 255
+        a = a + band * np.array([60, 30, 28]) * 0.55
+    # Treffer: kurzer heller Puls
+    hp = max([clamp(1 - (t - h) / 0.25) for h in HITS if 0 <= t - h < 0.25] + [0])
+    if hp: a = a * (1 + 0.35 * hp) + np.array([40, 4, 4]) * hp
+    # rollender Scanline-Balken
+    yb = int((t * 260) % (H + 400)) - 200
+    if 0 < yb < H - 30: a[yb:yb + 30] *= 1.12
+    a = a * _scan * _vig
+    return np.clip(a, 0, 255).astype(np.uint8)
+
+
+def frame(t):
+    bi = max(i for i, b in enumerate(B) if t >= b[0] - 1e-6)
+    t0, t1, kind, motif, fn, push = B[bi]
+    lt = t - t0
+    pulse = 0.5 * max(0, math.sin(t * math.pi * 2 * 1.5)) ** 8 if kind == 'bright' else 0  # 90 bpm Puls
+    c = bg(kind, t, motif, pulse)
+    fn(c, lt, t1 - t0)
+    # Kamera: langsamer Push + Punch bei Treffern + leichtes Handkamera-Zittern
+    hp = max([clamp(1 - (t - h) / 0.35) for h in HITS if 0 <= t - h < 0.35] + [0])
+    z = 1.0 + push * ease_in_out(lt / max(0.1, t1 - t0)) + 0.05 * hp ** 2
+    sx = math.sin(t * 1.7) * 3 + math.sin(t * 3.1) * 2 + (np.random.default_rng(int(t * FPS)).random() - 0.5) * 14 * hp
+    sy = math.cos(t * 1.3) * 3
+    z = max(z, 1.015)
+    if True:
+        cw, ch = W / z, H / z
+        x0 = clamp((W - cw) / 2 + sx, 0, W - cw); y0 = clamp((H - ch) / 2 + sy, 0, H - ch)
+        c = c.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + cw, y0 + ch))
+    return post(c, t)
+
+
+def render_chunk(args):
+    i0, i1, path = args
+    if os.path.exists(path) and os.path.exists(path + '.ok'): return path
+    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS),
+                          '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '15', '-pix_fmt', 'yuv420p', path],
+                         stdin=subprocess.PIPE)
+    for i in range(i0, i1): p.stdin.write(frame(i / FPS).tobytes())
+    p.stdin.close(); p.wait(); open(path + '.ok', 'w').close()
+    return path
+
+
+if __name__ == '__main__':
+    ap = argparse.ArgumentParser(); ap.add_argument('--stills'); ap.add_argument('--workers', type=int, default=4)
+    ap.add_argument('--start', type=float, default=0); ap.add_argument('--end', type=float, default=DUR)
+    a = ap.parse_args()
+    R = os.path.join(HERE, 'roh'); os.makedirs(os.path.join(R, 'stills'), exist_ok=True); os.makedirs(os.path.join(R, 'seg'), exist_ok=True)
+    if a.stills:
+        for s in a.stills.split(','):
+            Image.fromarray(frame(float(s))).save(os.path.join(R, 'stills', f'{float(s):06.2f}.png')); print('still', s)
+        sys.exit()
+    from multiprocessing import Pool
+    n0, n1 = int(a.start * FPS), int(a.end * FPS); step = 90
+    jobs = [(i, min(i + step, n1), os.path.join(R, 'seg', f'seg_{i:05d}.mp4')) for i in range(n0, n1, step)]
+    with Pool(a.workers) as pool:
+        for k, pth in enumerate(pool.imap(render_chunk, jobs)): print(f'{k + 1}/{len(jobs)}', flush=True)
+    with open(os.path.join(R, 'seg', 'list.txt'), 'w') as f:
+        for j in jobs: f.write(f"file '{os.path.basename(j[2])}'\n")
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', os.path.join(R, 'seg', 'list.txt'), '-c', 'copy',
+                    os.path.join(R, 'video_stumm.mp4')], check=True)
+    print('fertig: roh/video_stumm.mp4')
+

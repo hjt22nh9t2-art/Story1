@@ -23,3 +23,12 @@ doku_merkel/roh/stimme_gekuerzt.wav
 doku_merkel/roh/stimme.wav
 doku_merkel/roh/x264*
 doku_merkel/__pycache__/
+doku_taylor/roh/seg/
+doku_taylor/roh/stills/
+doku_taylor/roh/*.log
+doku_taylor/roh/video_stumm.mp4
+doku_taylor/roh/master.wav
+doku_taylor/roh/stimme_gekuerzt.wav
+doku_taylor/roh/stimme.wav
+doku_taylor/roh/x264*
+doku_taylor/__pycache__/
