@@ -1,0 +1,221 @@
+{
+ "ally": {
+  "datei": "ally_pally_2026-01-01.jpg",
+  "modus": "full",
+  "fokus": [
+   0.32,
+   0.5
+  ],
+  "nachweis": "Dave Croker (geograph.org.uk) / CC BY-SA 2.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Alexandra_Palace%2C_aka_Ally_Pally_-_geograph.org.uk_-_8228210.jpg",
+  "beschreibung": "Alexandra Palace, London, 01.01.2026",
+  "zeile": "FOTO: 01.01.2026 · ALEXANDRA PALACE"
+ },
+ "jung": {
+  "datei": "littler_wdf_2022.jpg",
+  "modus": "full",
+  "fokus": [
+   0.45,
+   0.3
+  ],
+  "nachweis": "Darts Actueel (YouTube) / CC BY 3.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Luke_Littler_at_WDF_World_Masters_2022.jpg",
+  "beschreibung": "Luke Littler (15) bei den WDF World Masters, 11.12.2022 (YouTube-Standbild)",
+  "zeile": "FOTO: 11.12.2022 · MIT 15 BEI DEN WDF WORLD MASTERS"
+ },
+ "portrait": {
+  "datei": "littler_berlin_2026_155.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.25
+  ],
+  "nachweis": "Sandro Halank, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:2026-03-26_Premier_League_Darts_%E2%80%93_Night_8_%E2%80%93_Berlin_2026_by_Sandro_Halank%E2%80%93155.jpg",
+  "beschreibung": "Luke Littler, Premier League Darts, Berlin, 26.03.2026"
+ },
+ "board": {
+  "datei": "dartscheibe_pub_wetherby.jpg",
+  "modus": "full",
+  "fokus": [
+   0.48,
+   0.38
+  ],
+  "nachweis": "Mtaylor848, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Dartboard%2C_Black_Bull%2C_Wetherby_%287th_November_2023%29.jpg",
+  "beschreibung": "Dartscheibe im Pub „Black Bull“, Wetherby, 07.11.2023 (Symbolfoto)",
+  "zeile": "SYMBOLFOTO · DARTSCHEIBE IN EINEM ENGLISCHEN PUB"
+ },
+ "humphries": {
+  "datei": "humphries_berlin_2026_040.jpg",
+  "modus": "full",
+  "fokus": [
+   0.55,
+   0.25
+  ],
+  "nachweis": "Sandro Halank, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:2026-03-26_Premier_League_Darts_%E2%80%93_Night_8_%E2%80%93_Berlin_2026_by_Sandro_Halank%E2%80%93040.jpg",
+  "beschreibung": "Luke Humphries, Premier League Darts, Berlin, 26.03.2026",
+  "zeile": "LUKE HUMPHRIES · FOTO: BERLIN, 26.03.2026"
+ },
+ "pl2024": {
+  "datei": "littler_2024-05-22.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.3
+  ],
+  "nachweis": "DARTS NOW (YouTube) / CC BY 3.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Luke_Littler.png",
+  "beschreibung": "Luke Littler im Interview, 22.05.2024, einen Tag vor dem Premier-League-Finale (YouTube-Standbild)",
+  "zeile": "FOTO: 22.05.2024 · EINEN TAG VOR DEM FINALE"
+ },
+ "wurf1": {
+  "datei": "littler_wurf_berlin_2025_125.jpg",
+  "modus": "full",
+  "fokus": [
+   0.62,
+   0.3
+  ],
+  "nachweis": "Sandro Halank, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:2025-04-03_Premier_League_Darts_Berlin_2025_by_Sandro_Halank%E2%80%93125.jpg",
+  "beschreibung": "Luke Littler beim Wurf, Premier League Darts, Berlin, 03.04.2025 (Serienbild 125)"
+ },
+ "wurf2": {
+  "datei": "littler_wurf_berlin_2025_130.jpg",
+  "modus": "full",
+  "fokus": [
+   0.62,
+   0.3
+  ],
+  "nachweis": "Sandro Halank, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:2025-04-03_Premier_League_Darts_Berlin_2025_by_Sandro_Halank%E2%80%93130.jpg",
+  "beschreibung": "Luke Littler beim Wurf, Premier League Darts, Berlin, 03.04.2025 (Serienbild 130)"
+ },
+ "wurf3": {
+  "datei": "littler_wurf_berlin_2025_131.jpg",
+  "modus": "full",
+  "fokus": [
+   0.62,
+   0.3
+  ],
+  "nachweis": "Sandro Halank, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:2025-04-03_Premier_League_Darts_Berlin_2025_by_Sandro_Halank%E2%80%93131.jpg",
+  "beschreibung": "Luke Littler beim Wurf, Premier League Darts, Berlin, 03.04.2025 (Serienbild 131)"
+ },
+ "wurf4": {
+  "datei": "littler_wurf_berlin_2025_134.jpg",
+  "modus": "full",
+  "fokus": [
+   0.62,
+   0.3
+  ],
+  "nachweis": "Sandro Halank, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:2025-04-03_Premier_League_Darts_Berlin_2025_by_Sandro_Halank%E2%80%93134.jpg",
+  "beschreibung": "Luke Littler beim Wurf, Premier League Darts, Berlin, 03.04.2025 (Serienbild 134)"
+ },
+ "wm25": {
+  "datei": "littler_berlin_2025_124.jpg",
+  "modus": "full",
+  "fokus": [
+   0.62,
+   0.3
+  ],
+  "nachweis": "Sandro Halank, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:2025-04-03_Premier_League_Darts_Berlin_2025_by_Sandro_Halank%E2%80%93124.jpg",
+  "beschreibung": "Luke Littler, Premier League Darts, Berlin, 03.04.2025",
+  "zeile": "FOTO: BERLIN, 03.04.2025"
+ },
+ "trophy": {
+  "datei": "littler_trophaee_berlin_2026.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.3
+  ],
+  "nachweis": "Sandro Halank, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:2026-03-26_Premier_League_Darts_%E2%80%93_Night_8_%E2%80%93_Berlin_2026_by_Sandro_Halank%E2%80%93165.jpg",
+  "beschreibung": "Luke Littler mit der Trophäe für den Tagessieg, Premier League Darts, Berlin, 26.03.2026",
+  "zeile": "FOTO: TAGESSIEG IN BERLIN, 26.03.2026"
+ },
+ "boos": {
+  "datei": "littler_berlin_2025_135.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.28
+  ],
+  "nachweis": "Sandro Halank, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:2025-04-03_Premier_League_Darts_Berlin_2025_by_Sandro_Halank%E2%80%93135.jpg",
+  "beschreibung": "Luke Littler, Premier League Darts, Berlin, 03.04.2025",
+  "zeile": "FOTO: BERLIN, 03.04.2025"
+ },
+ "ernst": {
+  "datei": "littler_berlin_2025_122.jpg",
+  "modus": "full",
+  "fokus": [
+   0.45,
+   0.28
+  ],
+  "nachweis": "Sandro Halank, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:2025-04-03_Premier_League_Darts_Berlin_2025_by_Sandro_Halank%E2%80%93122.jpg",
+  "beschreibung": "Luke Littler, Premier League Darts, Berlin, 03.04.2025",
+  "zeile": "FOTO: BERLIN, 03.04.2025"
+ },
+ "talent": {
+  "datei": "littler_berlin_2026_168.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.3
+  ],
+  "nachweis": "Sandro Halank, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:2026-03-26_Premier_League_Darts_%E2%80%93_Night_8_%E2%80%93_Berlin_2026_by_Sandro_Halank%E2%80%93168.jpg",
+  "beschreibung": "Luke Littler, Premier League Darts, Berlin, 26.03.2026"
+ },
+ "jubel": {
+  "datei": "littler_jubel_berlin_2026.jpg",
+  "modus": "full",
+  "fokus": [
+   0.45,
+   0.25
+  ],
+  "nachweis": "Sandro Halank, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:2026-03-26_Premier_League_Darts_%E2%80%93_Night_8_%E2%80%93_Berlin_2026_by_Sandro_Halank%E2%80%93159.jpg",
+  "beschreibung": "Luke Littler jubelt, Premier League Darts, Berlin, 26.03.2026"
+ },
+ "ally2": {
+  "datei": "ally_pally_palm_court_2026-01-17.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.5
+  ],
+  "nachweis": "Keith Page (Flickr) / CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Alexandra_Palace%2C_Palm_Court_Entrance%2C_2026-01-17.jpg",
+  "beschreibung": "Alexandra Palace, Palm Court Entrance, 17.01.2026",
+  "zeile": "FOTO: ALEXANDRA PALACE, 17.01.2026"
+ },
+ "druck": {
+  "datei": "littler_berlin_2026_142.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.25
+  ],
+  "nachweis": "Sandro Halank, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:2026-03-26_Premier_League_Darts_%E2%80%93_Night_8_%E2%80%93_Berlin_2026_by_Sandro_Halank%E2%80%93142.jpg",
+  "beschreibung": "Luke Littler, Premier League Darts, Berlin, 26.03.2026"
+ },
+ "taylor": {
+  "datei": "taylor_2026_april.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.3
+  ],
+  "nachweis": "Oche180 (YouTube) / CC BY 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Phil_Taylor_2026.png",
+  "beschreibung": "Phil Taylor im Podcast „Double Tops“, April 2026 (YouTube-Standbild)"
+ }
+}
