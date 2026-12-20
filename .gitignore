@@ -6,3 +6,11 @@ __pycache__/
 serie/teil_*/roh/video_stumm.mp4
 serie/teil_*/roh/master.wav
 serie/teil_*/roh/final.mp4
+doku_siegmund/roh/seg/
+doku_siegmund/roh/stills/
+doku_siegmund/roh/*.log
+doku_siegmund/roh/video_stumm.mp4
+doku_siegmund/roh/master.wav
+doku_siegmund/roh/stimme_gekuerzt.wav
+doku_siegmund/roh/x264*
+doku_siegmund/roh/stimme.wav
