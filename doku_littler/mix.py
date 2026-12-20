@@ -64,9 +64,9 @@ mix += mus * duck[:, None].astype(np.float32)
 for i, c in enumerate(R.CUTS):
     put(mix, sfx.whoosh_riser(0.35, seed=100 + i), c - 0.33, -22)
     put(mix, sfx.bp(sfx.noise(0.12, 200 + i), 1500, 9000) * np.exp(-np.arange(secs(0.12)) / SR * 30), c, -27)
-for h in R.HITS:
+for h in [h for h in R.HITS if h > 2.0]:
     put(mix, sfx.sub_hit(1.8, 42), h, -11)
-put(mix, sfx.sting(2.6), 0.2, -18)                                    # Hook
+# Kein Effekt am Anfang (auf Wunsch entfernt: Sting 0,2 s und Schlag 1,0 s)
 put(mix, sfx.reverse_whoosh(0.8), R.wt('Luke') - 0.85, -15)           # Titel
 T9 = R.B[5][0] + (R.wt('Neun-Darter') - (R.wt('Doch') - 0.15) - 0.55)  # neun Pfeile (Stop-Motion)
 for i in range(9):
