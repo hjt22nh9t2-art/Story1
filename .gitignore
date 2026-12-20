@@ -14,3 +14,12 @@ doku_siegmund/roh/master.wav
 doku_siegmund/roh/stimme_gekuerzt.wav
 doku_siegmund/roh/x264*
 doku_siegmund/roh/stimme.wav
+doku_merkel/roh/seg/
+doku_merkel/roh/stills/
+doku_merkel/roh/*.log
+doku_merkel/roh/video_stumm.mp4
+doku_merkel/roh/master.wav
+doku_merkel/roh/stimme_gekuerzt.wav
+doku_merkel/roh/stimme.wav
+doku_merkel/roh/x264*
+doku_merkel/__pycache__/

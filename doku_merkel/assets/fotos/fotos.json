@@ -1,0 +1,46 @@
+{
+ "jung": {
+  "datei": "bundesarchiv_183-1990-0803-017.jpg",
+  "modus": "card",
+  "jahr": 1990,
+  "archiv": true,
+  "karte_y": 1240,
+  "nachweis": "Bundesarchiv, Bild 183-1990-0803-017 / Bernd Settnik / CC BY-SA 3.0 DE",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1990-0803-017,_Lothar_de_Maiziere_und_Angela_Merkel.jpg",
+  "beschreibung": "Lothar de Maizière und Angela Merkel, Pressekonferenz, 3. August 1990 (ADN-Zentralbild)"
+ },
+ "f2015": {
+  "datei": "westbalkankonferenz_wien_2015.jpg",
+  "modus": "full",
+  "fokus": [
+   0.38,
+   0.72
+  ],
+  "jahr": 2015,
+  "nachweis": "Andy Wenzel/BKA · BMEIA (Flickr) · CC BY 2.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Westbalkankonferenz_Wien_2015_(20303009083).jpg",
+  "beschreibung": "Westbalkan-Konferenz zur Flüchtlingssituation, Wien, 27.08.2015 (vier Tage vor „Wir schaffen das“)"
+ },
+ "putin": {
+  "datei": "putin_merkel_meseberg_2018.jpg",
+  "modus": "card",
+  "karte_y": 1415,
+  "jahr": 2018,
+  "nachweis": "Kremlin.ru (Presidential Press and Information Office) · CC BY 4.0",
+  "zeile": "18.08.2018 · MIT PUTIN IN MESEBERG",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_and_Angela_Merkel_in_Meseberg,_Germany_August_2018.jpg",
+  "beschreibung": "Gespräche Putin–Merkel auf Schloss Meseberg, 18.08.2018"
+ },
+ "spaet": {
+  "datei": "merkel_koeln_2019.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.28
+  ],
+  "jahr": 2019,
+  "nachweis": "Raimond Spekking / CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Angela_Merkel_2019_cropped.jpg",
+  "beschreibung": "Bundeskanzlerin Merkel beim Besuch im Kölner Rathaus, 14.06.2019"
+ }
+}
