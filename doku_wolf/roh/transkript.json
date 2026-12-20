@@ -1,0 +1,806 @@
+{
+"synthesis_id": "19fee7d6-61b3-45ee-a7be-0fb2d11333bd",
+"stimme": "Cartesia sonic-3.5 (Speko), Voice b7187e84-fe22-4344-ba4a-bc013fcb533e",
+"words": [
+{
+"text": "Er",
+"start_ms": 100,
+"end_ms": 100
+},
+{
+"text": "bricht",
+"start_ms": 100,
+"end_ms": 400
+},
+{
+"text": "drei",
+"start_ms": 400,
+"end_ms": 600
+},
+{
+"text": "Studiengänge",
+"start_ms": 600,
+"end_ms": 1200
+},
+{
+"text": "ab.",
+"start_ms": 1200,
+"end_ms": 1400
+},
+{
+"text": "Heute",
+"start_ms": 2000,
+"end_ms": 2200
+},
+{
+"text": "beziffert",
+"start_ms": 2200,
+"end_ms": 2700
+},
+{
+"text": "er",
+"start_ms": 2700,
+"end_ms": 2800
+},
+{
+"text": "sein",
+"start_ms": 2800,
+"end_ms": 2900
+},
+{
+"text": "Vermögen",
+"start_ms": 2900,
+"end_ms": 3400
+},
+{
+"text": "selbst",
+"start_ms": 3400,
+"end_ms": 3700
+},
+{
+"text": "auf",
+"start_ms": 3700,
+"end_ms": 3900
+},
+{
+"text": "rund",
+"start_ms": 3900,
+"end_ms": 4200
+},
+{
+"text": "100",
+"start_ms": 4200,
+"end_ms": 4600
+},
+{
+"text": "Millionen",
+"start_ms": 4600,
+"end_ms": 5100
+},
+{
+"text": "Euro.",
+"start_ms": 5100,
+"end_ms": 5400
+},
+{
+"text": "Christian",
+"start_ms": 6000,
+"end_ms": 6400
+},
+{
+"text": "Wolf.",
+"start_ms": 6400,
+"end_ms": 6700
+},
+{
+"text": "Fitness-Influencer",
+"start_ms": 7300,
+"end_ms": 8300
+},
+{
+"text": "und",
+"start_ms": 8300,
+"end_ms": 8500
+},
+{
+"text": "Mitgründer",
+"start_ms": 8500,
+"end_ms": 9000
+},
+{
+"text": "der",
+"start_ms": 9000,
+"end_ms": 9100
+},
+{
+"text": "Marke",
+"start_ms": 9100,
+"end_ms": 9400
+},
+{
+"text": "More.",
+"start_ms": 9400,
+"end_ms": 9800
+},
+{
+"text": "2017",
+"start_ms": 10300,
+"end_ms": 11200
+},
+{
+"text": "startet",
+"start_ms": 11200,
+"end_ms": 11600
+},
+{
+"text": "er",
+"start_ms": 11600,
+"end_ms": 11700
+},
+{
+"text": "More",
+"start_ms": 11700,
+"end_ms": 12000
+},
+{
+"text": "mit",
+"start_ms": 12000,
+"end_ms": 12100
+},
+{
+"text": "einem",
+"start_ms": 12100,
+"end_ms": 12300
+},
+{
+"text": "Partner.",
+"start_ms": 12300,
+"end_ms": 13000
+},
+{
+"text": "Proteinpulver,",
+"start_ms": 13200,
+"end_ms": 14300
+},
+{
+"text": "Shakes,",
+"start_ms": 14300,
+"end_ms": 15100
+},
+{
+"text": "Backmischungen …",
+"start_ms": 15200,
+"end_ms": 16000
+},
+{
+"text": "vermarktet",
+"start_ms": 16200,
+"end_ms": 16800
+},
+{
+"text": "vor",
+"start_ms": 16800,
+"end_ms": 17000
+},
+{
+"text": "allem",
+"start_ms": 17000,
+"end_ms": 17200
+},
+{
+"text": "über",
+"start_ms": 17200,
+"end_ms": 17400
+},
+{
+"text": "Social",
+"start_ms": 17400,
+"end_ms": 17800
+},
+{
+"text": "Media.",
+"start_ms": 17800,
+"end_ms": 18500
+},
+{
+"text": "Und",
+"start_ms": 18600,
+"end_ms": 18800
+},
+{
+"text": "Wolf",
+"start_ms": 18800,
+"end_ms": 19300
+},
+{
+"text": "ist",
+"start_ms": 19300,
+"end_ms": 19500
+},
+{
+"text": "das",
+"start_ms": 19500,
+"end_ms": 19600
+},
+{
+"text": "Gesicht.",
+"start_ms": 19600,
+"end_ms": 20300
+},
+{
+"text": "Jeden",
+"start_ms": 20400,
+"end_ms": 20800
+},
+{
+"text": "Tag.",
+"start_ms": 20800,
+"end_ms": 21400
+},
+{
+"text": "Ende",
+"start_ms": 21500,
+"end_ms": 21700
+},
+{
+"text": "2020",
+"start_ms": 21700,
+"end_ms": 22600
+},
+{
+"text": "fusioniert",
+"start_ms": 22600,
+"end_ms": 23100
+},
+{
+"text": "More",
+"start_ms": 23100,
+"end_ms": 23400
+},
+{
+"text": "mit",
+"start_ms": 23400,
+"end_ms": 23600
+},
+{
+"text": "ESN",
+"start_ms": 23600,
+"end_ms": 24000
+},
+{
+"text": "zur",
+"start_ms": 24000,
+"end_ms": 24200
+},
+{
+"text": "Quality",
+"start_ms": 24200,
+"end_ms": 24600
+},
+{
+"text": "Group.",
+"start_ms": 24600,
+"end_ms": 24900
+},
+{
+"text": "2022",
+"start_ms": 25800,
+"end_ms": 27000
+},
+{
+"text": "kauft",
+"start_ms": 27000,
+"end_ms": 27300
+},
+{
+"text": "der",
+"start_ms": 27300,
+"end_ms": 27400
+},
+{
+"text": "Finanzinvestor",
+"start_ms": 27400,
+"end_ms": 28100
+},
+{
+"text": "CVC",
+"start_ms": 28100,
+"end_ms": 28700
+},
+{
+"text": "die",
+"start_ms": 28700,
+"end_ms": 28800
+},
+{
+"text": "Mehrheit.",
+"start_ms": 28800,
+"end_ms": 29300
+},
+{
+"text": "Doch",
+"start_ms": 30000,
+"end_ms": 30000
+},
+{
+"text": "2023",
+"start_ms": 30000,
+"end_ms": 31200
+},
+{
+"text": "wächst",
+"start_ms": 31200,
+"end_ms": 31500
+},
+{
+"text": "die",
+"start_ms": 31500,
+"end_ms": 31600
+},
+{
+"text": "Kritik.",
+"start_ms": 31600,
+"end_ms": 32000
+},
+{
+"text": "Im",
+"start_ms": 32700,
+"end_ms": 32800
+},
+{
+"text": "August",
+"start_ms": 32800,
+"end_ms": 33200
+},
+{
+"text": "zieht",
+"start_ms": 33200,
+"end_ms": 33400
+},
+{
+"text": "sich",
+"start_ms": 33400,
+"end_ms": 33500
+},
+{
+"text": "Wolf",
+"start_ms": 33500,
+"end_ms": 33800
+},
+{
+"text": "aus",
+"start_ms": 33800,
+"end_ms": 34000
+},
+{
+"text": "Social",
+"start_ms": 34000,
+"end_ms": 34200
+},
+{
+"text": "Media",
+"start_ms": 34200,
+"end_ms": 34600
+},
+{
+"text": "zurück,",
+"start_ms": 34600,
+"end_ms": 35200
+},
+{
+"text": "kurz",
+"start_ms": 35200,
+"end_ms": 35400
+},
+{
+"text": "darauf",
+"start_ms": 35400,
+"end_ms": 35800
+},
+{
+"text": "auch",
+"start_ms": 35800,
+"end_ms": 35900
+},
+{
+"text": "aus",
+"start_ms": 35900,
+"end_ms": 36100
+},
+{
+"text": "dem",
+"start_ms": 36100,
+"end_ms": 36200
+},
+{
+"text": "Tagesgeschäft.",
+"start_ms": 36200,
+"end_ms": 37200
+},
+{
+"text": "Im",
+"start_ms": 37500,
+"end_ms": 37600
+},
+{
+"text": "November",
+"start_ms": 37600,
+"end_ms": 38000
+},
+{
+"text": "spottet",
+"start_ms": 38000,
+"end_ms": 38400
+},
+{
+"text": "Jan",
+"start_ms": 38400,
+"end_ms": 38600
+},
+{
+"text": "Böhmermann",
+"start_ms": 38600,
+"end_ms": 39100
+},
+{
+"text": "im",
+"start_ms": 39100,
+"end_ms": 39200
+},
+{
+"text": "ZDF",
+"start_ms": 39200,
+"end_ms": 39700
+},
+{
+"text": "über",
+"start_ms": 39700,
+"end_ms": 39900
+},
+{
+"text": "„Scientology",
+"start_ms": 39900,
+"end_ms": 40500
+},
+{
+"text": "zum",
+"start_ms": 40500,
+"end_ms": 40700
+},
+{
+"text": "Abnehmen“.",
+"start_ms": 40700,
+"end_ms": 41300
+},
+{
+"text": "Und",
+"start_ms": 41400,
+"end_ms": 41600
+},
+{
+"text": "2024",
+"start_ms": 41600,
+"end_ms": 42700
+},
+{
+"text": "urteilt",
+"start_ms": 42700,
+"end_ms": 43000
+},
+{
+"text": "das",
+"start_ms": 43000,
+"end_ms": 43200
+},
+{
+"text": "Landgericht",
+"start_ms": 43200,
+"end_ms": 43700
+},
+{
+"text": "Hamburg:",
+"start_ms": 43700,
+"end_ms": 44100
+},
+{
+"text": "Eine",
+"start_ms": 44700,
+"end_ms": 44800
+},
+{
+"text": "Werbung",
+"start_ms": 44800,
+"end_ms": 45200
+},
+{
+"text": "für",
+"start_ms": 45200,
+"end_ms": 45300
+},
+{
+"text": "Protein-Brownies",
+"start_ms": 45300,
+"end_ms": 46200
+},
+{
+"text": "war",
+"start_ms": 46200,
+"end_ms": 46300
+},
+{
+"text": "irreführend.",
+"start_ms": 46300,
+"end_ms": 47200
+},
+{
+"text": "Die",
+"start_ms": 47400,
+"end_ms": 47500
+},
+{
+"text": "Firma",
+"start_ms": 47500,
+"end_ms": 47800
+},
+{
+"text": "wächst",
+"start_ms": 47800,
+"end_ms": 48000
+},
+{
+"text": "trotzdem.",
+"start_ms": 48000,
+"end_ms": 48600
+},
+{
+"text": "2025",
+"start_ms": 49300,
+"end_ms": 50400
+},
+{
+"text": "macht",
+"start_ms": 50400,
+"end_ms": 50600
+},
+{
+"text": "die",
+"start_ms": 50600,
+"end_ms": 50700
+},
+{
+"text": "Gruppe",
+"start_ms": 50700,
+"end_ms": 51000
+},
+{
+"text": "erstmals",
+"start_ms": 51000,
+"end_ms": 51600
+},
+{
+"text": "über",
+"start_ms": 51600,
+"end_ms": 51800
+},
+{
+"text": "eine",
+"start_ms": 51800,
+"end_ms": 52100
+},
+{
+"text": "Milliarde",
+"start_ms": 52100,
+"end_ms": 52600
+},
+{
+"text": "Euro",
+"start_ms": 52600,
+"end_ms": 52900
+},
+{
+"text": "Umsatz.",
+"start_ms": 52900,
+"end_ms": 53600
+},
+{
+"text": "Und",
+"start_ms": 53800,
+"end_ms": 53900
+},
+{
+"text": "Wolf?",
+"start_ms": 53900,
+"end_ms": 54300
+},
+{
+"text": "Ist",
+"start_ms": 55000,
+"end_ms": 55100
+},
+{
+"text": "längst",
+"start_ms": 55100,
+"end_ms": 55400
+},
+{
+"text": "zurück",
+"start_ms": 55400,
+"end_ms": 55700
+},
+{
+"text": "online,",
+"start_ms": 55700,
+"end_ms": 56300
+},
+{
+"text": "verkauft",
+"start_ms": 56400,
+"end_ms": 56800
+},
+{
+"text": "weitere",
+"start_ms": 56800,
+"end_ms": 57200
+},
+{
+"text": "Anteile",
+"start_ms": 57200,
+"end_ms": 57800
+},
+{
+"text": "und",
+"start_ms": 57800,
+"end_ms": 58000
+},
+{
+"text": "investiert",
+"start_ms": 58000,
+"end_ms": 58500
+},
+{
+"text": "über",
+"start_ms": 58500,
+"end_ms": 58600
+},
+{
+"text": "ein",
+"start_ms": 58600,
+"end_ms": 58800
+},
+{
+"text": "Family",
+"start_ms": 58800,
+"end_ms": 59200
+},
+{
+"text": "Office",
+"start_ms": 59200,
+"end_ms": 59500
+},
+{
+"text": "auf",
+"start_ms": 59500,
+"end_ms": 59700
+},
+{
+"text": "Zypern.",
+"start_ms": 59700,
+"end_ms": 60100
+},
+{
+"text": "Für",
+"start_ms": 60700,
+"end_ms": 60700
+},
+{
+"text": "seine",
+"start_ms": 60700,
+"end_ms": 61000
+},
+{
+"text": "Fans",
+"start_ms": 61000,
+"end_ms": 61300
+},
+{
+"text": "ist",
+"start_ms": 61300,
+"end_ms": 61500
+},
+{
+"text": "er",
+"start_ms": 61500,
+"end_ms": 61600
+},
+{
+"text": "ein",
+"start_ms": 61600,
+"end_ms": 61700
+},
+{
+"text": "Vorbild …",
+"start_ms": 61700,
+"end_ms": 62300
+},
+{
+"text": "für",
+"start_ms": 62600,
+"end_ms": 62800
+},
+{
+"text": "Kritiker",
+"start_ms": 62800,
+"end_ms": 63200
+},
+{
+"text": "das",
+"start_ms": 63200,
+"end_ms": 63400
+},
+{
+"text": "Gesicht",
+"start_ms": 63400,
+"end_ms": 63800
+},
+{
+"text": "einer",
+"start_ms": 63800,
+"end_ms": 64000
+},
+{
+"text": "Werbemaschine.",
+"start_ms": 64000,
+"end_ms": 64700
+},
+{
+"text": "Was",
+"start_ms": 65300,
+"end_ms": 65400
+},
+{
+"text": "verkauft",
+"start_ms": 65400,
+"end_ms": 65900
+},
+{
+"text": "sich",
+"start_ms": 65900,
+"end_ms": 66100
+},
+{
+"text": "hier",
+"start_ms": 66100,
+"end_ms": 66200
+},
+{
+"text": "eigentlich:",
+"start_ms": 66200,
+"end_ms": 66900
+},
+{
+"text": "das",
+"start_ms": 66900,
+"end_ms": 67100
+},
+{
+"text": "Produkt …",
+"start_ms": 67100,
+"end_ms": 67800
+},
+{
+"text": "oder",
+"start_ms": 68000,
+"end_ms": 68200
+},
+{
+"text": "der",
+"start_ms": 68200,
+"end_ms": 68400
+},
+{
+"text": "Mann?",
+"start_ms": 68400,
+"end_ms": 68600
+}
+]
+}
