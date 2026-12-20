@@ -1,0 +1,846 @@
+{
+"synthesis_id": "87cbdf27-8eef-416b-8d93-383ad9b71393",
+"stimme": "Cartesia sonic-3.5 (Speko), Voice b7187e84-fe22-4344-ba4a-bc013fcb533e",
+"words": [
+{
+"text": "Sie",
+"start_ms": 100,
+"end_ms": 200
+},
+{
+"text": "war",
+"start_ms": 200,
+"end_ms": 400
+},
+{
+"text": "Analystin",
+"start_ms": 400,
+"end_ms": 1000
+},
+{
+"text": "bei",
+"start_ms": 1000,
+"end_ms": 1100
+},
+{
+"text": "Goldman",
+"start_ms": 1100,
+"end_ms": 1500
+},
+{
+"text": "Sachs.",
+"start_ms": 1500,
+"end_ms": 2200
+},
+{
+"text": "Sie",
+"start_ms": 2400,
+"end_ms": 2500
+},
+{
+"text": "hat",
+"start_ms": 2500,
+"end_ms": 2600
+},
+{
+"text": "Jahre",
+"start_ms": 2600,
+"end_ms": 3000
+},
+{
+"text": "in",
+"start_ms": 3000,
+"end_ms": 3100
+},
+{
+"text": "China",
+"start_ms": 3100,
+"end_ms": 3400
+},
+{
+"text": "gearbeitet",
+"start_ms": 3400,
+"end_ms": 4000
+},
+{
+"text": "und",
+"start_ms": 4000,
+"end_ms": 4100
+},
+{
+"text": "spricht",
+"start_ms": 4100,
+"end_ms": 4400
+},
+{
+"text": "Mandarin.",
+"start_ms": 4400,
+"end_ms": 5400
+},
+{
+"text": "Sie",
+"start_ms": 5400,
+"end_ms": 5600
+},
+{
+"text": "lebt",
+"start_ms": 5600,
+"end_ms": 5800
+},
+{
+"text": "mit",
+"start_ms": 5800,
+"end_ms": 5900
+},
+{
+"text": "einer",
+"start_ms": 5900,
+"end_ms": 6100
+},
+{
+"text": "Frau",
+"start_ms": 6100,
+"end_ms": 6500
+},
+{
+"text": "und",
+"start_ms": 6500,
+"end_ms": 6600
+},
+{
+"text": "zwei",
+"start_ms": 6600,
+"end_ms": 6800
+},
+{
+"text": "Söhnen",
+"start_ms": 6800,
+"end_ms": 7400
+},
+{
+"text": "zum",
+"start_ms": 7400,
+"end_ms": 7600
+},
+{
+"text": "Teil",
+"start_ms": 7600,
+"end_ms": 7800
+},
+{
+"text": "in",
+"start_ms": 7800,
+"end_ms": 7900
+},
+{
+"text": "der",
+"start_ms": 7900,
+"end_ms": 8000
+},
+{
+"text": "Schweiz.",
+"start_ms": 8000,
+"end_ms": 8700
+},
+{
+"text": "Und",
+"start_ms": 9000,
+"end_ms": 9200
+},
+{
+"text": "sie",
+"start_ms": 9200,
+"end_ms": 9300
+},
+{
+"text": "steht",
+"start_ms": 9300,
+"end_ms": 9600
+},
+{
+"text": "an",
+"start_ms": 9600,
+"end_ms": 9700
+},
+{
+"text": "der",
+"start_ms": 9700,
+"end_ms": 9800
+},
+{
+"text": "Spitze",
+"start_ms": 9800,
+"end_ms": 10100
+},
+{
+"text": "der",
+"start_ms": 10100,
+"end_ms": 10300
+},
+{
+"text": "AfD.",
+"start_ms": 10300,
+"end_ms": 10900
+},
+{
+"text": "Alice",
+"start_ms": 11400,
+"end_ms": 11700
+},
+{
+"text": "Weidel.",
+"start_ms": 11700,
+"end_ms": 12200
+},
+{
+"text": "2013",
+"start_ms": 13200,
+"end_ms": 14100
+},
+{
+"text": "tritt",
+"start_ms": 14100,
+"end_ms": 14300
+},
+{
+"text": "sie",
+"start_ms": 14300,
+"end_ms": 14400
+},
+{
+"text": "der",
+"start_ms": 14400,
+"end_ms": 14500
+},
+{
+"text": "jungen",
+"start_ms": 14500,
+"end_ms": 14700
+},
+{
+"text": "Partei",
+"start_ms": 14700,
+"end_ms": 15100
+},
+{
+"text": "bei.",
+"start_ms": 15100,
+"end_ms": 15600
+},
+{
+"text": "Damals:",
+"start_ms": 15900,
+"end_ms": 16700
+},
+{
+"text": "eine",
+"start_ms": 16800,
+"end_ms": 17000
+},
+{
+"text": "Partei",
+"start_ms": 17000,
+"end_ms": 17400
+},
+{
+"text": "gegen",
+"start_ms": 17400,
+"end_ms": 17600
+},
+{
+"text": "den",
+"start_ms": 17600,
+"end_ms": 17800
+},
+{
+"text": "Euro.",
+"start_ms": 17800,
+"end_ms": 18400
+},
+{
+"text": "Dann",
+"start_ms": 18600,
+"end_ms": 18800
+},
+{
+"text": "rückt",
+"start_ms": 18800,
+"end_ms": 19000
+},
+{
+"text": "die",
+"start_ms": 19000,
+"end_ms": 19100
+},
+{
+"text": "AfD",
+"start_ms": 19100,
+"end_ms": 19500
+},
+{
+"text": "nach",
+"start_ms": 19500,
+"end_ms": 19700
+},
+{
+"text": "rechts.",
+"start_ms": 19700,
+"end_ms": 20400
+},
+{
+"text": "Weidel",
+"start_ms": 20400,
+"end_ms": 20800
+},
+{
+"text": "bleibt",
+"start_ms": 20800,
+"end_ms": 21400
+},
+{
+"text": "und",
+"start_ms": 21400,
+"end_ms": 21600
+},
+{
+"text": "steigt",
+"start_ms": 21600,
+"end_ms": 21800
+},
+{
+"text": "auf.",
+"start_ms": 21800,
+"end_ms": 22400
+},
+{
+"text": "2017",
+"start_ms": 22400,
+"end_ms": 23300
+},
+{
+"text": "Spitzenkandidatin,",
+"start_ms": 23300,
+"end_ms": 24600
+},
+{
+"text": "2022",
+"start_ms": 24700,
+"end_ms": 26100
+},
+{
+"text": "Parteivorsitzende.",
+"start_ms": 26100,
+"end_ms": 27400
+},
+{
+"text": "Januar",
+"start_ms": 27500,
+"end_ms": 27900
+},
+{
+"text": "2025",
+"start_ms": 27900,
+"end_ms": 29600
+},
+{
+"text": "Parteitag",
+"start_ms": 29700,
+"end_ms": 30200
+},
+{
+"text": "in",
+"start_ms": 30200,
+"end_ms": 30300
+},
+{
+"text": "Riesa.",
+"start_ms": 30300,
+"end_ms": 30800
+},
+{
+"text": "Sie",
+"start_ms": 31300,
+"end_ms": 31400
+},
+{
+"text": "sagt:",
+"start_ms": 31400,
+"end_ms": 32200
+},
+{
+"text": "wenn",
+"start_ms": 32300,
+"end_ms": 32500
+},
+{
+"text": "es",
+"start_ms": 32500,
+"end_ms": 32600
+},
+{
+"text": "dann",
+"start_ms": 32600,
+"end_ms": 32800
+},
+{
+"text": "Remigration",
+"start_ms": 32800,
+"end_ms": 33500
+},
+{
+"text": "heißen",
+"start_ms": 33500,
+"end_ms": 33800
+},
+{
+"text": "soll,",
+"start_ms": 33800,
+"end_ms": 34400
+},
+{
+"text": "dann",
+"start_ms": 34400,
+"end_ms": 34500
+},
+{
+"text": "heißt",
+"start_ms": 34500,
+"end_ms": 34800
+},
+{
+"text": "es",
+"start_ms": 34800,
+"end_ms": 34900
+},
+{
+"text": "eben",
+"start_ms": 34900,
+"end_ms": 35200
+},
+{
+"text": "Remigration.",
+"start_ms": 35200,
+"end_ms": 36200
+},
+{
+"text": "Wenige",
+"start_ms": 36800,
+"end_ms": 37100
+},
+{
+"text": "Wochen",
+"start_ms": 37100,
+"end_ms": 37400
+},
+{
+"text": "später",
+"start_ms": 37400,
+"end_ms": 37800
+},
+{
+"text": "holt",
+"start_ms": 37800,
+"end_ms": 38000
+},
+{
+"text": "die",
+"start_ms": 38000,
+"end_ms": 38100
+},
+{
+"text": "AfD",
+"start_ms": 38100,
+"end_ms": 38500
+},
+{
+"text": "20,8",
+"start_ms": 38500,
+"end_ms": 39400
+},
+{
+"text": "%.",
+"start_ms": 39400,
+"end_ms": 40300
+},
+{
+"text": "Weidel",
+"start_ms": 40400,
+"end_ms": 40800
+},
+{
+"text": "wird",
+"start_ms": 40800,
+"end_ms": 41000
+},
+{
+"text": "Oppositionsführerin.",
+"start_ms": 41000,
+"end_ms": 42400
+},
+{
+"text": "Im",
+"start_ms": 42600,
+"end_ms": 42800
+},
+{
+"text": "Mai",
+"start_ms": 42800,
+"end_ms": 43000
+},
+{
+"text": "stuft",
+"start_ms": 43000,
+"end_ms": 43300
+},
+{
+"text": "der",
+"start_ms": 43300,
+"end_ms": 43400
+},
+{
+"text": "Verfassungsschutz",
+"start_ms": 43400,
+"end_ms": 44100
+},
+{
+"text": "die",
+"start_ms": 44100,
+"end_ms": 44200
+},
+{
+"text": "Partei",
+"start_ms": 44200,
+"end_ms": 44600
+},
+{
+"text": "als",
+"start_ms": 44600,
+"end_ms": 44800
+},
+{
+"text": "gesichert",
+"start_ms": 44800,
+"end_ms": 45200
+},
+{
+"text": "rechtsextremistisch",
+"start_ms": 45200,
+"end_ms": 46200
+},
+{
+"text": "ein.",
+"start_ms": 46200,
+"end_ms": 46600
+},
+{
+"text": "Ein",
+"start_ms": 46600,
+"end_ms": 46700
+},
+{
+"text": "Gericht",
+"start_ms": 46700,
+"end_ms": 47100
+},
+{
+"text": "stoppt",
+"start_ms": 47100,
+"end_ms": 47300
+},
+{
+"text": "das",
+"start_ms": 47300,
+"end_ms": 47500
+},
+{
+"text": "vorerst.",
+"start_ms": 47500,
+"end_ms": 48400
+},
+{
+"text": "Das",
+"start_ms": 48400,
+"end_ms": 48600
+},
+{
+"text": "Hauptverfahren",
+"start_ms": 48600,
+"end_ms": 49300
+},
+{
+"text": "läuft.",
+"start_ms": 49300,
+"end_ms": 50100
+},
+{
+"text": "Heute",
+"start_ms": 50100,
+"end_ms": 50400
+},
+{
+"text": "liegt",
+"start_ms": 50400,
+"end_ms": 50600
+},
+{
+"text": "die",
+"start_ms": 50600,
+"end_ms": 50700
+},
+{
+"text": "AfD",
+"start_ms": 50700,
+"end_ms": 51200
+},
+{
+"text": "in",
+"start_ms": 51200,
+"end_ms": 51300
+},
+{
+"text": "Umfragen",
+"start_ms": 51300,
+"end_ms": 51800
+},
+{
+"text": "vorn.",
+"start_ms": 51800,
+"end_ms": 52400
+},
+{
+"text": "In",
+"start_ms": 52500,
+"end_ms": 52600
+},
+{
+"text": "Sachsen-Anhalt",
+"start_ms": 52600,
+"end_ms": 53400
+},
+{
+"text": "stellt",
+"start_ms": 53400,
+"end_ms": 53600
+},
+{
+"text": "sie",
+"start_ms": 53600,
+"end_ms": 53700
+},
+{
+"text": "den",
+"start_ms": 53700,
+"end_ms": 53900
+},
+{
+"text": "ersten",
+"start_ms": 53900,
+"end_ms": 54200
+},
+{
+"text": "Ministerpräsidenten.",
+"start_ms": 54200,
+"end_ms": 55600
+},
+{
+"text": "Und",
+"start_ms": 55700,
+"end_ms": 55900
+},
+{
+"text": "Weidel?",
+"start_ms": 55900,
+"end_ms": 56500
+},
+{
+"text": "spricht",
+"start_ms": 56600,
+"end_ms": 57000
+},
+{
+"text": "von",
+"start_ms": 57000,
+"end_ms": 57100
+},
+{
+"text": "einem",
+"start_ms": 57100,
+"end_ms": 57300
+},
+{
+"text": "schmalen",
+"start_ms": 57300,
+"end_ms": 57800
+},
+{
+"text": "Fenster",
+"start_ms": 57800,
+"end_ms": 58200
+},
+{
+"text": "zur",
+"start_ms": 58200,
+"end_ms": 58400
+},
+{
+"text": "Macht",
+"start_ms": 58400,
+"end_ms": 58700
+},
+{
+"text": "im",
+"start_ms": 58700,
+"end_ms": 58800
+},
+{
+"text": "Bund.",
+"start_ms": 58800,
+"end_ms": 59400
+},
+{
+"text": "Für",
+"start_ms": 59400,
+"end_ms": 59600
+},
+{
+"text": "ihre",
+"start_ms": 59600,
+"end_ms": 59800
+},
+{
+"text": "Anhänger",
+"start_ms": 59800,
+"end_ms": 60200
+},
+{
+"text": "ist",
+"start_ms": 60200,
+"end_ms": 60300
+},
+{
+"text": "sie",
+"start_ms": 60300,
+"end_ms": 60400
+},
+{
+"text": "die",
+"start_ms": 60400,
+"end_ms": 60500
+},
+{
+"text": "Stimme",
+"start_ms": 60500,
+"end_ms": 60800
+},
+{
+"text": "der",
+"start_ms": 60800,
+"end_ms": 61000
+},
+{
+"text": "Vernunft.",
+"start_ms": 61000,
+"end_ms": 61800
+},
+{
+"text": "Für",
+"start_ms": 61800,
+"end_ms": 62000
+},
+{
+"text": "Kritiker",
+"start_ms": 62000,
+"end_ms": 62500
+},
+{
+"text": "das",
+"start_ms": 62500,
+"end_ms": 62700
+},
+{
+"text": "bürgerliche",
+"start_ms": 62700,
+"end_ms": 63200
+},
+{
+"text": "Gesicht",
+"start_ms": 63200,
+"end_ms": 63600
+},
+{
+"text": "einer",
+"start_ms": 63600,
+"end_ms": 63800
+},
+{
+"text": "radikalen",
+"start_ms": 63800,
+"end_ms": 64400
+},
+{
+"text": "Partei.",
+"start_ms": 64400,
+"end_ms": 65100
+},
+{
+"text": "Passt",
+"start_ms": 65200,
+"end_ms": 65400
+},
+{
+"text": "sie",
+"start_ms": 65400,
+"end_ms": 65500
+},
+{
+"text": "nicht",
+"start_ms": 65500,
+"end_ms": 65800
+},
+{
+"text": "zu",
+"start_ms": 65800,
+"end_ms": 65900
+},
+{
+"text": "ihrer",
+"start_ms": 65900,
+"end_ms": 66100
+},
+{
+"text": "Partei",
+"start_ms": 66100,
+"end_ms": 66800
+},
+{
+"text": "oder",
+"start_ms": 66900,
+"end_ms": 67100
+},
+{
+"text": "ist",
+"start_ms": 67100,
+"end_ms": 67300
+},
+{
+"text": "genau",
+"start_ms": 67300,
+"end_ms": 67600
+},
+{
+"text": "das",
+"start_ms": 67600,
+"end_ms": 67900
+},
+{
+"text": "ihr",
+"start_ms": 67900,
+"end_ms": 68100
+},
+{
+"text": "Erfolgsrezept?",
+"start_ms": 68100,
+"end_ms": 69100
+}
+]
+}

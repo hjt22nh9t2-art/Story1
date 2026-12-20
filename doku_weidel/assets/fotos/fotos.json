@@ -1,0 +1,146 @@
+{
+ "hook": {
+  "datei": "weidel_2019_wahlabend.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.3
+  ],
+  "nachweis": "Sandro Halank, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:2019-09-01_Wahlabend_Sachsen_by_Sandro_Halank%E2%80%93039.jpg",
+  "beschreibung": "Alice Weidel am Wahlabend der Landtagswahl Sachsen, 01.09.2019",
+  "zeile": "FOTO: 01.09.2019 · WAHLABEND SACHSEN"
+ },
+ "spitze": {
+  "datei": "weidel_2025_cpac.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.3
+  ],
+  "nachweis": "Elekes Andor, Wikimedia Commons, CC BY 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Alice_Weidel_in_2025.jpg",
+  "beschreibung": "Alice Weidel spricht auf der CPAC Hungary, Budapest, 30.05.2025",
+  "zeile": "FOTO: 30.05.2025 · BUDAPEST"
+ },
+ "gruppe": {
+  "datei": "koeln_2017_gruppe.jpg",
+  "modus": "full",
+  "fokus": [
+   0.48,
+   0.5
+  ],
+  "nachweis": "Olaf Kosinsky, Wikimedia Commons, CC BY-SA 3.0 DE",
+  "quelle": "https://commons.wikimedia.org/wiki/File:2017-04-23_AfD_Bundesparteitag_in_K%C3%B6ln_-64.jpg",
+  "beschreibung": "AfD-Bundesparteitag Köln, 23.04.2017 (Weidel Mitte, rechts Alexander Gauland)",
+  "zeile": "FOTO: 23.04.2017 · PARTEITAG KÖLN"
+ },
+ "rede2017": {
+  "datei": "koeln_2017_rede.jpg",
+  "modus": "full",
+  "fokus": [
+   0.53,
+   0.5
+  ],
+  "nachweis": "Olaf Kosinsky, Wikimedia Commons, CC BY-SA 3.0 DE",
+  "quelle": "https://commons.wikimedia.org/wiki/File:2017-04-23_AfD_Bundesparteitag_in_K%C3%B6ln_-32.jpg",
+  "beschreibung": "Alice Weidel am Rednerpult, AfD-Bundesparteitag Köln, 23.04.2017",
+  "zeile": "FOTO: 23.04.2017 · PARTEITAG KÖLN"
+ },
+ "pult": {
+  "datei": "cpac_pult.jpg",
+  "modus": "full",
+  "fokus": [
+   0.72,
+   0.5
+  ],
+  "nachweis": "Elekes Andor, Wikimedia Commons, CC BY 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Alice_Weidel_at_CPAC_Hungary_2025.jpg",
+  "beschreibung": "Alice Weidel am Rednerpult, CPAC Hungary, Budapest, 30.05.2025",
+  "zeile": "FOTO: 30.05.2025 · BUDAPEST"
+ },
+ "wahlarena": {
+  "datei": "wahlarena_2025.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.35
+  ],
+  "nachweis": "Sandro Halank, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:2025-02-17_ARD-Wahlarena_zur_Bundestagswahl_2025_by_Sandro_Halank%E2%80%93051.jpg",
+  "beschreibung": "Alice Weidel bei der ARD-Wahlarena zur Bundestagswahl, 17.02.2025",
+  "zeile": "FOTO: 17.02.2025 · ARD-WAHLARENA"
+ },
+ "bfv": {
+  "datei": "bfv_koeln.jpg",
+  "modus": "card",
+  "fokus": [
+   0.5,
+   0.5
+  ],
+  "nachweis": "A. Kirch / Stefan Kühn, Wikimedia Commons, CC BY-SA 3.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Bundesamt_fuer_Verfassungsschutz.jpg",
+  "beschreibung": "Zentrale des Bundesamts für Verfassungsschutz, Köln (Aufnahme um 2004)",
+  "zeile": "FOTO: BFV-ZENTRALE KÖLN"
+ },
+ "siegmund": {
+  "datei": "siegmund.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.4
+  ],
+  "nachweis": "Roy Zuo, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:%282026%29_AfD_Ulrich_Siegmund_160856370.jpg",
+  "beschreibung": "Ulrich Siegmund am Infostand, Magdeburg, 28.07.2026",
+  "zeile": "FOTO: 28.07.2026 · ULRICH SIEGMUND"
+ },
+ "rede2025": {
+  "datei": "cpac_rede2.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.4
+  ],
+  "nachweis": "Elekes Andor, Wikimedia Commons, CC BY 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:CPAC_Hungary_2025_%28147%29.jpg",
+  "beschreibung": "Alice Weidel spricht auf der CPAC Hungary, Budapest, 30.05.2025",
+  "zeile": "FOTO: 30.05.2025 · BUDAPEST"
+ },
+ "empfang": {
+  "datei": "cpac_empfang.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.5
+  ],
+  "nachweis": "Elekes Andor, Wikimedia Commons, CC BY 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:CPAC_Hungary_2025_%28141%29.jpg",
+  "beschreibung": "Alice Weidel auf der CPAC Hungary, Budapest, 30.05.2025",
+  "zeile": "FOTO: 30.05.2025 · BUDAPEST"
+ },
+ "protest": {
+  "datei": "lichtermeer_2025.jpg",
+  "modus": "full",
+  "fokus": [
+   0.6,
+   0.5
+  ],
+  "nachweis": "Lucas Werkmeister, Wikimedia Commons, CC BY 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Lichtermeer_gegen_den_Rechtsruck_2025-01-25_-_Lucas_Werkmeister_-_01_-_Alice_aus_dem_Fascholand.jpg",
+  "beschreibung": "Demonstration „Lichtermeer gegen den Rechtsruck“ gegen die AfD, 25.01.2025",
+  "zeile": "FOTO: 25.01.2025 · DEMO GEGEN RECHTS"
+ },
+ "portrait": {
+  "datei": "koeln_2017_portrait.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.3
+  ],
+  "nachweis": "Olaf Kosinsky, Wikimedia Commons, CC BY-SA 3.0 DE",
+  "quelle": "https://commons.wikimedia.org/wiki/File:2017-04-23_AfD_Bundesparteitag_in_K%C3%B6ln_-9.jpg",
+  "beschreibung": "Alice Weidel, AfD-Bundesparteitag Köln, 23.04.2017",
+  "zeile": "FOTO: 23.04.2017 · KÖLN"
+ }
+}

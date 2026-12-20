@@ -68,3 +68,12 @@ doku_siegmund60/roh/stimme_gekuerzt.wav
 doku_siegmund60/roh/stimme.wav
 doku_siegmund60/roh/x264*
 doku_siegmund60/__pycache__/
+doku_weidel/roh/seg/
+doku_weidel/roh/stills/
+doku_weidel/roh/*.log
+doku_weidel/roh/video_stumm.mp4
+doku_weidel/roh/master.wav
+doku_weidel/roh/stimme_gekuerzt.wav
+doku_weidel/roh/stimme.wav
+doku_weidel/roh/x264*
+doku_weidel/__pycache__/
