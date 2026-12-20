@@ -1,0 +1,746 @@
+{
+"synthesis_id": "c714f540-7267-4506-a567-0df5b4b84190",
+"stimme": "Cartesia sonic-3.5 (Speko), Voice b7187e84-fe22-4344-ba4a-bc013fcb533e",
+"words": [
+{
+"text": "Juli",
+"start_ms": 100,
+"end_ms": 400
+},
+{
+"text": "2026.",
+"start_ms": 400,
+"end_ms": 2200
+},
+{
+"text": "Ein",
+"start_ms": 2300,
+"end_ms": 2400
+},
+{
+"text": "Infostand",
+"start_ms": 2400,
+"end_ms": 3000
+},
+{
+"text": "in",
+"start_ms": 3000,
+"end_ms": 3100
+},
+{
+"text": "der",
+"start_ms": 3100,
+"end_ms": 3200
+},
+{
+"text": "Magdeburger",
+"start_ms": 3200,
+"end_ms": 3700
+},
+{
+"text": "Innenstadt.",
+"start_ms": 3700,
+"end_ms": 4400
+},
+{
+"text": "Ulrich",
+"start_ms": 4500,
+"end_ms": 4800
+},
+{
+"text": "Siegmund,",
+"start_ms": 4800,
+"end_ms": 5500
+},
+{
+"text": "Spitzenkandidat",
+"start_ms": 5500,
+"end_ms": 6400
+},
+{
+"text": "der",
+"start_ms": 6400,
+"end_ms": 6500
+},
+{
+"text": "AfD.",
+"start_ms": 6500,
+"end_ms": 7100
+},
+{
+"text": "Fünf",
+"start_ms": 7500,
+"end_ms": 7700
+},
+{
+"text": "Monate",
+"start_ms": 7700,
+"end_ms": 8100
+},
+{
+"text": "später",
+"start_ms": 8100,
+"end_ms": 8500
+},
+{
+"text": "regiert",
+"start_ms": 8500,
+"end_ms": 8800
+},
+{
+"text": "er",
+"start_ms": 8800,
+"end_ms": 8900
+},
+{
+"text": "Sachsen-Anhalt.",
+"start_ms": 8900,
+"end_ms": 9700
+},
+{
+"text": "Wie",
+"start_ms": 10200,
+"end_ms": 10300
+},
+{
+"text": "konnte",
+"start_ms": 10300,
+"end_ms": 10600
+},
+{
+"text": "das",
+"start_ms": 10600,
+"end_ms": 10700
+},
+{
+"text": "passieren?",
+"start_ms": 10700,
+"end_ms": 11300
+},
+{
+"text": "Früher",
+"start_ms": 11600,
+"end_ms": 11900
+},
+{
+"text": "war",
+"start_ms": 11900,
+"end_ms": 12100
+},
+{
+"text": "er",
+"start_ms": 12100,
+"end_ms": 12100
+},
+{
+"text": "in",
+"start_ms": 12100,
+"end_ms": 12200
+},
+{
+"text": "der",
+"start_ms": 12200,
+"end_ms": 12300
+},
+{
+"text": "CDU,",
+"start_ms": 12300,
+"end_ms": 13000
+},
+{
+"text": "mit",
+"start_ms": 13100,
+"end_ms": 13200
+},
+{
+"text": "25",
+"start_ms": 13200,
+"end_ms": 13900
+},
+{
+"text": "zog",
+"start_ms": 13900,
+"end_ms": 14200
+},
+{
+"text": "er",
+"start_ms": 14200,
+"end_ms": 14200
+},
+{
+"text": "für",
+"start_ms": 14200,
+"end_ms": 14400
+},
+{
+"text": "die",
+"start_ms": 14400,
+"end_ms": 14500
+},
+{
+"text": "AfD",
+"start_ms": 14500,
+"end_ms": 14900
+},
+{
+"text": "in",
+"start_ms": 14900,
+"end_ms": 15000
+},
+{
+"text": "den",
+"start_ms": 15000,
+"end_ms": 15100
+},
+{
+"text": "Landtag",
+"start_ms": 15100,
+"end_ms": 15600
+},
+{
+"text": "ein.",
+"start_ms": 15600,
+"end_ms": 16000
+},
+{
+"text": "Seine",
+"start_ms": 16200,
+"end_ms": 16400
+},
+{
+"text": "stärkste",
+"start_ms": 16400,
+"end_ms": 16800
+},
+{
+"text": "Waffe,",
+"start_ms": 16800,
+"end_ms": 17500
+},
+{
+"text": "das",
+"start_ms": 17600,
+"end_ms": 17800
+},
+{
+"text": "Smartphone.",
+"start_ms": 17800,
+"end_ms": 18500
+},
+{
+"text": "Auf",
+"start_ms": 18700,
+"end_ms": 18900
+},
+{
+"text": "TikTok",
+"start_ms": 18900,
+"end_ms": 19300
+},
+{
+"text": "folgen",
+"start_ms": 19300,
+"end_ms": 19600
+},
+{
+"text": "ihm",
+"start_ms": 19600,
+"end_ms": 19700
+},
+{
+"text": "Hunderttausende.",
+"start_ms": 19700,
+"end_ms": 20600
+},
+{
+"text": "Kurze",
+"start_ms": 20900,
+"end_ms": 21200
+},
+{
+"text": "Clips,",
+"start_ms": 21200,
+"end_ms": 21800
+},
+{
+"text": "direkte",
+"start_ms": 21800,
+"end_ms": 22200
+},
+{
+"text": "Ansprache.",
+"start_ms": 22200,
+"end_ms": 23000
+},
+{
+"text": "Kritiker",
+"start_ms": 23200,
+"end_ms": 23600
+},
+{
+"text": "sagen,",
+"start_ms": 23600,
+"end_ms": 24100
+},
+{
+"text": "er",
+"start_ms": 24100,
+"end_ms": 24200
+},
+{
+"text": "gibt",
+"start_ms": 24200,
+"end_ms": 24400
+},
+{
+"text": "harten",
+"start_ms": 24400,
+"end_ms": 24700
+},
+{
+"text": "Positionen",
+"start_ms": 24700,
+"end_ms": 25500
+},
+{
+"text": "ein",
+"start_ms": 25500,
+"end_ms": 25700
+},
+{
+"text": "freundliches",
+"start_ms": 25700,
+"end_ms": 26300
+},
+{
+"text": "Gesicht.",
+"start_ms": 26300,
+"end_ms": 26700
+},
+{
+"text": "Der",
+"start_ms": 27400,
+"end_ms": 27500
+},
+{
+"text": "Verfassungsschutz",
+"start_ms": 27500,
+"end_ms": 28200
+},
+{
+"text": "stuft",
+"start_ms": 28200,
+"end_ms": 28500
+},
+{
+"text": "seinen",
+"start_ms": 28500,
+"end_ms": 28700
+},
+{
+"text": "Landesverband",
+"start_ms": 28700,
+"end_ms": 29400
+},
+{
+"text": "als",
+"start_ms": 29400,
+"end_ms": 29500
+},
+{
+"text": "gesichert",
+"start_ms": 29500,
+"end_ms": 30000
+},
+{
+"text": "rechtsextremistisch",
+"start_ms": 30000,
+"end_ms": 30900
+},
+{
+"text": "ein.",
+"start_ms": 30900,
+"end_ms": 31400
+},
+{
+"text": "Die",
+"start_ms": 31600,
+"end_ms": 31700
+},
+{
+"text": "Partei",
+"start_ms": 31700,
+"end_ms": 32000
+},
+{
+"text": "klagt",
+"start_ms": 32000,
+"end_ms": 32400
+},
+{
+"text": "dagegen.",
+"start_ms": 32400,
+"end_ms": 33000
+},
+{
+"text": "September.",
+"start_ms": 33300,
+"end_ms": 34000
+},
+{
+"text": "Die",
+"start_ms": 34500,
+"end_ms": 34600
+},
+{
+"text": "AfD",
+"start_ms": 34600,
+"end_ms": 35000
+},
+{
+"text": "holt",
+"start_ms": 35000,
+"end_ms": 35200
+},
+{
+"text": "43,8",
+"start_ms": 35200,
+"end_ms": 36400
+},
+{
+"text": "%.",
+"start_ms": 36400,
+"end_ms": 37100
+},
+{
+"text": "Stärkste",
+"start_ms": 37300,
+"end_ms": 37800
+},
+{
+"text": "Kraft,",
+"start_ms": 37800,
+"end_ms": 38500
+},
+{
+"text": "aber",
+"start_ms": 38500,
+"end_ms": 38700
+},
+{
+"text": "ohne",
+"start_ms": 38700,
+"end_ms": 39000
+},
+{
+"text": "eigene",
+"start_ms": 39000,
+"end_ms": 39300
+},
+{
+"text": "Mehrheit.",
+"start_ms": 39300,
+"end_ms": 39800
+},
+{
+"text": "8.",
+"start_ms": 40300,
+"end_ms": 40600
+},
+{
+"text": "Dezember.",
+"start_ms": 40600,
+"end_ms": 41200
+},
+{
+"text": "Draußen",
+"start_ms": 41700,
+"end_ms": 42100
+},
+{
+"text": "demonstrieren",
+"start_ms": 42100,
+"end_ms": 42600
+},
+{
+"text": "Gegner",
+"start_ms": 42600,
+"end_ms": 43000
+},
+{
+"text": "und",
+"start_ms": 43000,
+"end_ms": 43100
+},
+{
+"text": "Anhänger.",
+"start_ms": 43100,
+"end_ms": 43800
+},
+{
+"text": "Drinnen:",
+"start_ms": 43900,
+"end_ms": 44600
+},
+{
+"text": "erster",
+"start_ms": 44600,
+"end_ms": 45000
+},
+{
+"text": "Wahlgang",
+"start_ms": 45000,
+"end_ms": 45700
+},
+{
+"text": "41",
+"start_ms": 45700,
+"end_ms": 46300
+},
+{
+"text": "Stimmen,",
+"start_ms": 46300,
+"end_ms": 46900
+},
+{
+"text": "zu",
+"start_ms": 47100,
+"end_ms": 47300
+},
+{
+"text": "wenig.",
+"start_ms": 47300,
+"end_ms": 47900
+},
+{
+"text": "Zweiter",
+"start_ms": 48000,
+"end_ms": 48400
+},
+{
+"text": "Wahlgang",
+"start_ms": 48400,
+"end_ms": 49000
+},
+{
+"text": "44.",
+"start_ms": 49100,
+"end_ms": 50000
+},
+{
+"text": "Die",
+"start_ms": 50700,
+"end_ms": 50800
+},
+{
+"text": "AfD",
+"start_ms": 50800,
+"end_ms": 51200
+},
+{
+"text": "hat",
+"start_ms": 51200,
+"end_ms": 51300
+},
+{
+"text": "nur",
+"start_ms": 51300,
+"end_ms": 51500
+},
+{
+"text": "39",
+"start_ms": 51500,
+"end_ms": 52200
+},
+{
+"text": "Sitze.",
+"start_ms": 52200,
+"end_ms": 52600
+},
+{
+"text": "Mindestens",
+"start_ms": 53400,
+"end_ms": 53900
+},
+{
+"text": "fünf",
+"start_ms": 53900,
+"end_ms": 54100
+},
+{
+"text": "Stimmen",
+"start_ms": 54100,
+"end_ms": 54500
+},
+{
+"text": "kamen",
+"start_ms": 54500,
+"end_ms": 54800
+},
+{
+"text": "aus",
+"start_ms": 54800,
+"end_ms": 54900
+},
+{
+"text": "anderen",
+"start_ms": 54900,
+"end_ms": 55300
+},
+{
+"text": "Fraktionen",
+"start_ms": 55300,
+"end_ms": 56200
+},
+{
+"text": "in",
+"start_ms": 56200,
+"end_ms": 56400
+},
+{
+"text": "geheimer",
+"start_ms": 56400,
+"end_ms": 56800
+},
+{
+"text": "Wahl.",
+"start_ms": 56800,
+"end_ms": 57100
+},
+{
+"text": "Ulrich",
+"start_ms": 57800,
+"end_ms": 58100
+},
+{
+"text": "Siegmund",
+"start_ms": 58100,
+"end_ms": 58500
+},
+{
+"text": "ist",
+"start_ms": 58500,
+"end_ms": 58700
+},
+{
+"text": "Deutschlands",
+"start_ms": 58700,
+"end_ms": 59200
+},
+{
+"text": "erster",
+"start_ms": 59200,
+"end_ms": 59600
+},
+{
+"text": "AfD-Ministerpräsident.",
+"start_ms": 59600,
+"end_ms": 61000
+},
+{
+"text": "Seine",
+"start_ms": 61300,
+"end_ms": 61500
+},
+{
+"text": "Anhänger",
+"start_ms": 61500,
+"end_ms": 61900
+},
+{
+"text": "feiern",
+"start_ms": 61900,
+"end_ms": 62300
+},
+{
+"text": "einen",
+"start_ms": 62300,
+"end_ms": 62400
+},
+{
+"text": "Neuanfang.",
+"start_ms": 62400,
+"end_ms": 63200
+},
+{
+"text": "Kanzler",
+"start_ms": 63500,
+"end_ms": 63800
+},
+{
+"text": "Merz",
+"start_ms": 63800,
+"end_ms": 64100
+},
+{
+"text": "spricht",
+"start_ms": 64100,
+"end_ms": 64400
+},
+{
+"text": "von",
+"start_ms": 64400,
+"end_ms": 64500
+},
+{
+"text": "einer",
+"start_ms": 64500,
+"end_ms": 64700
+},
+{
+"text": "tiefen",
+"start_ms": 64700,
+"end_ms": 65100
+},
+{
+"text": "Zäsur",
+"start_ms": 65100,
+"end_ms": 65800
+},
+{
+"text": "und",
+"start_ms": 66000,
+"end_ms": 66200
+},
+{
+"text": "eine",
+"start_ms": 66200,
+"end_ms": 66400
+},
+{
+"text": "Frage",
+"start_ms": 66400,
+"end_ms": 66700
+},
+{
+"text": "bleibt",
+"start_ms": 66700,
+"end_ms": 67000
+},
+{
+"text": "offen.",
+"start_ms": 67000,
+"end_ms": 67600
+},
+{
+"text": "Wer",
+"start_ms": 67700,
+"end_ms": 68000
+},
+{
+"text": "hat",
+"start_ms": 68000,
+"end_ms": 68100
+},
+{
+"text": "ihn",
+"start_ms": 68100,
+"end_ms": 68300
+},
+{
+"text": "gewählt?",
+"start_ms": 68300,
+"end_ms": 68700
+}
+]
+}

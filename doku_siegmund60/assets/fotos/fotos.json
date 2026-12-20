@@ -1,0 +1,146 @@
+{
+ "infostand": {
+  "datei": "infostand_weit.jpg",
+  "modus": "full",
+  "fokus": [
+   0.6,
+   0.5
+  ],
+  "nachweis": "Roy Zuo, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:%2820260728_160942279_HDR%29_Ulrich_Siegmund_Infostand.jpg",
+  "beschreibung": "AfD-Infostand mit Ulrich Siegmund, Breiter Weg, Magdeburg, 28.07.2026",
+  "zeile": "FOTO: 28.07.2026 · MAGDEBURG"
+ },
+ "huefte": {
+  "datei": "siegmund_huefte.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.45
+  ],
+  "nachweis": "Roy Zuo, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:%282026%29_AfD_Ulrich_Siegmund_160256184.jpg",
+  "beschreibung": "Ulrich Siegmund am Infostand, Magdeburg, 28.07.2026",
+  "zeile": "FOTO: 28.07.2026 · MAGDEBURG"
+ },
+ "landtag": {
+  "datei": "landtag_domplatz.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.5
+  ],
+  "nachweis": "FalkoMD, Wikimedia Commons, CC BY-SA 2.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Landtag_Sachsen-Anhalt_in_Magdeburg.jpg",
+  "beschreibung": "Landtag von Sachsen-Anhalt am Domplatz, Magdeburg, 21.04.2013",
+  "zeile": "FOTO: LANDTAG · DOMPLATZ MAGDEBURG"
+ },
+ "gespraech": {
+  "datei": "siegmund_gespraech.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.4
+  ],
+  "nachweis": "Roy Zuo, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:%282026%29_AfD_Ulrich_Siegmund_160831044.jpg",
+  "beschreibung": "Ulrich Siegmund im Gespräch am Infostand, Magdeburg, 28.07.2026",
+  "zeile": "FOTO: 28.07.2026 · MAGDEBURG"
+ },
+ "eisleben": {
+  "datei": "eisleben.jpg",
+  "modus": "full",
+  "fokus": [
+   0.45,
+   0.5
+  ],
+  "nachweis": "Mozamaniac, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Ulrich_Siegmund_im_Wahlkampf_%28Eisleben_2026%29.jpg",
+  "beschreibung": "Ulrich Siegmund im Wahlkampf, Eisleben, 31.08.2026 – Menschen filmen mit Smartphones",
+  "zeile": "FOTO: 31.08.2026 · EISLEBEN"
+ },
+ "portrait": {
+  "datei": "siegmund_portrait.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.4
+  ],
+  "nachweis": "Roy Zuo, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:%282026%29_AfD_Ulrich_Siegmund_160856370_cropped.jpg",
+  "beschreibung": "Ulrich Siegmund, Porträt (Ausschnitt), Magdeburg, 28.07.2026",
+  "zeile": "FOTO: 28.07.2026 · MAGDEBURG"
+ },
+ "zeitz": {
+  "datei": "zeitz_buehne.jpg",
+  "modus": "full",
+  "fokus": [
+   0.86,
+   0.45
+  ],
+  "nachweis": "Dirk Bindmann, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Zeitz_AfD_Ulrich_Siegmund.jpg",
+  "beschreibung": "Ulrich Siegmund auf einer Wahlkampf-Kundgebung in Zeitz, 25.08.2026",
+  "zeile": "FOTO: 25.08.2026 · ZEITZ"
+ },
+ "fahne": {
+  "datei": "siegmund_fahne.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.5
+  ],
+  "nachweis": "Roy Zuo, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:%282026%29_AfD_Ulrich_Siegmund_161221739.jpg",
+  "beschreibung": "Ulrich Siegmund neben AfD-Fahne, Magdeburg, 28.07.2026",
+  "zeile": "FOTO: 28.07.2026 · MAGDEBURG"
+ },
+ "gegner": {
+  "datei": "demo_gegner.jpg",
+  "modus": "full",
+  "fokus": [
+   0.4,
+   0.5
+  ],
+  "nachweis": "Roy Zuo, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:120261208_Demo_Magdeburg_083701.jpg",
+  "beschreibung": "Protest gegen die Wahl, Magdeburg, 08.12.2026",
+  "zeile": "FOTO: 08.12.2026 · MAGDEBURG"
+ },
+ "anhaenger": {
+  "datei": "anhaenger.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.5
+  ],
+  "nachweis": "Roy Zuo, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:120261208_103520_AfD_supporters.jpg",
+  "beschreibung": "AfD-Anhänger vor dem Landtag („Ja, wir wollen Ulrich als MP“), 08.12.2026",
+  "zeile": "FOTO: 08.12.2026 · DOMPLATZ"
+ },
+ "fassade": {
+  "datei": "landtag_fassade.jpg",
+  "modus": "full",
+  "fokus": [
+   0.4,
+   0.5
+  ],
+  "nachweis": "Olaf Kosinsky, Wikimedia Commons, CC BY-SA 3.0 DE",
+  "quelle": "https://commons.wikimedia.org/wiki/File:2018-11-29_Plenarsaal_Landtag_Sachsen-Anhalt-1799.jpg",
+  "beschreibung": "Landtag von Sachsen-Anhalt, Fassade mit Fahnen, 29.11.2018",
+  "zeile": "FOTO: LANDTAG SACHSEN-ANHALT"
+ },
+ "stehend": {
+  "datei": "siegmund_stehend.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.4
+  ],
+  "nachweis": "Roy Zuo, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:%282026%29_AfD_Ulrich_Siegmund_160856370.jpg",
+  "beschreibung": "Ulrich Siegmund am Infostand, Magdeburg, 28.07.2026",
+  "zeile": "FOTO: 28.07.2026 · MAGDEBURG"
+ }
+}

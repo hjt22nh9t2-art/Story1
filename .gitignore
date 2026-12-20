@@ -59,3 +59,12 @@ doku_wolf/roh/stimme_gekuerzt.wav
 doku_wolf/roh/stimme.wav
 doku_wolf/roh/x264*
 doku_wolf/__pycache__/
+doku_siegmund60/roh/seg/
+doku_siegmund60/roh/stills/
+doku_siegmund60/roh/*.log
+doku_siegmund60/roh/video_stumm.mp4
+doku_siegmund60/roh/master.wav
+doku_siegmund60/roh/stimme_gekuerzt.wav
+doku_siegmund60/roh/stimme.wav
+doku_siegmund60/roh/x264*
+doku_siegmund60/__pycache__/
