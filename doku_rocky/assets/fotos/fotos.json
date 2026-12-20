@@ -1,0 +1,149 @@
+{
+ "steps": {
+  "datei": "rocky_steps_2026-07.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.55
+  ],
+  "nachweis": "Dough4872, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Philadelphia_Museum_of_Art_looking_northwest_from_bottom_of_Rocky_Steps.jpeg",
+  "beschreibung": "Rocky Steps vor dem Philadelphia Museum of Art, 23.07.2026",
+  "zeile": "FOTO: 23.07.2026 · ROCKY STEPS, PHILADELPHIA"
+ },
+ "spuren": {
+  "datei": "rocky_fussabdruecke_2023.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.5
+  ],
+  "nachweis": "Hoopstar33, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Rocky_Balboa_sneaker_imprints_at_top_of_Rocky_Steps.jpg",
+  "beschreibung": "Rocky-Fußabdrücke am oberen Ende der Rocky Steps, 10.02.2023",
+  "zeile": "FOTO: 10.02.2023 · FUSSABDRÜCKE OBEN AN DER TREPPE"
+ },
+ "rocky": {
+  "datei": "rocky_balboa_1982.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.25
+  ],
+  "nachweis": "Sports Review Wrestling Annual 1982 / gemeinfrei (ohne Copyright-Vermerk veröffentlicht)",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Rocky_vs._Thunderlips_(cropped_to_Rocky).jpg",
+  "beschreibung": "Sylvester Stallone als Rocky Balboa, Szene aus Rocky III (1982), Zeitschriftenabdruck",
+  "zeile": "FILMSZENE: ROCKY III (1982)"
+ },
+ "stallone84": {
+  "datei": "stallone_1984.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.22
+  ],
+  "nachweis": "Alan Light, Wikimedia Commons, CC BY 2.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Sylvester_Stallone_(1984).jpg",
+  "beschreibung": "Sylvester Stallone auf Hawaii, Mai 1984",
+  "zeile": "FOTO: MAI 1984"
+ },
+ "wepner": {
+  "datei": "ali_wepner_1975.jpg",
+  "modus": "card",
+  "karte_y": 560,
+  "nachweis": "Associated Press 1975 / gemeinfrei (ohne Copyright-Vermerk veröffentlicht)",
+  "quelle": "https://commons.wikimedia.org/wiki/File:1975_MUHAMMAD_ALI_Chooses_to_Defend_Title_vs_Chuck_WEPNER_AP_Wire_Photo.jpg",
+  "beschreibung": "AP-Pressefoto 1975: Chuck Wepner (links) und Muhammad Ali vor ihrem WM-Kampf",
+  "zeile": "AP-PRESSEFOTO, 1975"
+ },
+ "dreh": {
+  "datei": "museumstreppe_1970er_nara.jpg",
+  "modus": "full",
+  "fokus": [
+   0.25,
+   0.4
+  ],
+  "nachweis": "U.S. Environmental Protection Agency (NARA 552704) / gemeinfrei",
+  "quelle": "https://commons.wikimedia.org/wiki/File:ON_THE_STEPS_OF_THE_PHILADELPHIA_MUSEUM_OF_ART_-_NARA_-_552704.jpg",
+  "beschreibung": "Auf den Stufen des Philadelphia Museum of Art, September 1973 (EPA-Projekt DOCUMERICA)",
+  "zeile": "FOTO: SEPTEMBER 1973 · DIESELBE TREPPE"
+ },
+ "anzeige": {
+  "datei": "rocky_anzeige_1976.jpg",
+  "modus": "card",
+  "karte_y": 560,
+  "nachweis": "Orange County Register, 28.12.1976 / gemeinfrei (Anzeige ohne Copyright-Vermerk)",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Rocky-Ad-Orange-County-Register-Dec,28-1976-p-18.jpg",
+  "beschreibung": "Kinoanzeige für Rocky, Orange County Register, 28.12.1976",
+  "zeile": "ZEITUNGSANZEIGE, 28.12.1976"
+ },
+ "rocky3": {
+  "datei": "rocky3_thunderlips_1982.jpg",
+  "modus": "card",
+  "karte_y": 560,
+  "nachweis": "Sports Review Wrestling Annual 1982 / gemeinfrei (ohne Copyright-Vermerk veröffentlicht)",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Thunderlips_holds_Rocky_overhead.jpg",
+  "beschreibung": "Szene aus Rocky III (1982): Thunderlips (Hulk Hogan) stemmt Rocky in die Luft, Zeitschriftencover",
+  "zeile": "FILMSZENE: ROCKY III (1982)"
+ },
+ "rocky2005": {
+  "datei": "stallone_rocky_balboa_2005.jpg",
+  "modus": "full",
+  "fokus": [
+   0.42,
+   0.25
+  ],
+  "nachweis": "Lance Cpl. Ray Lewis, U.S. Marine Corps / gemeinfrei",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Stallone_Rocky_VI.JPG",
+  "beschreibung": "Stallone im Rocky-Kostüm bei Dreharbeiten zu „Rocky Balboa“, Mandalay Bay, Las Vegas, 06.12.2005",
+  "zeile": "FOTO: 06.12.2005 · DREH ZU „ROCKY BALBOA“"
+ },
+ "creed": {
+  "datei": "stallone_creed_2015.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.25
+  ],
+  "nachweis": "Patriarca12, Wikimedia Commons, CC BY 3.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Sylvester_Stallone_2015.JPG",
+  "beschreibung": "Stallone bei der Creed-Promotion am Philadelphia Museum of Art, 06.11.2015",
+  "zeile": "FOTO: 06.11.2015 · CREED-PREMIERE, PHILADELPHIA"
+ },
+ "statue": {
+  "datei": "rocky_statue_2025.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.3
+  ],
+  "nachweis": "Horcrux, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Rocky_Statue,_Philadelphia,_PA_2025-03.jpg",
+  "beschreibung": "Rocky-Statue (A. Thomas Schomberg) am Fuß der Treppe, 28.02.2025",
+  "zeile": "FOTO: 28.02.2025 · DAMALS NOCH AM FUSS DER TREPPE"
+ },
+ "requisite": {
+  "datei": "rocky_steps_2025.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.5
+  ],
+  "nachweis": "Horcrux, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Rocky_Steps_2025-03.jpg",
+  "beschreibung": "Rocky Steps, 28.02.2025",
+  "zeile": "FOTO: 28.02.2025"
+ },
+ "laeufer": {
+  "datei": "laeufer_rocky_steps_2012.jpg",
+  "modus": "full",
+  "fokus": [
+   0.45,
+   0.5
+  ],
+  "nachweis": "LittleGun, Wikimedia Commons, CC BY-SA 3.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:956_Running_the_stairs_of_Philadelphia_museum_of_fine_art.jpg",
+  "beschreibung": "Läufer auf den Rocky Steps, 11.07.2012",
+  "zeile": "FOTO: 11.07.2012"
+ }
+}

@@ -1,0 +1,831 @@
+{
+"synthesis_id": "090a23ec-973a-41cd-86ee-7f9ef8601568",
+"stimme": "Cartesia sonic-3.5 (Speko), Voice b7187e84-fe22-4344-ba4a-bc013fcb533e",
+"words": [
+{
+"text": "November",
+"start_ms": 100,
+"end_ms": 600
+},
+{
+"text": "2026.",
+"start_ms": 600,
+"end_ms": 2000
+},
+{
+"text": "Auf",
+"start_ms": 2500,
+"end_ms": 2600
+},
+{
+"text": "dieser",
+"start_ms": 2600,
+"end_ms": 2800
+},
+{
+"text": "Treppe",
+"start_ms": 2800,
+"end_ms": 3200
+},
+{
+"text": "in",
+"start_ms": 3200,
+"end_ms": 3300
+},
+{
+"text": "Philadelphia",
+"start_ms": 3300,
+"end_ms": 4000
+},
+{
+"text": "stehen",
+"start_ms": 4000,
+"end_ms": 4200
+},
+{
+"text": "570",
+"start_ms": 4200,
+"end_ms": 5200
+},
+{
+"text": "Menschen.",
+"start_ms": 5200,
+"end_ms": 5600
+},
+{
+"text": "Alle",
+"start_ms": 6100,
+"end_ms": 6300
+},
+{
+"text": "verkleidet",
+"start_ms": 6300,
+"end_ms": 6800
+},
+{
+"text": "als",
+"start_ms": 6800,
+"end_ms": 7000
+},
+{
+"text": "derselbe",
+"start_ms": 7000,
+"end_ms": 7400
+},
+{
+"text": "Mann …",
+"start_ms": 7400,
+"end_ms": 7800
+},
+{
+"text": "einen",
+"start_ms": 8100,
+"end_ms": 8300
+},
+{
+"text": "Mann,",
+"start_ms": 8300,
+"end_ms": 8700
+},
+{
+"text": "den",
+"start_ms": 8800,
+"end_ms": 8900
+},
+{
+"text": "es",
+"start_ms": 8900,
+"end_ms": 9100
+},
+{
+"text": "nie",
+"start_ms": 9100,
+"end_ms": 9300
+},
+{
+"text": "gegeben",
+"start_ms": 9300,
+"end_ms": 9700
+},
+{
+"text": "hat.",
+"start_ms": 9700,
+"end_ms": 10200
+},
+{
+"text": "Rocky",
+"start_ms": 10300,
+"end_ms": 10600
+},
+{
+"text": "Balboa.",
+"start_ms": 10600,
+"end_ms": 11200
+},
+{
+"text": "Erfunden",
+"start_ms": 11600,
+"end_ms": 12000
+},
+{
+"text": "hat",
+"start_ms": 12000,
+"end_ms": 12100
+},
+{
+"text": "ihn",
+"start_ms": 12100,
+"end_ms": 12200
+},
+{
+"text": "ein",
+"start_ms": 12200,
+"end_ms": 12300
+},
+{
+"text": "Schauspieler,",
+"start_ms": 12300,
+"end_ms": 13100
+},
+{
+"text": "der",
+"start_ms": 13200,
+"end_ms": 13300
+},
+{
+"text": "1975",
+"start_ms": 13300,
+"end_ms": 14600
+},
+{
+"text": "kaum",
+"start_ms": 14600,
+"end_ms": 14900
+},
+{
+"text": "Geld",
+"start_ms": 14900,
+"end_ms": 15100
+},
+{
+"text": "hat:",
+"start_ms": 15100,
+"end_ms": 15600
+},
+{
+"text": "Sylvester",
+"start_ms": 15600,
+"end_ms": 16100
+},
+{
+"text": "Stallone.",
+"start_ms": 16100,
+"end_ms": 16600
+},
+{
+"text": "Er",
+"start_ms": 17000,
+"end_ms": 17200
+},
+{
+"text": "sieht,",
+"start_ms": 17200,
+"end_ms": 17700
+},
+{
+"text": "wie",
+"start_ms": 17700,
+"end_ms": 17800
+},
+{
+"text": "der",
+"start_ms": 17800,
+"end_ms": 17900
+},
+{
+"text": "Außenseiter",
+"start_ms": 17900,
+"end_ms": 18500
+},
+{
+"text": "Chuck",
+"start_ms": 18500,
+"end_ms": 18700
+},
+{
+"text": "Wepner",
+"start_ms": 18700,
+"end_ms": 19000
+},
+{
+"text": "gegen",
+"start_ms": 19000,
+"end_ms": 19300
+},
+{
+"text": "Muhammad",
+"start_ms": 19300,
+"end_ms": 19700
+},
+{
+"text": "Ali",
+"start_ms": 19700,
+"end_ms": 20000
+},
+{
+"text": "fast",
+"start_ms": 20000,
+"end_ms": 20300
+},
+{
+"text": "fünfzehn",
+"start_ms": 20300,
+"end_ms": 20700
+},
+{
+"text": "Runden",
+"start_ms": 20700,
+"end_ms": 21000
+},
+{
+"text": "durchhält.",
+"start_ms": 21000,
+"end_ms": 21700
+},
+{
+"text": "Kurz",
+"start_ms": 21700,
+"end_ms": 22000
+},
+{
+"text": "darauf",
+"start_ms": 22000,
+"end_ms": 22300
+},
+{
+"text": "schreibt",
+"start_ms": 22300,
+"end_ms": 22600
+},
+{
+"text": "er",
+"start_ms": 22600,
+"end_ms": 22700
+},
+{
+"text": "ein",
+"start_ms": 22700,
+"end_ms": 22800
+},
+{
+"text": "Drehbuch.",
+"start_ms": 22800,
+"end_ms": 23300
+},
+{
+"text": "Produzenten",
+"start_ms": 23900,
+"end_ms": 24500
+},
+{
+"text": "wollen",
+"start_ms": 24500,
+"end_ms": 24700
+},
+{
+"text": "es",
+"start_ms": 24700,
+"end_ms": 24800
+},
+{
+"text": "kaufen,",
+"start_ms": 24800,
+"end_ms": 25500
+},
+{
+"text": "aber",
+"start_ms": 25600,
+"end_ms": 25800
+},
+{
+"text": "ohne",
+"start_ms": 25800,
+"end_ms": 26100
+},
+{
+"text": "ihn",
+"start_ms": 26100,
+"end_ms": 26200
+},
+{
+"text": "in",
+"start_ms": 26200,
+"end_ms": 26300
+},
+{
+"text": "der",
+"start_ms": 26300,
+"end_ms": 26400
+},
+{
+"text": "Hauptrolle.",
+"start_ms": 26400,
+"end_ms": 27000
+},
+{
+"text": "Stallone",
+"start_ms": 27600,
+"end_ms": 28000
+},
+{
+"text": "lehnt",
+"start_ms": 28000,
+"end_ms": 28300
+},
+{
+"text": "ab.",
+"start_ms": 28300,
+"end_ms": 28700
+},
+{
+"text": "Gedreht",
+"start_ms": 29000,
+"end_ms": 29500
+},
+{
+"text": "wird",
+"start_ms": 29500,
+"end_ms": 29600
+},
+{
+"text": "in",
+"start_ms": 29600,
+"end_ms": 29700
+},
+{
+"text": "achtundzwanzig",
+"start_ms": 29700,
+"end_ms": 30500
+},
+{
+"text": "Tagen,",
+"start_ms": 30500,
+"end_ms": 31100
+},
+{
+"text": "für",
+"start_ms": 31200,
+"end_ms": 31300
+},
+{
+"text": "rund",
+"start_ms": 31300,
+"end_ms": 31700
+},
+{
+"text": "eine",
+"start_ms": 31700,
+"end_ms": 31900
+},
+{
+"text": "Million",
+"start_ms": 31900,
+"end_ms": 32400
+},
+{
+"text": "Dollar.",
+"start_ms": 32400,
+"end_ms": 32800
+},
+{
+"text": "Rocky",
+"start_ms": 33200,
+"end_ms": 33500
+},
+{
+"text": "wird",
+"start_ms": 33500,
+"end_ms": 33700
+},
+{
+"text": "der",
+"start_ms": 33700,
+"end_ms": 33800
+},
+{
+"text": "erfolgreichste",
+"start_ms": 33800,
+"end_ms": 34500
+},
+{
+"text": "Film",
+"start_ms": 34500,
+"end_ms": 34700
+},
+{
+"text": "des",
+"start_ms": 34700,
+"end_ms": 34800
+},
+{
+"text": "Jahres …",
+"start_ms": 34800,
+"end_ms": 35500
+},
+{
+"text": "und",
+"start_ms": 35700,
+"end_ms": 35800
+},
+{
+"text": "gewinnt",
+"start_ms": 35800,
+"end_ms": 36000
+},
+{
+"text": "den",
+"start_ms": 36000,
+"end_ms": 36200
+},
+{
+"text": "Oscar",
+"start_ms": 36200,
+"end_ms": 36600
+},
+{
+"text": "als",
+"start_ms": 36600,
+"end_ms": 36800
+},
+{
+"text": "bester",
+"start_ms": 36800,
+"end_ms": 37100
+},
+{
+"text": "Film.",
+"start_ms": 37100,
+"end_ms": 37700
+},
+{
+"text": "Die",
+"start_ms": 37800,
+"end_ms": 37900
+},
+{
+"text": "Figur",
+"start_ms": 37900,
+"end_ms": 38300
+},
+{
+"text": "bleibt:",
+"start_ms": 38300,
+"end_ms": 38900
+},
+{
+"text": "in",
+"start_ms": 38900,
+"end_ms": 39200
+},
+{
+"text": "acht",
+"start_ms": 39200,
+"end_ms": 39500
+},
+{
+"text": "Filmen,",
+"start_ms": 39500,
+"end_ms": 40000
+},
+{
+"text": "über",
+"start_ms": 40000,
+"end_ms": 40300
+},
+{
+"text": "vier",
+"start_ms": 40300,
+"end_ms": 40600
+},
+{
+"text": "Jahrzehnte.",
+"start_ms": 40600,
+"end_ms": 41300
+},
+{
+"text": "Für",
+"start_ms": 41800,
+"end_ms": 41900
+},
+{
+"text": "Creed",
+"start_ms": 41900,
+"end_ms": 42200
+},
+{
+"text": "gewinnt",
+"start_ms": 42200,
+"end_ms": 42500
+},
+{
+"text": "Stallone",
+"start_ms": 42500,
+"end_ms": 42900
+},
+{
+"text": "den",
+"start_ms": 42900,
+"end_ms": 43100
+},
+{
+"text": "Golden",
+"start_ms": 43100,
+"end_ms": 43400
+},
+{
+"text": "Globe,",
+"start_ms": 43400,
+"end_ms": 43800
+},
+{
+"text": "mit",
+"start_ms": 43800,
+"end_ms": 43900
+},
+{
+"text": "derselben",
+"start_ms": 43900,
+"end_ms": 44400
+},
+{
+"text": "Rolle.",
+"start_ms": 44400,
+"end_ms": 44800
+},
+{
+"text": "Und",
+"start_ms": 44800,
+"end_ms": 44900
+},
+{
+"text": "die",
+"start_ms": 44900,
+"end_ms": 45000
+},
+{
+"text": "Treppe?",
+"start_ms": 45000,
+"end_ms": 45400
+},
+{
+"text": "Heißt",
+"start_ms": 46300,
+"end_ms": 46500
+},
+{
+"text": "heute",
+"start_ms": 46500,
+"end_ms": 46800
+},
+{
+"text": "Rocky",
+"start_ms": 46800,
+"end_ms": 47100
+},
+{
+"text": "Steps.",
+"start_ms": 47100,
+"end_ms": 47600
+},
+{
+"text": "Seit",
+"start_ms": 48000,
+"end_ms": 48200
+},
+{
+"text": "September",
+"start_ms": 48200,
+"end_ms": 48700
+},
+{
+"text": "steht",
+"start_ms": 48700,
+"end_ms": 49000
+},
+{
+"text": "seine",
+"start_ms": 49000,
+"end_ms": 49200
+},
+{
+"text": "Statue",
+"start_ms": 49200,
+"end_ms": 49600
+},
+{
+"text": "ganz",
+"start_ms": 49600,
+"end_ms": 49900
+},
+{
+"text": "oben.",
+"start_ms": 49900,
+"end_ms": 50300
+},
+{
+"text": "Die",
+"start_ms": 50700,
+"end_ms": 50800
+},
+{
+"text": "Stadt",
+"start_ms": 50800,
+"end_ms": 51100
+},
+{
+"text": "nannte",
+"start_ms": 51100,
+"end_ms": 51400
+},
+{
+"text": "sie",
+"start_ms": 51400,
+"end_ms": 51500
+},
+{
+"text": "einst",
+"start_ms": 51500,
+"end_ms": 51800
+},
+{
+"text": "eine",
+"start_ms": 51800,
+"end_ms": 52000
+},
+{
+"text": "Filmrequisite.",
+"start_ms": 52000,
+"end_ms": 53100
+},
+{
+"text": "Für",
+"start_ms": 53400,
+"end_ms": 53600
+},
+{
+"text": "Fans",
+"start_ms": 53600,
+"end_ms": 53900
+},
+{
+"text": "ist",
+"start_ms": 53900,
+"end_ms": 54100
+},
+{
+"text": "sie",
+"start_ms": 54100,
+"end_ms": 54200
+},
+{
+"text": "ein",
+"start_ms": 54200,
+"end_ms": 54300
+},
+{
+"text": "Denkmal",
+"start_ms": 54300,
+"end_ms": 54700
+},
+{
+"text": "für",
+"start_ms": 54700,
+"end_ms": 54900
+},
+{
+"text": "jeden,",
+"start_ms": 54900,
+"end_ms": 55400
+},
+{
+"text": "der",
+"start_ms": 55500,
+"end_ms": 55600
+},
+{
+"text": "nicht",
+"start_ms": 55600,
+"end_ms": 55800
+},
+{
+"text": "aufgibt.",
+"start_ms": 55800,
+"end_ms": 56600
+},
+{
+"text": "Rocky",
+"start_ms": 56700,
+"end_ms": 57000
+},
+{
+"text": "Balboa",
+"start_ms": 57000,
+"end_ms": 57400
+},
+{
+"text": "hat",
+"start_ms": 57400,
+"end_ms": 57600
+},
+{
+"text": "nie",
+"start_ms": 57600,
+"end_ms": 57800
+},
+{
+"text": "gelebt.",
+"start_ms": 57800,
+"end_ms": 58600
+},
+{
+"text": "Und",
+"start_ms": 58700,
+"end_ms": 58800
+},
+{
+"text": "doch",
+"start_ms": 58800,
+"end_ms": 59100
+},
+{
+"text": "rennen",
+"start_ms": 59100,
+"end_ms": 59300
+},
+{
+"text": "jeden",
+"start_ms": 59300,
+"end_ms": 59600
+},
+{
+"text": "Tag",
+"start_ms": 59600,
+"end_ms": 59800
+},
+{
+"text": "Menschen",
+"start_ms": 59800,
+"end_ms": 60200
+},
+{
+"text": "seine",
+"start_ms": 60200,
+"end_ms": 60400
+},
+{
+"text": "Treppe",
+"start_ms": 60400,
+"end_ms": 60700
+},
+{
+"text": "hinauf.",
+"start_ms": 60700,
+"end_ms": 61200
+},
+{
+"text": "Wie",
+"start_ms": 61600,
+"end_ms": 61800
+},
+{
+"text": "echt",
+"start_ms": 61800,
+"end_ms": 62100
+},
+{
+"text": "kann",
+"start_ms": 62100,
+"end_ms": 62300
+},
+{
+"text": "eine",
+"start_ms": 62300,
+"end_ms": 62400
+},
+{
+"text": "erfundene",
+"start_ms": 62400,
+"end_ms": 62900
+},
+{
+"text": "Figur",
+"start_ms": 62900,
+"end_ms": 63300
+},
+{
+"text": "werden?",
+"start_ms": 63300,
+"end_ms": 63600
+}
+]
+}

@@ -41,3 +41,12 @@ doku_littler/roh/stimme_gekuerzt.wav
 doku_littler/roh/stimme.wav
 doku_littler/roh/x264*
 doku_littler/__pycache__/
+doku_rocky/roh/seg/
+doku_rocky/roh/stills/
+doku_rocky/roh/*.log
+doku_rocky/roh/video_stumm.mp4
+doku_rocky/roh/master.wav
+doku_rocky/roh/stimme_gekuerzt.wav
+doku_rocky/roh/stimme.wav
+doku_rocky/roh/x264*
+doku_rocky/__pycache__/
