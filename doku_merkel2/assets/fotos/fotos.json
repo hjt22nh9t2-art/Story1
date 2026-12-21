@@ -1,0 +1,198 @@
+{
+ "rp_saal": {
+  "datei": "republica_2026_saal.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.5
+  ],
+  "nachweis": "Stefanie Loos / re:publica, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Re-publica_26_-_Tag_1_-_55277844181.jpg",
+  "beschreibung": "Publikum bei Angela Merkels Auftritt auf der re:publica 26, Berlin, 18.05.2026",
+  "zeile": "FOTO: 18.05.2026 · RE:PUBLICA BERLIN"
+ },
+ "rp_buehne": {
+  "datei": "republica_2026_buehne.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.4
+  ],
+  "nachweis": "Stefanie Loos / re:publica, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Re-publica_26_-_Tag_1_-_55278240455.jpg",
+  "beschreibung": "Angela Merkel auf der re:publica 26, Session „Trotz allem: Hoffnung Europa?“, 18.05.2026",
+  "zeile": "FOTO: 18.05.2026 · RE:PUBLICA BERLIN"
+ },
+ "rp_gespraech": {
+  "datei": "republica_2026_gespraech.jpg",
+  "modus": "full",
+  "fokus": [
+   0.55,
+   0.45
+  ],
+  "nachweis": "Stefanie Loos / re:publica, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Re-publica_26_-_Tag_1_-_55278069869.jpg",
+  "beschreibung": "Angela Merkel im Gespräch auf der re:publica 26, 18.05.2026",
+  "zeile": "FOTO: 18.05.2026 · RE:PUBLICA BERLIN"
+ },
+ "m2021": {
+  "datei": "merkel_2021.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.3
+  ],
+  "nachweis": "European People's Party, Wikimedia Commons, CC BY 2.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Angela_Merkel_(51614156068).jpg",
+  "beschreibung": "Angela Merkel beim EVP-Gipfel, Brüssel, 21.10.2021",
+  "zeile": "FOTO: 21.10.2021 · BRÜSSEL"
+ },
+ "m2023": {
+  "datei": "merkel_2023.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.3
+  ],
+  "nachweis": "Raimond Spekking, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Angela_Merkel_2023.jpg",
+  "beschreibung": "Angela Merkel bei der Verleihung des Staatspreises NRW, 16.05.2023",
+  "zeile": "FOTO: 16.05.2023 · DÜSSELDORF"
+ },
+ "kyiv1": {
+  "datei": "kyiv_maerz_2022.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.5
+  ],
+  "nachweis": "Ministerium des Innern der Ukraine, Wikimedia Commons, CC BY 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Residential_building_in_Podilskyi,_destroyed_by_Russian_bombing.jpg",
+  "beschreibung": "Zerstörtes Wohnhaus in Kyjiw (Podilskyj), 15.03.2022",
+  "zeile": "FOTO: 15.03.2022 · KYJIW"
+ },
+ "kyiv2": {
+  "datei": "kyiv_oktober_2022.jpg",
+  "modus": "full",
+  "fokus": [
+   0.45,
+   0.5
+  ],
+  "nachweis": "National Police of Ukraine, Wikimedia Commons, CC BY 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Kyiv_after_Russian_shelling,_2022-10-10_(001).jpg",
+  "beschreibung": "Kyjiw nach russischem Beschuss, 10.10.2022",
+  "zeile": "FOTO: 10.10.2022 · KYJIW"
+ },
+ "pipes": {
+  "datei": "nordstream2_roehren.jpg",
+  "modus": "full",
+  "fokus": [
+   0.6,
+   0.5
+  ],
+  "nachweis": "Josef Streichholz, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Mukran_Port_Nordstream2_Roehren_01.jpg",
+  "beschreibung": "Lager ungenutzter Röhren für Nord Stream 2, Hafen Mukran (Rügen), 21.03.2022",
+  "zeile": "FOTO: 21.03.2022 · MUKRAN, RÜGEN"
+ },
+ "keleti": {
+  "datei": "keleti_2015.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.5
+  ],
+  "nachweis": "Rebecca Harms, Wikimedia Commons, CC BY-SA 2.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Refugees_Budapest_Keleti_railway_station_2015-09-04.jpg",
+  "beschreibung": "Geflüchtete am Bahnhof Budapest-Keleti, 04.09.2015",
+  "zeile": "FOTO: 04.09.2015 · BUDAPEST-KELETI"
+ },
+ "merz_arena": {
+  "datei": "merz_wahlarena_2025.jpg",
+  "modus": "full",
+  "fokus": [
+   0.4,
+   0.35
+  ],
+  "nachweis": "Sandro Halank, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:2025-02-17_ARD-Wahlarena_zur_Bundestagswahl_2025_by_Sandro_Halank–046.jpg",
+  "beschreibung": "Friedrich Merz in der ARD-Wahlarena, 17.02.2025",
+  "zeile": "FOTO: 17.02.2025 · ARD-WAHLARENA"
+ },
+ "merz_abend": {
+  "datei": "merz_wahlabend_2025.jpg",
+  "modus": "full",
+  "fokus": [
+   0.55,
+   0.35
+  ],
+  "nachweis": "Sandro Halank, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:2025-02-23_Bundestagswahl_–_Wahlabend_CDU_by_Sandro_Halank–026.jpg",
+  "beschreibung": "Friedrich Merz am Wahlabend, Konrad-Adenauer-Haus, 23.02.2025",
+  "zeile": "FOTO: 23.02.2025 · WAHLABEND CDU"
+ },
+ "m2019": {
+  "datei": "merkel_2019.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.28
+  ],
+  "jahr": 2019,
+  "nachweis": "Raimond Spekking, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Angela_Merkel_2019_cropped.jpg",
+  "beschreibung": "Bundeskanzlerin Merkel beim Besuch im Kölner Rathaus, 14.06.2019",
+  "zeile": "FOTO: 14.06.2019 · KÖLN"
+ },
+ "putin": {
+  "datei": "putin_merkel_2018.jpg",
+  "modus": "full",
+  "karte_y": 1415,
+  "jahr": 2018,
+  "nachweis": "Kremlin.ru, Wikimedia Commons, CC BY 4.0",
+  "zeile": "FOTO: 18.08.2018 · MIT PUTIN IN MESEBERG",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_and_Angela_Merkel_in_Meseberg,_Germany_August_2018.jpg",
+  "beschreibung": "Gespräche Putin–Merkel auf Schloss Meseberg, 18.08.2018",
+  "fokus": [
+   0.5,
+   0.45
+  ]
+ },
+ "westbalkan": {
+  "datei": "merkel_2015.jpg",
+  "modus": "full",
+  "fokus": [
+   0.38,
+   0.72
+  ],
+  "jahr": 2015,
+  "nachweis": "Andy Wenzel/BKA, BMEIA (Flickr), CC BY 2.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Westbalkankonferenz_Wien_2015_(20303009083).jpg",
+  "beschreibung": "Westbalkan-Konferenz zur Flüchtlingssituation, Wien, 27.08.2015 (vier Tage vor „Wir schaffen das“)",
+  "zeile": "FOTO: 27.08.2015 · WIEN"
+ },
+ "siegmund": {
+  "datei": "siegmund_2026.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.4
+  ],
+  "nachweis": "Roy Zuo, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:%282026%29_AfD_Ulrich_Siegmund_160856370_cropped.jpg",
+  "beschreibung": "Ulrich Siegmund, Porträt (Ausschnitt), Magdeburg, 28.07.2026",
+  "zeile": "FOTO: 28.07.2026 · MAGDEBURG"
+ },
+ "landtag": {
+  "datei": "landtag_magdeburg.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.5
+  ],
+  "nachweis": "FalkoMD, Wikimedia Commons, CC BY-SA 2.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Landtag_Sachsen-Anhalt_in_Magdeburg.jpg",
+  "beschreibung": "Landtag von Sachsen-Anhalt am Domplatz, Magdeburg, 21.04.2013",
+  "zeile": "FOTO: LANDTAG SACHSEN-ANHALT, MAGDEBURG"
+ }
+}

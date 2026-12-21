@@ -95,3 +95,12 @@ doku_belfort/roh/stimme_gekuerzt.wav
 doku_belfort/roh/stimme.wav
 doku_belfort/roh/x264*
 doku_belfort/__pycache__/
+doku_merkel2/roh/seg/
+doku_merkel2/roh/stills/
+doku_merkel2/roh/*.log
+doku_merkel2/roh/video_stumm.mp4
+doku_merkel2/roh/master.wav
+doku_merkel2/roh/stimme_gekuerzt.wav
+doku_merkel2/roh/stimme.wav
+doku_merkel2/roh/x264*
+doku_merkel2/__pycache__/
