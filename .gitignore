@@ -86,3 +86,12 @@ doku_krah/roh/stimme_gekuerzt.wav
 doku_krah/roh/stimme.wav
 doku_krah/roh/x264*
 doku_krah/__pycache__/
+doku_belfort/roh/seg/
+doku_belfort/roh/stills/
+doku_belfort/roh/*.log
+doku_belfort/roh/video_stumm.mp4
+doku_belfort/roh/master.wav
+doku_belfort/roh/stimme_gekuerzt.wav
+doku_belfort/roh/stimme.wav
+doku_belfort/roh/x264*
+doku_belfort/__pycache__/

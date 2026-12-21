@@ -1,0 +1,194 @@
+{
+ "marquee": {
+  "datei": "kino_2014.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.3
+  ],
+  "nachweis": "Daniel Case, Wikimedia Commons, CC BY-SA 3.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:January_2014_movie_marquee.jpg",
+  "beschreibung": "Kinoanzeige mit „Wolf Wall St“, Newburgh (New York), 21.01.2014",
+  "zeile": "FOTO: 21.01.2014 · KINO IN NEWBURGH, NY"
+ },
+ "nyse_flag": {
+  "datei": "nyse_2015.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.45
+  ],
+  "nachweis": "Jeffrey Zeldman, Wikimedia Commons, CC BY 2.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Facade_2015.jpg",
+  "beschreibung": "New York Stock Exchange, 15.11.2015",
+  "zeile": "FOTO: 2015 · NEW YORK STOCK EXCHANGE"
+ },
+ "b2017": {
+  "datei": "belfort_2017.png",
+  "modus": "full",
+  "fokus": [
+   0.55,
+   0.35
+  ],
+  "nachweis": "Tai Lopez, Wikimedia Commons, CC BY 3.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:JordanBelfort2017.png",
+  "beschreibung": "Jordan Belfort im Interview mit Tai Lopez, 22.11.2017 (Standbild aus YouTube-Video)",
+  "zeile": "FOTO: 22.11.2017 · INTERVIEW"
+ },
+ "wallst": {
+  "datei": "wallstreet_schild.jpg",
+  "modus": "full",
+  "fokus": [
+   0.85,
+   0.35
+  ],
+  "nachweis": "Carlos Delgado, Wikimedia Commons, CC BY-SA 3.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Wall_Street_-_New_York_Stock_Exchange.jpg",
+  "beschreibung": "Straßenschild Wall Street vor der NYSE, 25.07.2012",
+  "zeile": "FOTO: 2012 · WALL STREET"
+ },
+ "bronx": {
+  "datei": "bronx.jpg",
+  "modus": "full",
+  "fokus": [
+   0.6,
+   0.5
+  ],
+  "nachweis": "MMZach, Wikimedia Commons, CC BY-SA 3.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Grand_Concourse_2007-11.jpg",
+  "beschreibung": "Grand Concourse, Bronx, 01.11.2007",
+  "zeile": "FOTO: 2007 · BRONX, NEW YORK"
+ },
+ "lake": {
+  "datei": "lake_success.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.5
+  ],
+  "nachweis": "LINYperson615, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Lake_Success_Village_Welcome_Sign,_Westminster_Road,_Great_Neck,_Long_Island,_New_York.jpg",
+  "beschreibung": "Ortsschild Lake Success, Long Island, 04.06.2021",
+  "zeile": "FOTO: 2021 · LAKE SUCCESS, LONG ISLAND"
+ },
+ "genf": {
+  "datei": "genf.jpg",
+  "modus": "full",
+  "fokus": [
+   0.6,
+   0.5
+  ],
+  "nachweis": "Rama, Wikimedia Commons, CC BY-SA 3.0 FR",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Geneva-IMG_8395.JPG",
+  "beschreibung": "Hafen von Genf bei Nacht, 12.06.2017",
+  "zeile": "FOTO: 2017 · GENF, SCHWEIZ"
+ },
+ "nyse2012": {
+  "datei": "nyse_2012.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.4
+  ],
+  "nachweis": "Dietmar Rabich, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:New_York_City_(New_York,_USA),_Wall_Street_--_2012_--_6614.jpg",
+  "beschreibung": "New York Stock Exchange, 30.07.2012",
+  "zeile": "FOTO: 2012 · NEW YORK STOCK EXCHANGE"
+ },
+ "gericht": {
+  "datei": "gericht_brooklyn.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.4
+  ],
+  "nachweis": "Beyond My Ken, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Federal_Courthouse_Brooklyn.jpg",
+  "beschreibung": "Theodore Roosevelt Federal Courthouse, Brooklyn, 03.03.2013",
+  "zeile": "FOTO: 2013 · BUNDESGERICHT BROOKLYN"
+ },
+ "taft": {
+  "datei": "taft.jpg",
+  "modus": "full",
+  "fokus": [
+   0.45,
+   0.5
+  ],
+  "nachweis": "brewbooks, Wikimedia Commons, CC BY-SA 2.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Taft_Correctional_Institution_(3601002428).jpg",
+  "beschreibung": "Taft Correctional Institution aus der Luft, 22.05.2009",
+  "zeile": "FOTO: 2009 · GEFÄNGNIS TAFT, KALIFORNIEN"
+ },
+ "b2010": {
+  "datei": "belfort_2010.jpg",
+  "modus": "full",
+  "fokus": [
+   0.45,
+   0.35
+  ],
+  "nachweis": "Ralph Zuranski, Wikimedia Commons, CC BY 2.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Jordan_Belfort_-_May_30,_2010.jpg",
+  "beschreibung": "Jordan Belfort, 30.05.2010",
+  "zeile": "FOTO: 30.05.2010"
+ },
+ "scorsese": {
+  "datei": "scorsese_2013.jpg",
+  "modus": "full",
+  "fokus": [
+   0.45,
+   0.35
+  ],
+  "nachweis": "Georges Biard, Wikimedia Commons, CC BY-SA 3.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Martin_Scorsese_avp_2013.jpg",
+  "beschreibung": "Martin Scorsese bei der Frankreich-Premiere von „The Wolf of Wall Street“, Paris, 09.12.2013",
+  "zeile": "FOTO: 09.12.2013 · PREMIERE PARIS"
+ },
+ "dicaprio": {
+  "datei": "dicaprio_paris_2013.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.3
+  ],
+  "nachweis": "Georges Biard, Wikimedia Commons, CC BY-SA 3.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Leonardo_DiCaprio_avp_2013_2.jpg",
+  "beschreibung": "Leonardo DiCaprio bei der Frankreich-Premiere von „The Wolf of Wall Street“, Paris, 09.12.2013",
+  "zeile": "FOTO: 09.12.2013 · PREMIERE PARIS"
+ },
+ "dicaprio2": {
+  "datei": "dicaprio_london_2014.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.35
+  ],
+  "nachweis": "Christopher William Adach, Wikimedia Commons, CC BY-SA 2.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Leonardo_DiCaprio_2014.jpg",
+  "beschreibung": "Leonardo DiCaprio bei der Premiere von „The Wolf of Wall Street“, Leicester Square, London, 09.01.2014",
+  "zeile": "FOTO: 09.01.2014 · PREMIERE LONDON"
+ },
+ "kl": {
+  "datei": "kuala_lumpur.jpg",
+  "modus": "full",
+  "fokus": [
+   0.6,
+   0.45
+  ],
+  "nachweis": "Elizabeth Xiong, Wikimedia Commons, CC BY 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_skyline_and_Petronas_Twin_Towers_night_view_from_Kampung_Baru.jpg_02.jpg",
+  "beschreibung": "Skyline von Kuala Lumpur bei Nacht, 12.01.2026",
+  "zeile": "FOTO: 2026 · KUALA LUMPUR, MALAYSIA"
+ },
+ "doj": {
+  "datei": "justizministerium.jpg",
+  "modus": "full",
+  "fokus": [
+   0.45,
+   0.5
+  ],
+  "nachweis": "Gunnar Klack, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg",
+  "beschreibung": "US-Justizministerium (Robert F. Kennedy Building), Washington, 04.04.2014",
+  "zeile": "FOTO: 2014 · US-JUSTIZMINISTERIUM"
+ }
+}

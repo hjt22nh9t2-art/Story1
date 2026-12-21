@@ -1,0 +1,776 @@
+{
+"synthesis_id": "35b737f3-efe8-4b7c-a0d5-ce0c5e71b5d4",
+"stimme": "Cartesia sonic-3.5 (Speko), Voice b7187e84-fe22-4344-ba4a-bc013fcb533e",
+"words": [
+{
+"text": "Ein",
+"start_ms": 100,
+"end_ms": 200
+},
+{
+"text": "Film",
+"start_ms": 200,
+"end_ms": 600
+},
+{
+"text": "machte",
+"start_ms": 600,
+"end_ms": 900
+},
+{
+"text": "ihn",
+"start_ms": 900,
+"end_ms": 1100
+},
+{
+"text": "weltberühmt.",
+"start_ms": 1100,
+"end_ms": 2200
+},
+{
+"text": "Seine",
+"start_ms": 2200,
+"end_ms": 2400
+},
+{
+"text": "Opfer",
+"start_ms": 2400,
+"end_ms": 2700
+},
+{
+"text": "bekamen",
+"start_ms": 2700,
+"end_ms": 3100
+},
+{
+"text": "nur",
+"start_ms": 3100,
+"end_ms": 3200
+},
+{
+"text": "einen",
+"start_ms": 3200,
+"end_ms": 3500
+},
+{
+"text": "Bruchteil",
+"start_ms": 3500,
+"end_ms": 4000
+},
+{
+"text": "zurück.",
+"start_ms": 4000,
+"end_ms": 4800
+},
+{
+"text": "Jordan",
+"start_ms": 4800,
+"end_ms": 5200
+},
+{
+"text": "Belfort,",
+"start_ms": 5200,
+"end_ms": 6000
+},
+{
+"text": "der",
+"start_ms": 6000,
+"end_ms": 6200
+},
+{
+"text": "echte",
+"start_ms": 6200,
+"end_ms": 6500
+},
+{
+"text": "Wolf",
+"start_ms": 6500,
+"end_ms": 6800
+},
+{
+"text": "of",
+"start_ms": 6800,
+"end_ms": 7000
+},
+{
+"text": "Wall",
+"start_ms": 7000,
+"end_ms": 7400
+},
+{
+"text": "Street.",
+"start_ms": 7400,
+"end_ms": 7900
+},
+{
+"text": "Geboren",
+"start_ms": 8000,
+"end_ms": 8500
+},
+{
+"text": "in",
+"start_ms": 8500,
+"end_ms": 8600
+},
+{
+"text": "der",
+"start_ms": 8600,
+"end_ms": 8700
+},
+{
+"text": "Bronx,",
+"start_ms": 8700,
+"end_ms": 9400
+},
+{
+"text": "mit",
+"start_ms": 9400,
+"end_ms": 9600
+},
+{
+"text": "25",
+"start_ms": 9600,
+"end_ms": 10400
+},
+{
+"text": "pleite.",
+"start_ms": 10400,
+"end_ms": 11100
+},
+{
+"text": "1989",
+"start_ms": 11200,
+"end_ms": 12700
+},
+{
+"text": "gründet",
+"start_ms": 12700,
+"end_ms": 13100
+},
+{
+"text": "er",
+"start_ms": 13100,
+"end_ms": 13200
+},
+{
+"text": "Stratton",
+"start_ms": 13200,
+"end_ms": 13600
+},
+{
+"text": "Oakmont",
+"start_ms": 13600,
+"end_ms": 14200
+},
+{
+"text": "auf",
+"start_ms": 14200,
+"end_ms": 14400
+},
+{
+"text": "Long",
+"start_ms": 14400,
+"end_ms": 14700
+},
+{
+"text": "Island.",
+"start_ms": 14700,
+"end_ms": 15400
+},
+{
+"text": "Hunderte",
+"start_ms": 15400,
+"end_ms": 15900
+},
+{
+"text": "junge",
+"start_ms": 15900,
+"end_ms": 16100
+},
+{
+"text": "Broker",
+"start_ms": 16100,
+"end_ms": 16500
+},
+{
+"text": "telefonieren.",
+"start_ms": 16500,
+"end_ms": 17400
+},
+{
+"text": "Sie",
+"start_ms": 17500,
+"end_ms": 17600
+},
+{
+"text": "drücken",
+"start_ms": 17600,
+"end_ms": 17900
+},
+{
+"text": "Anlegern",
+"start_ms": 17900,
+"end_ms": 18400
+},
+{
+"text": "Billigaktien",
+"start_ms": 18400,
+"end_ms": 19100
+},
+{
+"text": "auf,",
+"start_ms": 19100,
+"end_ms": 19600
+},
+{
+"text": "treiben",
+"start_ms": 19600,
+"end_ms": 19900
+},
+{
+"text": "die",
+"start_ms": 19900,
+"end_ms": 20000
+},
+{
+"text": "Kurse",
+"start_ms": 20000,
+"end_ms": 20300
+},
+{
+"text": "hoch",
+"start_ms": 20300,
+"end_ms": 20700
+},
+{
+"text": "und",
+"start_ms": 20700,
+"end_ms": 20800
+},
+{
+"text": "verkaufen",
+"start_ms": 20800,
+"end_ms": 21200
+},
+{
+"text": "dann",
+"start_ms": 21200,
+"end_ms": 21400
+},
+{
+"text": "selbst.",
+"start_ms": 21400,
+"end_ms": 22100
+},
+{
+"text": "Millionen",
+"start_ms": 22200,
+"end_ms": 22700
+},
+{
+"text": "landen",
+"start_ms": 22700,
+"end_ms": 23000
+},
+{
+"text": "in",
+"start_ms": 23000,
+"end_ms": 23100
+},
+{
+"text": "der",
+"start_ms": 23100,
+"end_ms": 23200
+},
+{
+"text": "Schweiz.",
+"start_ms": 23200,
+"end_ms": 24000
+},
+{
+"text": "Über",
+"start_ms": 24100,
+"end_ms": 24300
+},
+{
+"text": "1500",
+"start_ms": 24300,
+"end_ms": 25000
+},
+{
+"text": "Anleger",
+"start_ms": 25000,
+"end_ms": 25500
+},
+{
+"text": "verlieren",
+"start_ms": 25500,
+"end_ms": 25900
+},
+{
+"text": "rund",
+"start_ms": 25900,
+"end_ms": 26100
+},
+{
+"text": "200",
+"start_ms": 26100,
+"end_ms": 26600
+},
+{
+"text": "Millionen",
+"start_ms": 26600,
+"end_ms": 27000
+},
+{
+"text": "Dollar.",
+"start_ms": 27000,
+"end_ms": 27600
+},
+{
+"text": "1999",
+"start_ms": 27700,
+"end_ms": 29200
+},
+{
+"text": "bekennt",
+"start_ms": 29200,
+"end_ms": 29500
+},
+{
+"text": "er",
+"start_ms": 29500,
+"end_ms": 29600
+},
+{
+"text": "sich",
+"start_ms": 29600,
+"end_ms": 29800
+},
+{
+"text": "schuldig.",
+"start_ms": 29800,
+"end_ms": 30600
+},
+{
+"text": "Er",
+"start_ms": 30600,
+"end_ms": 30700
+},
+{
+"text": "hilft",
+"start_ms": 30700,
+"end_ms": 31000
+},
+{
+"text": "dem",
+"start_ms": 31000,
+"end_ms": 31100
+},
+{
+"text": "FBI",
+"start_ms": 31100,
+"end_ms": 31700
+},
+{
+"text": "und",
+"start_ms": 31700,
+"end_ms": 31900
+},
+{
+"text": "sitzt",
+"start_ms": 31900,
+"end_ms": 32100
+},
+{
+"text": "nur",
+"start_ms": 32100,
+"end_ms": 32300
+},
+{
+"text": "22",
+"start_ms": 32300,
+"end_ms": 33000
+},
+{
+"text": "Monate.",
+"start_ms": 33000,
+"end_ms": 33500
+},
+{
+"text": "Das",
+"start_ms": 34100,
+"end_ms": 34200
+},
+{
+"text": "Gericht",
+"start_ms": 34200,
+"end_ms": 34600
+},
+{
+"text": "verlangt",
+"start_ms": 34600,
+"end_ms": 35000
+},
+{
+"text": "110",
+"start_ms": 35000,
+"end_ms": 35600
+},
+{
+"text": "Millionen",
+"start_ms": 35600,
+"end_ms": 36000
+},
+{
+"text": "Dollar",
+"start_ms": 36000,
+"end_ms": 36300
+},
+{
+"text": "Entschädigung.",
+"start_ms": 36300,
+"end_ms": 37200
+},
+{
+"text": "Bei",
+"start_ms": 37300,
+"end_ms": 37400
+},
+{
+"text": "den",
+"start_ms": 37400,
+"end_ms": 37600
+},
+{
+"text": "Opfern",
+"start_ms": 37600,
+"end_ms": 37900
+},
+{
+"text": "kommt",
+"start_ms": 37900,
+"end_ms": 38100
+},
+{
+"text": "nach",
+"start_ms": 38100,
+"end_ms": 38300
+},
+{
+"text": "Schätzungen",
+"start_ms": 38300,
+"end_ms": 38700
+},
+{
+"text": "nur",
+"start_ms": 38700,
+"end_ms": 38900
+},
+{
+"text": "rund",
+"start_ms": 38900,
+"end_ms": 39100
+},
+{
+"text": "ein",
+"start_ms": 39100,
+"end_ms": 39200
+},
+{
+"text": "Achtel",
+"start_ms": 39200,
+"end_ms": 39600
+},
+{
+"text": "an.",
+"start_ms": 39600,
+"end_ms": 40000
+},
+{
+"text": "Belfort",
+"start_ms": 40000,
+"end_ms": 40400
+},
+{
+"text": "schreibt",
+"start_ms": 40400,
+"end_ms": 40700
+},
+{
+"text": "ein",
+"start_ms": 40700,
+"end_ms": 40800
+},
+{
+"text": "Buch.",
+"start_ms": 40800,
+"end_ms": 41300
+},
+{
+"text": "Martin",
+"start_ms": 41400,
+"end_ms": 41800
+},
+{
+"text": "Scorsese",
+"start_ms": 41800,
+"end_ms": 42300
+},
+{
+"text": "verfilmt",
+"start_ms": 42300,
+"end_ms": 42800
+},
+{
+"text": "es,",
+"start_ms": 42800,
+"end_ms": 43200
+},
+{
+"text": "Leonardo",
+"start_ms": 43200,
+"end_ms": 43700
+},
+{
+"text": "DiCaprio",
+"start_ms": 43700,
+"end_ms": 44300
+},
+{
+"text": "spielt",
+"start_ms": 44300,
+"end_ms": 44700
+},
+{
+"text": "ihn.",
+"start_ms": 44700,
+"end_ms": 45100
+},
+{
+"text": "Die",
+"start_ms": 45200,
+"end_ms": 45400
+},
+{
+"text": "Pointe:",
+"start_ms": 45400,
+"end_ms": 46200
+},
+{
+"text": "laut",
+"start_ms": 46300,
+"end_ms": 46600
+},
+{
+"text": "US-Justiz",
+"start_ms": 46600,
+"end_ms": 47500
+},
+{
+"text": "wurde",
+"start_ms": 47500,
+"end_ms": 47700
+},
+{
+"text": "der",
+"start_ms": 47700,
+"end_ms": 47900
+},
+{
+"text": "Film",
+"start_ms": 47900,
+"end_ms": 48100
+},
+{
+"text": "mit",
+"start_ms": 48100,
+"end_ms": 48300
+},
+{
+"text": "veruntreutem",
+"start_ms": 48300,
+"end_ms": 49000
+},
+{
+"text": "Geld",
+"start_ms": 49000,
+"end_ms": 49200
+},
+{
+"text": "aus",
+"start_ms": 49200,
+"end_ms": 49400
+},
+{
+"text": "Malaysia",
+"start_ms": 49400,
+"end_ms": 49900
+},
+{
+"text": "bezahlt.",
+"start_ms": 49900,
+"end_ms": 50700
+},
+{
+"text": "Die",
+"start_ms": 50700,
+"end_ms": 50900
+},
+{
+"text": "Firma",
+"start_ms": 50900,
+"end_ms": 51200
+},
+{
+"text": "zahlt",
+"start_ms": 51200,
+"end_ms": 51500
+},
+{
+"text": "60",
+"start_ms": 51500,
+"end_ms": 52000
+},
+{
+"text": "Millionen",
+"start_ms": 52000,
+"end_ms": 52700
+},
+{
+"text": "ohne",
+"start_ms": 52700,
+"end_ms": 53000
+},
+{
+"text": "Schuldeingeständnis.",
+"start_ms": 53000,
+"end_ms": 54400
+},
+{
+"text": "Heute",
+"start_ms": 54400,
+"end_ms": 54700
+},
+{
+"text": "verkauft",
+"start_ms": 54700,
+"end_ms": 55200
+},
+{
+"text": "Belfort",
+"start_ms": 55200,
+"end_ms": 55600
+},
+{
+"text": "Verkaufstrainings.",
+"start_ms": 55600,
+"end_ms": 56800
+},
+{
+"text": "Seit",
+"start_ms": 56800,
+"end_ms": 57000
+},
+{
+"text": "April",
+"start_ms": 57000,
+"end_ms": 57400
+},
+{
+"text": "muss",
+"start_ms": 57400,
+"end_ms": 57600
+},
+{
+"text": "er",
+"start_ms": 57600,
+"end_ms": 57700
+},
+{
+"text": "nichts",
+"start_ms": 57700,
+"end_ms": 58000
+},
+{
+"text": "mehr",
+"start_ms": 58000,
+"end_ms": 58200
+},
+{
+"text": "zahlen.",
+"start_ms": 58200,
+"end_ms": 58900
+},
+{
+"text": "Für",
+"start_ms": 58900,
+"end_ms": 59100
+},
+{
+"text": "Fans",
+"start_ms": 59100,
+"end_ms": 59500
+},
+{
+"text": "ein",
+"start_ms": 59500,
+"end_ms": 59700
+},
+{
+"text": "Comeback.",
+"start_ms": 59700,
+"end_ms": 60500
+},
+{
+"text": "Für",
+"start_ms": 60600,
+"end_ms": 60700
+},
+{
+"text": "Kritiker",
+"start_ms": 60700,
+"end_ms": 61200
+},
+{
+"text": "ein",
+"start_ms": 61200,
+"end_ms": 61400
+},
+{
+"text": "Hohn.",
+"start_ms": 61400,
+"end_ms": 62000
+},
+{
+"text": "Geläutert",
+"start_ms": 62000,
+"end_ms": 62600
+},
+{
+"text": "oder",
+"start_ms": 62600,
+"end_ms": 62800
+},
+{
+"text": "verkauft",
+"start_ms": 62800,
+"end_ms": 63200
+},
+{
+"text": "er",
+"start_ms": 63200,
+"end_ms": 63300
+},
+{
+"text": "nur",
+"start_ms": 63300,
+"end_ms": 63400
+},
+{
+"text": "weiter?",
+"start_ms": 63400,
+"end_ms": 63800
+}
+]
+}
