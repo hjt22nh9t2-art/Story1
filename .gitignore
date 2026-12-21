@@ -77,3 +77,12 @@ doku_weidel/roh/stimme_gekuerzt.wav
 doku_weidel/roh/stimme.wav
 doku_weidel/roh/x264*
 doku_weidel/__pycache__/
+doku_krah/roh/seg/
+doku_krah/roh/stills/
+doku_krah/roh/*.log
+doku_krah/roh/video_stumm.mp4
+doku_krah/roh/master.wav
+doku_krah/roh/stimme_gekuerzt.wav
+doku_krah/roh/stimme.wav
+doku_krah/roh/x264*
+doku_krah/__pycache__/

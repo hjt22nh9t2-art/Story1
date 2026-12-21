@@ -1,0 +1,776 @@
+{
+"synthesis_id": "9f246e15-a01c-45ad-8e45-09311fae68c7",
+"stimme": "Cartesia sonic-3.5 (Speko), Voice b7187e84-fe22-4344-ba4a-bc013fcb533e",
+"words": [
+{
+"text": "Er",
+"start_ms": 100,
+"end_ms": 200
+},
+{
+"text": "sollte",
+"start_ms": 200,
+"end_ms": 500
+},
+{
+"text": "die",
+"start_ms": 500,
+"end_ms": 700
+},
+{
+"text": "AfD",
+"start_ms": 700,
+"end_ms": 1000
+},
+{
+"text": "nach",
+"start_ms": 1000,
+"end_ms": 1100
+},
+{
+"text": "Europa",
+"start_ms": 1100,
+"end_ms": 1600
+},
+{
+"text": "führen.",
+"start_ms": 1600,
+"end_ms": 2000
+},
+{
+"text": "Dann",
+"start_ms": 2600,
+"end_ms": 2800
+},
+{
+"text": "kam",
+"start_ms": 2800,
+"end_ms": 3000
+},
+{
+"text": "ein",
+"start_ms": 3000,
+"end_ms": 3200
+},
+{
+"text": "einziges",
+"start_ms": 3200,
+"end_ms": 3700
+},
+{
+"text": "Interview.",
+"start_ms": 3700,
+"end_ms": 4300
+},
+{
+"text": "Maximilian",
+"start_ms": 4800,
+"end_ms": 5400
+},
+{
+"text": "Krah.",
+"start_ms": 5400,
+"end_ms": 5800
+},
+{
+"text": "Seit",
+"start_ms": 6500,
+"end_ms": 6600
+},
+{
+"text": "2019",
+"start_ms": 6600,
+"end_ms": 7600
+},
+{
+"text": "im",
+"start_ms": 7600,
+"end_ms": 7800
+},
+{
+"text": "Europaparlament.",
+"start_ms": 7800,
+"end_ms": 8700
+},
+{
+"text": "Mai",
+"start_ms": 9200,
+"end_ms": 9500
+},
+{
+"text": "2024.",
+"start_ms": 9500,
+"end_ms": 10900
+},
+{
+"text": "Der",
+"start_ms": 11400,
+"end_ms": 11500
+},
+{
+"text": "Spitzenkandidat",
+"start_ms": 11500,
+"end_ms": 12300
+},
+{
+"text": "sagt",
+"start_ms": 12300,
+"end_ms": 12600
+},
+{
+"text": "einer",
+"start_ms": 12600,
+"end_ms": 12800
+},
+{
+"text": "italienischen",
+"start_ms": 12800,
+"end_ms": 13400
+},
+{
+"text": "Zeitung:",
+"start_ms": 13400,
+"end_ms": 14000
+},
+{
+"text": "nicht",
+"start_ms": 14400,
+"end_ms": 14600
+},
+{
+"text": "jeder",
+"start_ms": 14600,
+"end_ms": 15000
+},
+{
+"text": "SS-Mann",
+"start_ms": 15000,
+"end_ms": 15600
+},
+{
+"text": "sei",
+"start_ms": 15600,
+"end_ms": 15800
+},
+{
+"text": "automatisch",
+"start_ms": 15800,
+"end_ms": 16400
+},
+{
+"text": "ein",
+"start_ms": 16400,
+"end_ms": 16600
+},
+{
+"text": "Verbrecher",
+"start_ms": 16600,
+"end_ms": 17000
+},
+{
+"text": "gewesen.",
+"start_ms": 17000,
+"end_ms": 17500
+},
+{
+"text": "Die",
+"start_ms": 18000,
+"end_ms": 18000
+},
+{
+"text": "Parteispitze",
+"start_ms": 18000,
+"end_ms": 18700
+},
+{
+"text": "stoppt",
+"start_ms": 18700,
+"end_ms": 19000
+},
+{
+"text": "seine",
+"start_ms": 19000,
+"end_ms": 19300
+},
+{
+"text": "Auftritte.",
+"start_ms": 19300,
+"end_ms": 19900
+},
+{
+"text": "Die",
+"start_ms": 20300,
+"end_ms": 20400
+},
+{
+"text": "Rechtsaußen-Fraktion",
+"start_ms": 20400,
+"end_ms": 21400
+},
+{
+"text": "in",
+"start_ms": 21400,
+"end_ms": 21500
+},
+{
+"text": "Brüssel",
+"start_ms": 21500,
+"end_ms": 21900
+},
+{
+"text": "wirft",
+"start_ms": 21900,
+"end_ms": 22100
+},
+{
+"text": "die",
+"start_ms": 22100,
+"end_ms": 22200
+},
+{
+"text": "AfD",
+"start_ms": 22200,
+"end_ms": 22600
+},
+{
+"text": "hinaus.",
+"start_ms": 22600,
+"end_ms": 23200
+},
+{
+"text": "Dazu",
+"start_ms": 23600,
+"end_ms": 23900
+},
+{
+"text": "der",
+"start_ms": 23900,
+"end_ms": 24100
+},
+{
+"text": "Fall",
+"start_ms": 24100,
+"end_ms": 24400
+},
+{
+"text": "Jian",
+"start_ms": 24400,
+"end_ms": 24650
+},
+{
+"text": "G.:",
+"start_ms": 24650,
+"end_ms": 25000
+},
+{
+"text": "Krahs",
+"start_ms": 25050,
+"end_ms": 25300
+},
+{
+"text": "Mitarbeiter",
+"start_ms": 25300,
+"end_ms": 26000
+},
+{
+"text": "spionierte",
+"start_ms": 26000,
+"end_ms": 26600
+},
+{
+"text": "für",
+"start_ms": 26600,
+"end_ms": 26700
+},
+{
+"text": "China.",
+"start_ms": 26700,
+"end_ms": 27200
+},
+{
+"text": "Das",
+"start_ms": 27700,
+"end_ms": 27900
+},
+{
+"text": "Oberlandesgericht",
+"start_ms": 27900,
+"end_ms": 28700
+},
+{
+"text": "Dresden",
+"start_ms": 28700,
+"end_ms": 29100
+},
+{
+"text": "verurteilt",
+"start_ms": 29100,
+"end_ms": 29600
+},
+{
+"text": "ihn",
+"start_ms": 29600,
+"end_ms": 29700
+},
+{
+"text": "zu",
+"start_ms": 29700,
+"end_ms": 29900
+},
+{
+"text": "vier",
+"start_ms": 29900,
+"end_ms": 30100
+},
+{
+"text": "Jahren",
+"start_ms": 30100,
+"end_ms": 30500
+},
+{
+"text": "und",
+"start_ms": 30500,
+"end_ms": 30600
+},
+{
+"text": "neun",
+"start_ms": 30600,
+"end_ms": 30800
+},
+{
+"text": "Monaten,",
+"start_ms": 30800,
+"end_ms": 31500
+},
+{
+"text": "inzwischen",
+"start_ms": 31600,
+"end_ms": 31900
+},
+{
+"text": "rechtskräftig.",
+"start_ms": 31900,
+"end_ms": 32700
+},
+{
+"text": "Krah",
+"start_ms": 33300,
+"end_ms": 33500
+},
+{
+"text": "sagt,",
+"start_ms": 33500,
+"end_ms": 34000
+},
+{
+"text": "er",
+"start_ms": 34000,
+"end_ms": 34100
+},
+{
+"text": "wusste",
+"start_ms": 34100,
+"end_ms": 34400
+},
+{
+"text": "davon",
+"start_ms": 34400,
+"end_ms": 34700
+},
+{
+"text": "nichts.",
+"start_ms": 34700,
+"end_ms": 35200
+},
+{
+"text": "Gegen",
+"start_ms": 35500,
+"end_ms": 35700
+},
+{
+"text": "ihn",
+"start_ms": 35700,
+"end_ms": 35800
+},
+{
+"text": "selbst",
+"start_ms": 35800,
+"end_ms": 36200
+},
+{
+"text": "ermittelt",
+"start_ms": 36200,
+"end_ms": 36500
+},
+{
+"text": "die",
+"start_ms": 36500,
+"end_ms": 36600
+},
+{
+"text": "Staatsanwaltschaft",
+"start_ms": 36600,
+"end_ms": 37700
+},
+{
+"text": "wegen",
+"start_ms": 37700,
+"end_ms": 37900
+},
+{
+"text": "Verdachts",
+"start_ms": 37900,
+"end_ms": 38400
+},
+{
+"text": "auf",
+"start_ms": 38400,
+"end_ms": 38500
+},
+{
+"text": "Bestechlichkeit",
+"start_ms": 38500,
+"end_ms": 39200
+},
+{
+"text": "und",
+"start_ms": 39200,
+"end_ms": 39400
+},
+{
+"text": "Geldwäsche.",
+"start_ms": 39400,
+"end_ms": 40000
+},
+{
+"text": "Zweimal",
+"start_ms": 40500,
+"end_ms": 41000
+},
+{
+"text": "hebt",
+"start_ms": 41000,
+"end_ms": 41100
+},
+{
+"text": "der",
+"start_ms": 41100,
+"end_ms": 41200
+},
+{
+"text": "Bundestag",
+"start_ms": 41200,
+"end_ms": 41800
+},
+{
+"text": "seine",
+"start_ms": 41800,
+"end_ms": 42000
+},
+{
+"text": "Immunität",
+"start_ms": 42000,
+"end_ms": 42500
+},
+{
+"text": "auf.",
+"start_ms": 42500,
+"end_ms": 43100
+},
+{
+"text": "Krah",
+"start_ms": 43100,
+"end_ms": 43500
+},
+{
+"text": "weist",
+"start_ms": 43500,
+"end_ms": 43700
+},
+{
+"text": "die",
+"start_ms": 43700,
+"end_ms": 43800
+},
+{
+"text": "Vorwürfe",
+"start_ms": 43800,
+"end_ms": 44300
+},
+{
+"text": "zurück.",
+"start_ms": 44300,
+"end_ms": 45000
+},
+{
+"text": "Es",
+"start_ms": 45000,
+"end_ms": 45200
+},
+{
+"text": "gilt",
+"start_ms": 45200,
+"end_ms": 45400
+},
+{
+"text": "die",
+"start_ms": 45400,
+"end_ms": 45500
+},
+{
+"text": "Unschuldsvermutung.",
+"start_ms": 45500,
+"end_ms": 46500
+},
+{
+"text": "Und",
+"start_ms": 46600,
+"end_ms": 46700
+},
+{
+"text": "trotzdem:",
+"start_ms": 46700,
+"end_ms": 47500
+},
+{
+"text": "bei",
+"start_ms": 47600,
+"end_ms": 47700
+},
+{
+"text": "der",
+"start_ms": 47700,
+"end_ms": 47800
+},
+{
+"text": "Bundestagswahl",
+"start_ms": 47800,
+"end_ms": 48600
+},
+{
+"text": "holt",
+"start_ms": 48600,
+"end_ms": 48800
+},
+{
+"text": "er",
+"start_ms": 48800,
+"end_ms": 48900
+},
+{
+"text": "in",
+"start_ms": 48900,
+"end_ms": 49000
+},
+{
+"text": "Sachsen",
+"start_ms": 49000,
+"end_ms": 49400
+},
+{
+"text": "44",
+"start_ms": 49400,
+"end_ms": 50100
+},
+{
+"text": "Prozent,",
+"start_ms": 50100,
+"end_ms": 50700
+},
+{
+"text": "das",
+"start_ms": 50700,
+"end_ms": 50900
+},
+{
+"text": "Direktmandat.",
+"start_ms": 50900,
+"end_ms": 51700
+},
+{
+"text": "Im",
+"start_ms": 52200,
+"end_ms": 52300
+},
+{
+"text": "Dezember",
+"start_ms": 52300,
+"end_ms": 52800
+},
+{
+"text": "wechselt",
+"start_ms": 52800,
+"end_ms": 53100
+},
+{
+"text": "er",
+"start_ms": 53100,
+"end_ms": 53200
+},
+{
+"text": "nach",
+"start_ms": 53200,
+"end_ms": 53400
+},
+{
+"text": "Bayern,",
+"start_ms": 53400,
+"end_ms": 54000
+},
+{
+"text": "will",
+"start_ms": 54100,
+"end_ms": 54200
+},
+{
+"text": "in",
+"start_ms": 54200,
+"end_ms": 54300
+},
+{
+"text": "Regensburg",
+"start_ms": 54300,
+"end_ms": 54900
+},
+{
+"text": "die",
+"start_ms": 54900,
+"end_ms": 55000
+},
+{
+"text": "CSU",
+"start_ms": 55000,
+"end_ms": 55400
+},
+{
+"text": "herausfordern.",
+"start_ms": 55400,
+"end_ms": 56300
+},
+{
+"text": "Dann:",
+"start_ms": 56900,
+"end_ms": 57500
+},
+{
+"text": "ein",
+"start_ms": 57600,
+"end_ms": 57800
+},
+{
+"text": "Foto",
+"start_ms": 57800,
+"end_ms": 58100
+},
+{
+"text": "aus",
+"start_ms": 58100,
+"end_ms": 58300
+},
+{
+"text": "Moskau",
+"start_ms": 58300,
+"end_ms": 59000
+},
+{
+"text": "mit",
+"start_ms": 59000,
+"end_ms": 59200
+},
+{
+"text": "Medwedew.",
+"start_ms": 59200,
+"end_ms": 59800
+},
+{
+"text": "Krah",
+"start_ms": 60400,
+"end_ms": 60700
+},
+{
+"text": "nennt",
+"start_ms": 60700,
+"end_ms": 60900
+},
+{
+"text": "ihn",
+"start_ms": 60900,
+"end_ms": 61000
+},
+{
+"text": "einen",
+"start_ms": 61000,
+"end_ms": 61200
+},
+{
+"text": "Mann",
+"start_ms": 61200,
+"end_ms": 61400
+},
+{
+"text": "des",
+"start_ms": 61400,
+"end_ms": 61500
+},
+{
+"text": "Ausgleichs.",
+"start_ms": 61500,
+"end_ms": 62400
+},
+{
+"text": "Kritiker",
+"start_ms": 62600,
+"end_ms": 63100
+},
+{
+"text": "sehen",
+"start_ms": 63100,
+"end_ms": 63300
+},
+{
+"text": "ein",
+"start_ms": 63300,
+"end_ms": 63400
+},
+{
+"text": "Sicherheitsrisiko.",
+"start_ms": 63400,
+"end_ms": 64500
+},
+{
+"text": "Wie",
+"start_ms": 64900,
+"end_ms": 65000
+},
+{
+"text": "lange",
+"start_ms": 65000,
+"end_ms": 65200
+},
+{
+"text": "trägt",
+"start_ms": 65200,
+"end_ms": 65500
+},
+{
+"text": "die",
+"start_ms": 65500,
+"end_ms": 65600
+},
+{
+"text": "AfD",
+"start_ms": 65600,
+"end_ms": 66100
+},
+{
+"text": "ihn",
+"start_ms": 66100,
+"end_ms": 66100
+},
+{
+"text": "noch?",
+"start_ms": 66100,
+"end_ms": 66500
+}
+]
+}

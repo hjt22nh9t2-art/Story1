@@ -1,0 +1,98 @@
+{
+ "plenum": {
+  "datei": "ep_plenum_2014.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.45
+  ],
+  "nachweis": "Diliff, Wikimedia Commons, CC BY-SA 3.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg",
+  "beschreibung": "Plenarsaal des Europäischen Parlaments in Straßburg während einer Sitzung, 05.02.2014",
+  "zeile": "FOTO: 2014 · EU-PARLAMENT STRASSBURG"
+ },
+ "portrait": {
+  "datei": "krah_ep_2024.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.35
+  ],
+  "nachweis": "© European Union 2024 – Source: EP, Wikimedia Commons",
+  "quelle": "https://commons.wikimedia.org/wiki/File:1719922876366_20240702_KRAH_Maximilian_DE_015.jpg",
+  "beschreibung": "Offizielles Porträt des MdEP Maximilian Krah, Juni 2024",
+  "zeile": "FOTO: JUNI 2024 · EU-PARLAMENT"
+ },
+ "rede_a": {
+  "datei": "nordhausen_2023_a.jpg",
+  "modus": "full",
+  "fokus": [
+   0.62,
+   0.4
+  ],
+  "nachweis": "Vincent Eisfeld, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Maximilian_Krah_2023_-_1.jpg",
+  "beschreibung": "Maximilian Krah bei einer AfD-Wahlkundgebung zur OB-Wahl in Nordhausen, 16.09.2023",
+  "zeile": "FOTO: 16.09.2023 · NORDHAUSEN"
+ },
+ "rede_b": {
+  "datei": "nordhausen_2023_b.jpg",
+  "modus": "full",
+  "fokus": [
+   0.55,
+   0.4
+  ],
+  "nachweis": "Vincent Eisfeld, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Maximilian_Krah_2023.jpg",
+  "beschreibung": "Maximilian Krah bei einer AfD-Wahlkundgebung zur OB-Wahl in Nordhausen, 16.09.2023",
+  "zeile": "FOTO: 16.09.2023 · NORDHAUSEN"
+ },
+ "plenum2": {
+  "datei": "ep_plenum_2023.jpg",
+  "modus": "full",
+  "fokus": [
+   0.55,
+   0.45
+  ],
+  "nachweis": "Sebastian Wallroth, Wikimedia Commons, CC BY 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Hemicycle_of_the_European_Parliament,_Strasbourg_2023_001.jpg",
+  "beschreibung": "Plenarsaal des Europäischen Parlaments, Straßburg, 16.08.2023",
+  "zeile": "FOTO: 2023 · EU-PARLAMENT STRASSBURG"
+ },
+ "olg": {
+  "datei": "olg_dresden.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.45
+  ],
+  "nachweis": "Maksym Kozlenko, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:2017-06-02_Oberlandesgericht_Dresden.jpg",
+  "beschreibung": "Oberlandesgericht Dresden, 02.06.2017",
+  "zeile": "FOTO: 2017 · OBERLANDESGERICHT DRESDEN"
+ },
+ "regensburg": {
+  "datei": "regensburg.jpg",
+  "modus": "full",
+  "fokus": [
+   0.78,
+   0.5
+  ],
+  "nachweis": "Tilman2007, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Steinerne_Brücke_und_Dom,_von_Nordwesten_Regensburg_20190822_028.jpg",
+  "beschreibung": "Regensburg, Steinerne Brücke und Dom, 22.08.2019",
+  "zeile": "FOTO: 2019 · REGENSBURG"
+ },
+ "p2016": {
+  "datei": "krah_2016.jpg",
+  "modus": "full",
+  "fokus": [
+   0.5,
+   0.3
+  ],
+  "nachweis": "Marcus Popillius, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Maximilian_Krah.jpg",
+  "beschreibung": "Dr. Maximilian Krah (AfD), 08.09.2016",
+  "zeile": "FOTO: 08.09.2016"
+ }
+}
