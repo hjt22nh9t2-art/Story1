@@ -104,3 +104,12 @@ doku_merkel2/roh/stimme_gekuerzt.wav
 doku_merkel2/roh/stimme.wav
 doku_merkel2/roh/x264*
 doku_merkel2/__pycache__/
+doku_rock/roh/seg/
+doku_rock/roh/stills/
+doku_rock/roh/*.log
+doku_rock/roh/video_stumm.mp4
+doku_rock/roh/master.wav
+doku_rock/roh/stimme_gekuerzt.wav
+doku_rock/roh/stimme.wav
+doku_rock/roh/x264*
+doku_rock/__pycache__/

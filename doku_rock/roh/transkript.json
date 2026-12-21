@@ -1,0 +1,846 @@
+{
+"synthesis_id": "9faad43d-852c-4f28-aaa2-3ab0b8d3fb09",
+"stimme": "Cartesia sonic-3.5 (Speko), Voice b7187e84-fe22-4344-ba4a-bc013fcb533e",
+"words": [
+{
+"text": "Sieben",
+"start_ms": 100,
+"end_ms": 200
+},
+{
+"text": "Dollar.",
+"start_ms": 200,
+"end_ms": 800
+},
+{
+"text": "Mehr",
+"start_ms": 1400,
+"end_ms": 1600
+},
+{
+"text": "hat",
+"start_ms": 1600,
+"end_ms": 1700
+},
+{
+"text": "er",
+"start_ms": 1700,
+"end_ms": 1800
+},
+{
+"text": "nicht,",
+"start_ms": 1800,
+"end_ms": 2300
+},
+{
+"text": "als",
+"start_ms": 2300,
+"end_ms": 2500
+},
+{
+"text": "sein",
+"start_ms": 2500,
+"end_ms": 2700
+},
+{
+"text": "Traum",
+"start_ms": 2700,
+"end_ms": 3000
+},
+{
+"text": "platzt.",
+"start_ms": 3000,
+"end_ms": 3500
+},
+{
+"text": "1995",
+"start_ms": 4000,
+"end_ms": 5300
+},
+{
+"text": "wirft",
+"start_ms": 5300,
+"end_ms": 5600
+},
+{
+"text": "ihn",
+"start_ms": 5600,
+"end_ms": 5700
+},
+{
+"text": "ein",
+"start_ms": 5700,
+"end_ms": 5800
+},
+{
+"text": "Football-Team",
+"start_ms": 5800,
+"end_ms": 6400
+},
+{
+"text": "in",
+"start_ms": 6400,
+"end_ms": 6600
+},
+{
+"text": "Kanada",
+"start_ms": 6600,
+"end_ms": 7000
+},
+{
+"text": "raus.",
+"start_ms": 7000,
+"end_ms": 7500
+},
+{
+"text": "Dwayne",
+"start_ms": 7800,
+"end_ms": 8100
+},
+{
+"text": "Johnson",
+"start_ms": 8100,
+"end_ms": 8500
+},
+{
+"text": "ist",
+"start_ms": 8500,
+"end_ms": 8700
+},
+{
+"text": "23",
+"start_ms": 8700,
+"end_ms": 9500
+},
+{
+"text": "und",
+"start_ms": 9500,
+"end_ms": 9600
+},
+{
+"text": "pleite.",
+"start_ms": 9600,
+"end_ms": 10300
+},
+{
+"text": "Schon",
+"start_ms": 10600,
+"end_ms": 10800
+},
+{
+"text": "sein",
+"start_ms": 10800,
+"end_ms": 11000
+},
+{
+"text": "Vater",
+"start_ms": 11000,
+"end_ms": 11300
+},
+{
+"text": "und",
+"start_ms": 11300,
+"end_ms": 11500
+},
+{
+"text": "sein",
+"start_ms": 11500,
+"end_ms": 11600
+},
+{
+"text": "Großvater",
+"start_ms": 11600,
+"end_ms": 12200
+},
+{
+"text": "standen",
+"start_ms": 12200,
+"end_ms": 12600
+},
+{
+"text": "im",
+"start_ms": 12600,
+"end_ms": 12700
+},
+{
+"text": "Ring.",
+"start_ms": 12700,
+"end_ms": 13200
+},
+{
+"text": "Also",
+"start_ms": 13400,
+"end_ms": 13700
+},
+{
+"text": "wird",
+"start_ms": 13700,
+"end_ms": 13900
+},
+{
+"text": "er",
+"start_ms": 13900,
+"end_ms": 14000
+},
+{
+"text": "Wrestler.",
+"start_ms": 14000,
+"end_ms": 14700
+},
+{
+"text": "Erst",
+"start_ms": 14900,
+"end_ms": 15200
+},
+{
+"text": "buhen",
+"start_ms": 15200,
+"end_ms": 15500
+},
+{
+"text": "ihn",
+"start_ms": 15500,
+"end_ms": 15700
+},
+{
+"text": "die",
+"start_ms": 15700,
+"end_ms": 15800
+},
+{
+"text": "Fans",
+"start_ms": 15800,
+"end_ms": 16100
+},
+{
+"text": "aus.",
+"start_ms": 16100,
+"end_ms": 16700
+},
+{
+"text": "Dann",
+"start_ms": 16800,
+"end_ms": 17100
+},
+{
+"text": "wird",
+"start_ms": 17100,
+"end_ms": 17300
+},
+{
+"text": "er",
+"start_ms": 17300,
+"end_ms": 17400
+},
+{
+"text": "The",
+"start_ms": 17400,
+"end_ms": 17500
+},
+{
+"text": "Rock.",
+"start_ms": 17500,
+"end_ms": 18100
+},
+{
+"text": "Ein",
+"start_ms": 18200,
+"end_ms": 18400
+},
+{
+"text": "Superstar",
+"start_ms": 18400,
+"end_ms": 18900
+},
+{
+"text": "der",
+"start_ms": 18900,
+"end_ms": 19000
+},
+{
+"text": "WWE.",
+"start_ms": 19000,
+"end_ms": 19800
+},
+{
+"text": "Später",
+"start_ms": 20000,
+"end_ms": 20400
+},
+{
+"text": "Hollywood:",
+"start_ms": 20400,
+"end_ms": 21200
+},
+{
+"text": "Fast",
+"start_ms": 21200,
+"end_ms": 21600
+},
+{
+"text": "and",
+"start_ms": 21600,
+"end_ms": 21700
+},
+{
+"text": "Furious,",
+"start_ms": 21700,
+"end_ms": 22600
+},
+{
+"text": "Jumanji.",
+"start_ms": 22600,
+"end_ms": 23300
+},
+{
+"text": "2019",
+"start_ms": 23400,
+"end_ms": 24400
+},
+{
+"text": "nennt",
+"start_ms": 24400,
+"end_ms": 24700
+},
+{
+"text": "Forbes",
+"start_ms": 24700,
+"end_ms": 25100
+},
+{
+"text": "ihn",
+"start_ms": 25100,
+"end_ms": 25200
+},
+{
+"text": "den",
+"start_ms": 25200,
+"end_ms": 25400
+},
+{
+"text": "bestbezahlten",
+"start_ms": 25400,
+"end_ms": 26100
+},
+{
+"text": "Schauspieler",
+"start_ms": 26100,
+"end_ms": 26600
+},
+{
+"text": "der",
+"start_ms": 26600,
+"end_ms": 26800
+},
+{
+"text": "Welt.",
+"start_ms": 26800,
+"end_ms": 27400
+},
+{
+"text": "Seine",
+"start_ms": 27600,
+"end_ms": 27800
+},
+{
+"text": "Firma",
+"start_ms": 27800,
+"end_ms": 28200
+},
+{
+"text": "heißt",
+"start_ms": 28200,
+"end_ms": 28600
+},
+{
+"text": "Seven",
+"start_ms": 28600,
+"end_ms": 28900
+},
+{
+"text": "Bucks.",
+"start_ms": 28900,
+"end_ms": 29600
+},
+{
+"text": "Sieben",
+"start_ms": 29700,
+"end_ms": 30100
+},
+{
+"text": "Dollar",
+"start_ms": 30100,
+"end_ms": 30700
+},
+{
+"text": "als",
+"start_ms": 30700,
+"end_ms": 30900
+},
+{
+"text": "Erinnerung.",
+"start_ms": 30900,
+"end_ms": 31600
+},
+{
+"text": "Doch",
+"start_ms": 32000,
+"end_ms": 32100
+},
+{
+"text": "das",
+"start_ms": 32100,
+"end_ms": 32300
+},
+{
+"text": "Bild",
+"start_ms": 32300,
+"end_ms": 32600
+},
+{
+"text": "bekommt",
+"start_ms": 32600,
+"end_ms": 32900
+},
+{
+"text": "Risse.",
+"start_ms": 32900,
+"end_ms": 33300
+},
+{
+"text": "2024",
+"start_ms": 34000,
+"end_ms": 35200
+},
+{
+"text": "berichtet",
+"start_ms": 35200,
+"end_ms": 35600
+},
+{
+"text": "ein",
+"start_ms": 35600,
+"end_ms": 35700
+},
+{
+"text": "Branchenportal,",
+"start_ms": 35700,
+"end_ms": 36800
+},
+{
+"text": "er",
+"start_ms": 36800,
+"end_ms": 37000
+},
+{
+"text": "sei",
+"start_ms": 37000,
+"end_ms": 37200
+},
+{
+"text": "am",
+"start_ms": 37200,
+"end_ms": 37300
+},
+{
+"text": "Set",
+"start_ms": 37300,
+"end_ms": 37600
+},
+{
+"text": "von",
+"start_ms": 37600,
+"end_ms": 37800
+},
+{
+"text": "Red",
+"start_ms": 37800,
+"end_ms": 38000
+},
+{
+"text": "One",
+"start_ms": 38000,
+"end_ms": 38200
+},
+{
+"text": "stundenlang",
+"start_ms": 38200,
+"end_ms": 38800
+},
+{
+"text": "zu",
+"start_ms": 38800,
+"end_ms": 38900
+},
+{
+"text": "spät",
+"start_ms": 38900,
+"end_ms": 39200
+},
+{
+"text": "gekommen.",
+"start_ms": 39200,
+"end_ms": 40000
+},
+{
+"text": "Das",
+"start_ms": 40100,
+"end_ms": 40200
+},
+{
+"text": "Studio",
+"start_ms": 40200,
+"end_ms": 40600
+},
+{
+"text": "nennt",
+"start_ms": 40600,
+"end_ms": 40800
+},
+{
+"text": "das",
+"start_ms": 40800,
+"end_ms": 40900
+},
+{
+"text": "falsch.",
+"start_ms": 40900,
+"end_ms": 41600
+},
+{
+"text": "Er",
+"start_ms": 41600,
+"end_ms": 41700
+},
+{
+"text": "selbst",
+"start_ms": 41700,
+"end_ms": 42100
+},
+{
+"text": "sagt:",
+"start_ms": 42100,
+"end_ms": 42800
+},
+{
+"text": "Manchmal",
+"start_ms": 42900,
+"end_ms": 43300
+},
+{
+"text": "ja,",
+"start_ms": 43300,
+"end_ms": 43800
+},
+{
+"text": "ein",
+"start_ms": 43800,
+"end_ms": 44000
+},
+{
+"text": "Problem",
+"start_ms": 44000,
+"end_ms": 44400
+},
+{
+"text": "nie.",
+"start_ms": 44400,
+"end_ms": 45000
+},
+{
+"text": "Er",
+"start_ms": 45000,
+"end_ms": 45100
+},
+{
+"text": "will",
+"start_ms": 45100,
+"end_ms": 45300
+},
+{
+"text": "mehr",
+"start_ms": 45300,
+"end_ms": 45500
+},
+{
+"text": "als",
+"start_ms": 45500,
+"end_ms": 45700
+},
+{
+"text": "Muskeln.",
+"start_ms": 45700,
+"end_ms": 46300
+},
+{
+"text": "In",
+"start_ms": 46400,
+"end_ms": 46500
+},
+{
+"text": "The",
+"start_ms": 46500,
+"end_ms": 46600
+},
+{
+"text": "Smashing",
+"start_ms": 46600,
+"end_ms": 47100
+},
+{
+"text": "Machine",
+"start_ms": 47100,
+"end_ms": 47500
+},
+{
+"text": "spielt",
+"start_ms": 47500,
+"end_ms": 47800
+},
+{
+"text": "er",
+"start_ms": 47800,
+"end_ms": 47900
+},
+{
+"text": "einen",
+"start_ms": 47900,
+"end_ms": 48000
+},
+{
+"text": "Kampfsportler",
+"start_ms": 48000,
+"end_ms": 48700
+},
+{
+"text": "am",
+"start_ms": 48700,
+"end_ms": 48800
+},
+{
+"text": "Abgrund.",
+"start_ms": 48800,
+"end_ms": 49600
+},
+{
+"text": "Venedig:",
+"start_ms": 49700,
+"end_ms": 50600
+},
+{
+"text": "15",
+"start_ms": 50600,
+"end_ms": 51100
+},
+{
+"text": "Minuten",
+"start_ms": 51100,
+"end_ms": 51500
+},
+{
+"text": "stehender",
+"start_ms": 51500,
+"end_ms": 51800
+},
+{
+"text": "Applaus.",
+"start_ms": 51800,
+"end_ms": 52700
+},
+{
+"text": "Er",
+"start_ms": 52800,
+"end_ms": 52900
+},
+{
+"text": "weint.",
+"start_ms": 52900,
+"end_ms": 53500
+},
+{
+"text": "Im",
+"start_ms": 53700,
+"end_ms": 53900
+},
+{
+"text": "Kino:",
+"start_ms": 53900,
+"end_ms": 54600
+},
+{
+"text": "sein",
+"start_ms": 54600,
+"end_ms": 54800
+},
+{
+"text": "schwächster",
+"start_ms": 54800,
+"end_ms": 55300
+},
+{
+"text": "Start",
+"start_ms": 55300,
+"end_ms": 55700
+},
+{
+"text": "überhaupt.",
+"start_ms": 55700,
+"end_ms": 56500
+},
+{
+"text": "Trotzdem",
+"start_ms": 56600,
+"end_ms": 57000
+},
+{
+"text": "die",
+"start_ms": 57000,
+"end_ms": 57100
+},
+{
+"text": "erste",
+"start_ms": 57100,
+"end_ms": 57500
+},
+{
+"text": "Golden-Globe-Nominierung.",
+"start_ms": 57500,
+"end_ms": 58900
+},
+{
+"text": "An",
+"start_ms": 59000,
+"end_ms": 59200
+},
+{
+"text": "Weihnachten",
+"start_ms": 59200,
+"end_ms": 59700
+},
+{
+"text": "kommt",
+"start_ms": 59700,
+"end_ms": 59900
+},
+{
+"text": "der",
+"start_ms": 59900,
+"end_ms": 60000
+},
+{
+"text": "nächste",
+"start_ms": 60000,
+"end_ms": 60300
+},
+{
+"text": "Jumanji-Film.",
+"start_ms": 60300,
+"end_ms": 61300
+},
+{
+"text": "Für",
+"start_ms": 61400,
+"end_ms": 61600
+},
+{
+"text": "die",
+"start_ms": 61600,
+"end_ms": 61700
+},
+{
+"text": "einen",
+"start_ms": 61700,
+"end_ms": 62000
+},
+{
+"text": "ist",
+"start_ms": 62000,
+"end_ms": 62200
+},
+{
+"text": "er",
+"start_ms": 62200,
+"end_ms": 62300
+},
+{
+"text": "der",
+"start_ms": 62300,
+"end_ms": 62400
+},
+{
+"text": "härteste",
+"start_ms": 62400,
+"end_ms": 62900
+},
+{
+"text": "Arbeiter",
+"start_ms": 62900,
+"end_ms": 63200
+},
+{
+"text": "Hollywoods.",
+"start_ms": 63200,
+"end_ms": 63900
+},
+{
+"text": "Für",
+"start_ms": 64000,
+"end_ms": 64200
+},
+{
+"text": "die",
+"start_ms": 64200,
+"end_ms": 64300
+},
+{
+"text": "anderen",
+"start_ms": 64300,
+"end_ms": 64700
+},
+{
+"text": "nur",
+"start_ms": 64700,
+"end_ms": 64800
+},
+{
+"text": "noch",
+"start_ms": 64800,
+"end_ms": 65000
+},
+{
+"text": "eine",
+"start_ms": 65000,
+"end_ms": 65200
+},
+{
+"text": "Marke.",
+"start_ms": 65200,
+"end_ms": 65900
+},
+{
+"text": "Wer",
+"start_ms": 66100,
+"end_ms": 66300
+},
+{
+"text": "ist",
+"start_ms": 66300,
+"end_ms": 66500
+},
+{
+"text": "Dwayne",
+"start_ms": 66500,
+"end_ms": 66800
+},
+{
+"text": "Johnson",
+"start_ms": 66800,
+"end_ms": 67200
+},
+{
+"text": "wirklich?",
+"start_ms": 67200,
+"end_ms": 67700
+}
+]
+}
