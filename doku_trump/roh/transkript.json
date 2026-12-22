@@ -1,0 +1,771 @@
+{
+"synthesis_id": "9658d10a-c67a-45cf-bebc-91bafa72a014",
+"stimme": "Cartesia sonic-3.5 (Speko), Voice b7187e84-fe22-4344-ba4a-bc013fcb533e",
+"words": [
+{
+"text": "Zweimal",
+"start_ms": 100,
+"end_ms": 400
+},
+{
+"text": "gewählt.",
+"start_ms": 400,
+"end_ms": 800
+},
+{
+"text": "Viermal",
+"start_ms": 1600,
+"end_ms": 2000
+},
+{
+"text": "angeklagt.",
+"start_ms": 2000,
+"end_ms": 2700
+},
+{
+"text": "Einmal",
+"start_ms": 3100,
+"end_ms": 3400
+},
+{
+"text": "verurteilt.",
+"start_ms": 3400,
+"end_ms": 4000
+},
+{
+"text": "Donald",
+"start_ms": 4800,
+"end_ms": 5000
+},
+{
+"text": "Trump.",
+"start_ms": 5000,
+"end_ms": 5400
+},
+{
+"text": "2016",
+"start_ms": 5900,
+"end_ms": 6800
+},
+{
+"text": "wird",
+"start_ms": 6800,
+"end_ms": 6900
+},
+{
+"text": "der",
+"start_ms": 6900,
+"end_ms": 7000
+},
+{
+"text": "Immobilienunternehmer",
+"start_ms": 7000,
+"end_ms": 8000
+},
+{
+"text": "Präsident.",
+"start_ms": 8000,
+"end_ms": 8900
+},
+{
+"text": "2020",
+"start_ms": 9100,
+"end_ms": 10000
+},
+{
+"text": "verliert",
+"start_ms": 10000,
+"end_ms": 10300
+},
+{
+"text": "er",
+"start_ms": 10300,
+"end_ms": 10400
+},
+{
+"text": "gegen",
+"start_ms": 10400,
+"end_ms": 10600
+},
+{
+"text": "Joe",
+"start_ms": 10600,
+"end_ms": 10800
+},
+{
+"text": "Biden.",
+"start_ms": 10800,
+"end_ms": 11400
+},
+{
+"text": "Er",
+"start_ms": 11500,
+"end_ms": 11600
+},
+{
+"text": "spricht",
+"start_ms": 11600,
+"end_ms": 11900
+},
+{
+"text": "von",
+"start_ms": 11900,
+"end_ms": 12100
+},
+{
+"text": "Wahlbetrug.",
+"start_ms": 12100,
+"end_ms": 13000
+},
+{
+"text": "Beweise",
+"start_ms": 13100,
+"end_ms": 13600
+},
+{
+"text": "gibt",
+"start_ms": 13600,
+"end_ms": 13800
+},
+{
+"text": "es",
+"start_ms": 13800,
+"end_ms": 13900
+},
+{
+"text": "keine.",
+"start_ms": 13900,
+"end_ms": 14300
+},
+{
+"text": "Am",
+"start_ms": 14600,
+"end_ms": 14800
+},
+{
+"text": "6.",
+"start_ms": 14800,
+"end_ms": 15100
+},
+{
+"text": "Januar",
+"start_ms": 15100,
+"end_ms": 15500
+},
+{
+"text": "stürmen",
+"start_ms": 15500,
+"end_ms": 15800
+},
+{
+"text": "seine",
+"start_ms": 15800,
+"end_ms": 16100
+},
+{
+"text": "Anhänger",
+"start_ms": 16100,
+"end_ms": 16400
+},
+{
+"text": "das",
+"start_ms": 16400,
+"end_ms": 16600
+},
+{
+"text": "Kapitol.",
+"start_ms": 16600,
+"end_ms": 17200
+},
+{
+"text": "Mai",
+"start_ms": 17500,
+"end_ms": 17800
+},
+{
+"text": "2024:",
+"start_ms": 17800,
+"end_ms": 19200
+},
+{
+"text": "Geschworene",
+"start_ms": 19300,
+"end_ms": 19800
+},
+{
+"text": "in",
+"start_ms": 19800,
+"end_ms": 19900
+},
+{
+"text": "New",
+"start_ms": 19900,
+"end_ms": 20000
+},
+{
+"text": "York",
+"start_ms": 20000,
+"end_ms": 20400
+},
+{
+"text": "sprechen",
+"start_ms": 20400,
+"end_ms": 20700
+},
+{
+"text": "ihn",
+"start_ms": 20700,
+"end_ms": 20800
+},
+{
+"text": "in",
+"start_ms": 20800,
+"end_ms": 20900
+},
+{
+"text": "34",
+"start_ms": 20900,
+"end_ms": 21600
+},
+{
+"text": "Punkten",
+"start_ms": 21600,
+"end_ms": 21900
+},
+{
+"text": "schuldig.",
+"start_ms": 21900,
+"end_ms": 22600
+},
+{
+"text": "Sechs",
+"start_ms": 22700,
+"end_ms": 23000
+},
+{
+"text": "Wochen",
+"start_ms": 23000,
+"end_ms": 23200
+},
+{
+"text": "später,",
+"start_ms": 23200,
+"end_ms": 23900
+},
+{
+"text": "in",
+"start_ms": 24000,
+"end_ms": 24100
+},
+{
+"text": "Butler,",
+"start_ms": 24100,
+"end_ms": 24800
+},
+{
+"text": "schießt",
+"start_ms": 24800,
+"end_ms": 25100
+},
+{
+"text": "ein",
+"start_ms": 25100,
+"end_ms": 25200
+},
+{
+"text": "Attentäter",
+"start_ms": 25200,
+"end_ms": 25800
+},
+{
+"text": "auf",
+"start_ms": 25800,
+"end_ms": 26000
+},
+{
+"text": "ihn.",
+"start_ms": 26000,
+"end_ms": 26300
+},
+{
+"text": "Er",
+"start_ms": 26700,
+"end_ms": 26800
+},
+{
+"text": "hebt",
+"start_ms": 26800,
+"end_ms": 27000
+},
+{
+"text": "die",
+"start_ms": 27000,
+"end_ms": 27100
+},
+{
+"text": "Faust.",
+"start_ms": 27100,
+"end_ms": 27600
+},
+{
+"text": "Im",
+"start_ms": 28200,
+"end_ms": 28300
+},
+{
+"text": "November",
+"start_ms": 28300,
+"end_ms": 28600
+},
+{
+"text": "gewinnt",
+"start_ms": 28600,
+"end_ms": 28900
+},
+{
+"text": "er",
+"start_ms": 28900,
+"end_ms": 29000
+},
+{
+"text": "die",
+"start_ms": 29000,
+"end_ms": 29100
+},
+{
+"text": "Wahl.",
+"start_ms": 29100,
+"end_ms": 29500
+},
+{
+"text": "Seine",
+"start_ms": 30200,
+"end_ms": 30400
+},
+{
+"text": "Anhänger",
+"start_ms": 30400,
+"end_ms": 30800
+},
+{
+"text": "feiern",
+"start_ms": 30800,
+"end_ms": 31100
+},
+{
+"text": "das",
+"start_ms": 31100,
+"end_ms": 31300
+},
+{
+"text": "größte",
+"start_ms": 31300,
+"end_ms": 31700
+},
+{
+"text": "Comeback",
+"start_ms": 31700,
+"end_ms": 32100
+},
+{
+"text": "der",
+"start_ms": 32100,
+"end_ms": 32200
+},
+{
+"text": "US-Geschichte.",
+"start_ms": 32200,
+"end_ms": 33000
+},
+{
+"text": "April",
+"start_ms": 33600,
+"end_ms": 34000
+},
+{
+"text": "2025:",
+"start_ms": 34000,
+"end_ms": 35400
+},
+{
+"text": "Zölle",
+"start_ms": 35900,
+"end_ms": 36300
+},
+{
+"text": "auf",
+"start_ms": 36300,
+"end_ms": 36400
+},
+{
+"text": "fast",
+"start_ms": 36400,
+"end_ms": 36700
+},
+{
+"text": "die",
+"start_ms": 36700,
+"end_ms": 36800
+},
+{
+"text": "ganze",
+"start_ms": 36800,
+"end_ms": 37100
+},
+{
+"text": "Welt.",
+"start_ms": 37100,
+"end_ms": 37400
+},
+{
+"text": "Die",
+"start_ms": 38000,
+"end_ms": 38100
+},
+{
+"text": "Börsen",
+"start_ms": 38100,
+"end_ms": 38500
+},
+{
+"text": "stürzen",
+"start_ms": 38500,
+"end_ms": 38900
+},
+{
+"text": "ab.",
+"start_ms": 38900,
+"end_ms": 39100
+},
+{
+"text": "Dann",
+"start_ms": 39800,
+"end_ms": 39900
+},
+{
+"text": "der",
+"start_ms": 39900,
+"end_ms": 40100
+},
+{
+"text": "3.",
+"start_ms": 40100,
+"end_ms": 40400
+},
+{
+"text": "November",
+"start_ms": 40400,
+"end_ms": 40800
+},
+{
+"text": "2026.",
+"start_ms": 40800,
+"end_ms": 42200
+},
+{
+"text": "Die",
+"start_ms": 42900,
+"end_ms": 43000
+},
+{
+"text": "Demokraten",
+"start_ms": 43000,
+"end_ms": 43600
+},
+{
+"text": "erobern",
+"start_ms": 43600,
+"end_ms": 44000
+},
+{
+"text": "beide",
+"start_ms": 44000,
+"end_ms": 44300
+},
+{
+"text": "Kammern",
+"start_ms": 44300,
+"end_ms": 44600
+},
+{
+"text": "des",
+"start_ms": 44600,
+"end_ms": 44700
+},
+{
+"text": "Kongresses.",
+"start_ms": 44700,
+"end_ms": 45400
+},
+{
+"text": "Und",
+"start_ms": 46000,
+"end_ms": 46100
+},
+{
+"text": "Trump?",
+"start_ms": 46100,
+"end_ms": 46600
+},
+{
+"text": "Spricht",
+"start_ms": 46700,
+"end_ms": 47100
+},
+{
+"text": "wieder",
+"start_ms": 47100,
+"end_ms": 47300
+},
+{
+"text": "von",
+"start_ms": 47300,
+"end_ms": 47500
+},
+{
+"text": "Wahlbetrug.",
+"start_ms": 47500,
+"end_ms": 48500
+},
+{
+"text": "Ein",
+"start_ms": 48500,
+"end_ms": 48700
+},
+{
+"text": "geheimer",
+"start_ms": 48700,
+"end_ms": 49000
+},
+{
+"text": "Bericht",
+"start_ms": 49000,
+"end_ms": 49400
+},
+{
+"text": "soll",
+"start_ms": 49400,
+"end_ms": 49600
+},
+{
+"text": "es",
+"start_ms": 49600,
+"end_ms": 49700
+},
+{
+"text": "beweisen.",
+"start_ms": 49700,
+"end_ms": 50300
+},
+{
+"text": "Öffentliche",
+"start_ms": 50700,
+"end_ms": 51200
+},
+{
+"text": "Belege",
+"start_ms": 51200,
+"end_ms": 51700
+},
+{
+"text": "gibt",
+"start_ms": 51700,
+"end_ms": 51900
+},
+{
+"text": "es",
+"start_ms": 51900,
+"end_ms": 52000
+},
+{
+"text": "bis",
+"start_ms": 52000,
+"end_ms": 52200
+},
+{
+"text": "heute",
+"start_ms": 52200,
+"end_ms": 52400
+},
+{
+"text": "nicht.",
+"start_ms": 52400,
+"end_ms": 53000
+},
+{
+"text": "In",
+"start_ms": 53200,
+"end_ms": 53300
+},
+{
+"text": "Umfragen",
+"start_ms": 53300,
+"end_ms": 53900
+},
+{
+"text": "steht",
+"start_ms": 53900,
+"end_ms": 54100
+},
+{
+"text": "er",
+"start_ms": 54100,
+"end_ms": 54200
+},
+{
+"text": "so",
+"start_ms": 54200,
+"end_ms": 54400
+},
+{
+"text": "schlecht",
+"start_ms": 54400,
+"end_ms": 54800
+},
+{
+"text": "da",
+"start_ms": 54800,
+"end_ms": 55000
+},
+{
+"text": "wie",
+"start_ms": 55000,
+"end_ms": 55100
+},
+{
+"text": "nie",
+"start_ms": 55100,
+"end_ms": 55300
+},
+{
+"text": "in",
+"start_ms": 55300,
+"end_ms": 55400
+},
+{
+"text": "seiner",
+"start_ms": 55400,
+"end_ms": 55700
+},
+{
+"text": "zweiten",
+"start_ms": 55700,
+"end_ms": 56100
+},
+{
+"text": "Amtszeit.",
+"start_ms": 56100,
+"end_ms": 56900
+},
+{
+"text": "Für",
+"start_ms": 57200,
+"end_ms": 57300
+},
+{
+"text": "seine",
+"start_ms": 57300,
+"end_ms": 57600
+},
+{
+"text": "Anhänger",
+"start_ms": 57600,
+"end_ms": 58000
+},
+{
+"text": "kämpft",
+"start_ms": 58000,
+"end_ms": 58400
+},
+{
+"text": "er",
+"start_ms": 58400,
+"end_ms": 58500
+},
+{
+"text": "gegen",
+"start_ms": 58500,
+"end_ms": 58700
+},
+{
+"text": "das",
+"start_ms": 58700,
+"end_ms": 58800
+},
+{
+"text": "System.",
+"start_ms": 58800,
+"end_ms": 59500
+},
+{
+"text": "Für",
+"start_ms": 59800,
+"end_ms": 59900
+},
+{
+"text": "seine",
+"start_ms": 59900,
+"end_ms": 60100
+},
+{
+"text": "Kritiker",
+"start_ms": 60100,
+"end_ms": 60700
+},
+{
+"text": "ist",
+"start_ms": 60700,
+"end_ms": 60900
+},
+{
+"text": "er",
+"start_ms": 60900,
+"end_ms": 61000
+},
+{
+"text": "eine",
+"start_ms": 61000,
+"end_ms": 61100
+},
+{
+"text": "Gefahr",
+"start_ms": 61100,
+"end_ms": 61500
+},
+{
+"text": "für",
+"start_ms": 61500,
+"end_ms": 61700
+},
+{
+"text": "die",
+"start_ms": 61700,
+"end_ms": 61800
+},
+{
+"text": "Demokratie.",
+"start_ms": 61800,
+"end_ms": 62400
+},
+{
+"text": "Wie",
+"start_ms": 63100,
+"end_ms": 63300
+},
+{
+"text": "endet",
+"start_ms": 63300,
+"end_ms": 63600
+},
+{
+"text": "diese",
+"start_ms": 63600,
+"end_ms": 63900
+},
+{
+"text": "Geschichte?",
+"start_ms": 63900,
+"end_ms": 64400
+}
+]
+}

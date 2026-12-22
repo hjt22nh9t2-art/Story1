@@ -1,0 +1,134 @@
+{
+ "p2025": {
+  "datei": "trump_portrait_2025.jpg",
+  "src": "Official Presidential Portrait of President Donald J. Trump (2025).jpg",
+  "fokus": [
+   0.5,
+   0.4
+  ],
+  "nachweis": "Daniel Torok/Weißes Haus, Wikimedia Commons, gemeinfrei",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+  "beschreibung": "Offizielles Präsidentenporträt, zweite Amtszeit, 2025",
+  "zeile": "FOTO: 2025 · OFFIZIELLES PORTRÄT"
+ },
+ "p2017": {
+  "datei": "trump_portrait_2017.jpg",
+  "src": "Donald Trump official portrait.jpg",
+  "fokus": [
+   0.5,
+   0.4
+  ],
+  "nachweis": "Shealah Craighead/Weißes Haus, Wikimedia Commons, gemeinfrei",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+  "beschreibung": "Offizielles Präsidentenporträt, erste Amtszeit, 2017",
+  "zeile": "FOTO: 2017 · OFFIZIELLES PORTRÄT"
+ },
+ "biden": {
+  "datei": "biden_portrait_2021.jpg",
+  "src": "Joe Biden presidential portrait.jpg",
+  "fokus": [
+   0.5,
+   0.4
+  ],
+  "nachweis": "Adam Schultz/Weißes Haus, Wikimedia Commons, gemeinfrei",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Joe_Biden_presidential_portrait.jpg",
+  "beschreibung": "Offizielles Porträt von Joe Biden, 2021",
+  "zeile": "FOTO: 2021 · JOE BIDEN"
+ },
+ "t2015": {
+  "datei": "trump_2015.jpg",
+  "src": "Donald Trump August 19, 2015 (cropped).jpg",
+  "fokus": [
+   0.5,
+   0.4
+  ],
+  "nachweis": "Michael Vadon, Wikimedia Commons, CC BY-SA 2.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Donald_Trump_August_19,_2015_(cropped).jpg",
+  "beschreibung": "Donald Trump bei einer Bürgerversammlung, New Hampshire, 19.08.2015",
+  "zeile": "FOTO: 19.08.2015 · NEW HAMPSHIRE"
+ },
+ "t2015b": {
+  "datei": "trump_2015_skidmore.jpg",
+  "src": "Donald Trump by Gage Skidmore 4.jpg",
+  "fokus": [
+   0.5,
+   0.4
+  ],
+  "nachweis": "Gage Skidmore, Wikimedia Commons, CC BY-SA 3.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Donald_Trump_by_Gage_Skidmore_4.jpg",
+  "beschreibung": "Donald Trump beim Lincoln Dinner der Republikaner in Iowa, 16.05.2015",
+  "zeile": "FOTO: 16.05.2015 · IOWA"
+ },
+ "capitol": {
+  "datei": "capitol.jpg",
+  "src": "United States Capitol west front edit2.jpg",
+  "fokus": [
+   0.5,
+   0.5
+  ],
+  "nachweis": "Architect of the Capitol, Wikimedia Commons, gemeinfrei",
+  "quelle": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg",
+  "beschreibung": "US-Kapitol, Westseite",
+  "zeile": "FOTO: US-KAPITOL, WASHINGTON"
+ },
+ "jan6a": {
+  "datei": "jan6_1.jpg",
+  "src": "2021 storming of the United States Capitol DSC09254-2 (50820534063) (retouched).jpg",
+  "fokus": [
+   0.5,
+   0.45
+  ],
+  "nachweis": "Tyler Merbler, Wikimedia Commons, CC BY 2.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:2021_storming_of_the_United_States_Capitol_DSC09254-2_(50820534063)_(retouched).jpg",
+  "beschreibung": "Vor dem Kapitol während des Angriffs, 06.01.2021",
+  "zeile": "FOTO: 06.01.2021 · WASHINGTON"
+ },
+ "butler": {
+  "datei": "butler_2024.jpg",
+  "src": "Butler Farm Show Airport Trump Rally 2024 05.jpg",
+  "fokus": [
+   0.6,
+   0.5
+  ],
+  "nachweis": "Designism, Wikimedia Commons, CC0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Butler_Farm_Show_Airport_Trump_Rally_2024_05.jpg",
+  "beschreibung": "Luftbild: Kundgebungsgelände Butler Farm Show, 13.07.2024",
+  "zeile": "FOTO: 13.07.2024 · BUTLER (LUFTBILD)"
+ },
+ "gericht": {
+  "datei": "gericht_100_centre_street.jpg",
+  "src": "100 Centre Street.jpg",
+  "fokus": [
+   0.55,
+   0.5
+  ],
+  "nachweis": "Kidfly182, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:100_Centre_Street.jpg",
+  "beschreibung": "Strafgericht Manhattan, 100 Centre Street, 2022",
+  "zeile": "FOTO: STRAFGERICHT MANHATTAN"
+ },
+ "nyse": {
+  "datei": "nyse_2025.jpg",
+  "src": "New York Stock Exchange January 2025.jpg",
+  "fokus": [
+   0.4,
+   0.5
+  ],
+  "nachweis": "Kidfly182, Wikimedia Commons, CC BY 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_January_2025.jpg",
+  "beschreibung": "New York Stock Exchange, Januar 2025",
+  "zeile": "FOTO: JANUAR 2025 · NYSE"
+ },
+ "wallst": {
+  "datei": "wall_street_2025.jpg",
+  "src": "Wall St May 2025 45.jpg",
+  "fokus": [
+   0.5,
+   0.5
+  ],
+  "nachweis": "Epicgenius, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Wall_St_May_2025_45.jpg",
+  "beschreibung": "Börsengebäude an der Broad Street, Mai 2025",
+  "zeile": "FOTO: MAI 2025 · WALL STREET"
+ }
+}

@@ -113,3 +113,12 @@ doku_rock/roh/stimme_gekuerzt.wav
 doku_rock/roh/stimme.wav
 doku_rock/roh/x264*
 doku_rock/__pycache__/
+doku_trump/roh/seg/
+doku_trump/roh/stills/
+doku_trump/roh/*.log
+doku_trump/roh/video_stumm.mp4
+doku_trump/roh/master.wav
+doku_trump/roh/stimme_gekuerzt.wav
+doku_trump/roh/stimme.wav
+doku_trump/roh/x264*
+doku_trump/__pycache__/
