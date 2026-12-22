@@ -1,0 +1,146 @@
+{
+ "kgb": {
+  "datei": "putin_kgb.jpg",
+  "src": "Vladimir Putin in KGB uniform.jpg",
+  "fokus": [
+   0.5,
+   0.4
+  ],
+  "nachweis": "Archiv (Urheber unbekannt, über kremlin.ru), Wikimedia Commons, CC BY 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_in_KGB_uniform.jpg",
+  "beschreibung": "Wladimir Putin in KGB-Uniform, um 1980",
+  "zeile": "FOTO: UM 1980 · KGB-UNIFORM"
+ },
+ "eid": {
+  "datei": "putin_eid_2000.jpg",
+  "src": "Putin and Yeltsin on inauguration.jpg",
+  "fokus": [
+   0.4,
+   0.4
+  ],
+  "nachweis": "Pressedienst des russischen Präsidenten (kremlin.ru), Wikimedia Commons, CC BY 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Putin_and_Yeltsin_on_inauguration.jpg",
+  "beschreibung": "Putin und Boris Jelzin nach der Amtseinführung, 07.05.2000",
+  "zeile": "FOTO: 07.05.2000 · MIT BORIS JELZIN"
+ },
+ "medw": {
+  "datei": "medwedew_2007.jpg",
+  "src": "Dmitry Medvedev official large photo -1.jpg",
+  "fokus": [
+   0.5,
+   0.4
+  ],
+  "nachweis": "Pressedienst des russischen Präsidenten (kremlin.ru), Wikimedia Commons, CC BY 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Dmitry_Medvedev_official_large_photo_-1.jpg",
+  "beschreibung": "Dmitri Medwedew, offizielles Foto, 30.12.2007",
+  "zeile": "FOTO: 2007 · DMITRI MEDWEDEW"
+ },
+ "demo": {
+  "datei": "demo_berlin_1989.jpg",
+  "src": "Bundesarchiv Bild 183-1989-1104-437, Berlin, Demonstration am 4. November.jpg",
+  "fokus": [
+   0.5,
+   0.5
+  ],
+  "nachweis": "Bundesarchiv, Bild 183-1989-1104-437 / Bernd Settnik, CC BY-SA 3.0 DE",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-1104-437,_Berlin,_Demonstration_am_4._November.jpg",
+  "beschreibung": "Demonstration auf dem Alexanderplatz, Berlin, 04.11.1989",
+  "zeile": "FOTO: 04.11.1989 · BERLIN"
+ },
+ "nawalny": {
+  "datei": "nawalny_2017.jpg",
+  "src": "Alexei Navalny 2017.jpg",
+  "fokus": [
+   0.5,
+   0.4
+  ],
+  "nachweis": "Evgeny Feldman, Wikimedia Commons, CC BY-SA 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Alexei_Navalny_2017.jpg",
+  "beschreibung": "Alexej Nawalny, 27.03.2017",
+  "zeile": "FOTO: 27.03.2017 · ALEXEJ NAWALNY"
+ },
+ "icc": {
+  "datei": "icc_den_haag.jpg",
+  "src": "International Criminal Court building (2019) in The Hague 01.jpg",
+  "fokus": [
+   0.5,
+   0.45
+  ],
+  "nachweis": "OSeveno, Wikimedia Commons, CC BY-SA 3.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:International_Criminal_Court_building_(2019)_in_The_Hague_01.jpg",
+  "beschreibung": "Gebäude des Internationalen Strafgerichtshofs, Den Haag, 2019",
+  "zeile": "FOTO: 2019 · STRAFGERICHTSHOF DEN HAAG"
+ },
+ "kreml": {
+  "datei": "kreml.jpg",
+  "src": "Kremlin Moscow.jpg",
+  "fokus": [
+   0.35,
+   0.5
+  ],
+  "nachweis": "Pavel Kazachkov, Wikimedia Commons, CC BY 2.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Kremlin_Moscow.jpg",
+  "beschreibung": "Moskauer Kreml, Dezember 2012",
+  "zeile": "FOTO: MOSKAUER KREML"
+ },
+ "p2020": {
+  "datei": "putin_2020.jpg",
+  "src": "Vladimir Putin (2020-02-20).jpg",
+  "fokus": [
+   0.5,
+   0.4
+  ],
+  "nachweis": "TASS, Wikimedia Commons, CC BY 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_(2020-02-20).jpg",
+  "beschreibung": "Wladimir Putin, 20.02.2020",
+  "zeile": "FOTO: 20.02.2020 · MOSKAU"
+ },
+ "p2021": {
+  "datei": "putin_2021.jpg",
+  "src": "Vladimir Putin 17-11-2021 (cropped).jpg",
+  "fokus": [
+   0.5,
+   0.4
+  ],
+  "nachweis": "Pressedienst des russischen Präsidenten (kremlin.ru), Wikimedia Commons, CC BY 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_17-11-2021_(cropped).jpg",
+  "beschreibung": "Wladimir Putin, 17.11.2021",
+  "zeile": "FOTO: 17.11.2021 · MOSKAU"
+ },
+ "p2023": {
+  "datei": "putin_2023.jpg",
+  "src": "Владимир Путин (18-06-2023) (cropped).jpg",
+  "fokus": [
+   0.5,
+   0.4
+  ],
+  "nachweis": "Pressedienst des russischen Präsidenten (kremlin.ru), Wikimedia Commons, CC BY 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Владимир_Путин_(18-06-2023)_(cropped).jpg",
+  "beschreibung": "Wladimir Putin, 18.06.2023",
+  "zeile": "FOTO: 18.06.2023 · MOSKAU"
+ },
+ "kyiv1": {
+  "datei": "kyiv_maerz_2022.jpg",
+  "src": "kyiv_maerz_2022.jpg",
+  "fokus": [
+   0.5,
+   0.4
+  ],
+  "nachweis": "Innenministerium der Ukraine, Wikimedia Commons, CC BY 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Residential_building_in_Podilskyi,_destroyed_by_Russian_bombing.jpg",
+  "beschreibung": "Zerstörtes Wohnhaus in Kyjiw (Podilskyj), 15.03.2022",
+  "zeile": "FOTO: 15.03.2022 · KYJIW"
+ },
+ "kyiv2": {
+  "datei": "kyiv_oktober_2022.jpg",
+  "src": "kyiv_oktober_2022.jpg",
+  "fokus": [
+   0.5,
+   0.4
+  ],
+  "nachweis": "National Police of Ukraine, Wikimedia Commons, CC BY 4.0",
+  "quelle": "https://commons.wikimedia.org/wiki/File:Kyiv_after_Russian_shelling,_2022-10-10_(001).jpg",
+  "beschreibung": "Kyjiw nach russischem Beschuss, 10.10.2022",
+  "zeile": "FOTO: 10.10.2022 · KYJIW"
+ }
+}
